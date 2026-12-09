@@ -1,0 +1,4 @@
+kuoleroy-ai-editing v5.2
+打包时间：2026-12-08 16:06
+文件数：145
+装好后请跑：python <SKILL_DIR>/scripts/selftest.py（要看到「结论：X/X 通过」）

@@ -1,0 +1,149 @@
+{
+  "version": "MOTION_STICKER_V1",
+  "note": "复制到 <项目>/工具/贴纸与动效配置.json；工程构建器 build_full_draft.py 与烧录预览脚本共用这一份。没有本文件时构建器出静态工程（不加任何动画），不报错。",
+  "sticker_source": "剪映原生贴纸优先：sync_jianying_stickers.py --plan <字幕清单.json> 直接产出 resource_id（剪映打开工程时自己下载渲染，素材库原样、可双击换）。没有匹配 id 时才用 OpenMoji / 本地中文贴纸兜底（fetch_stickers.py）。",
+  "effects_enabled": false,
+  "effects": [],
+  "subtitle_animation": {
+    "intro": "渐显",
+    "intro_duration": "0.18s",
+    "outro": "渐隐",
+    "outro_duration": "0.12s",
+    "reason": "克制档（默认推荐）：只做淡入淡出，全程不缩放、不循环。医疗科普信息密度高，每句都放大 1.1 倍会晃眼、打断读字节奏；实测爆款样板也只有两成句子才弹（壬医生医生那条 40 条仅 9 条挂关键帧）。三档写法见 notes 末条。"
+  },
+  "insert_animation": {
+    "type": "渐显",
+    "duration": "0.1s",
+    "reason": "淡入用剪映最短档 0.1s（2026-11-24 用户反馈「淡入淡出非常慢」）。插入图只停 1.7–2.4 秒，0.3s 渐显占掉近四分之一，看着像卡住才出现；0.1s 基本是「一到位就清楚」，但仍然不是硬切。"
+  },
+  "main_video_motion": {
+    "start_scale": 1.0,
+    "end_scale": 1.0,
+    "reason": "**默认不推（1.0→1.0）**：2026-11-24 用户反馈「医生原片放大」，指的是原来的全片 5% 缓推。口播片镜头本来就稳，再加缓慢放大，观众会觉得画面一直在变、而且图与真人的比例关系失真。想要一点呼吸感就把 end_scale 调到 1.02～1.05，幅度越大越明显（1.05 在 60 秒片末段能看出来）。"
+  },
+  "stickers": [
+    {
+      "index": 1,
+      "t": 6.34,
+      "duration": 2.2,
+      "kind": "jianying",
+      "resource_id": "7451807236067773734",
+      "name": "重点提示指引",
+      "side": "right",
+      "scale": 0.42,
+      "transform_x": 0.22,
+      "transform_y": 0.12,
+      "semantic_anchor": "对应字幕句首",
+      "animation": "弹近",
+      "animation_duration": "0.30s",
+      "bounce_keyframes": [
+        [
+          "0s",
+          0.244
+        ],
+        [
+          "0.15s",
+          0.496
+        ],
+        [
+          "0.30s",
+          0.42
+        ]
+      ],
+      "volume": 0
+    },
+    {
+      "index": 2,
+      "t": 44.44,
+      "duration": 2.2,
+      "kind": "jianying",
+      "resource_id": "7442247149083036939",
+      "name": "互动引导-正确绿色对号打勾",
+      "side": "left",
+      "scale": 0.42,
+      "transform_x": -0.22,
+      "transform_y": 0.07,
+      "semantic_anchor": "对应字幕句首",
+      "animation": "弹近",
+      "animation_duration": "0.30s",
+      "bounce_keyframes": [
+        [
+          "0s",
+          0.244
+        ],
+        [
+          "0.15s",
+          0.496
+        ],
+        [
+          "0.30s",
+          0.42
+        ]
+      ],
+      "volume": 0
+    }
+  ],
+  "notes": [
+    "【贴纸必看】只写 resource_id，**不要写 file**：本地透明 PNG 不是剪映素材库贴纸，工程里是一条普通视频轨，打开剪映根本看不到「素材库那种」贴纸效果——用户 2026-11-13 就是这么踩的。要成品效果就走 `sync_jianying_stickers.py --plan 字幕.json`（默认 10 条，按时间均匀抽样、同 id 8 秒内不重复）。",
+    "贴纸数量建议 6–10 条，全片均匀分布；只堆开头会让后半段很空。",
+    "t 一律取对应字幕句首，不要按关键词自己找时间；字幕重排后贴纸必须跟着重排。",
+    "**别让贴纸重叠**：同轨任意重叠（哪怕 0.012s）都会让 pyJianYingDraft 抛 SegmentOverlap、整个工程构建失败。构建器会自动裁短相接，但配置里就别写重叠。",
+    "bounce_keyframes 的数值是绝对值（scale × 0.58 / 1.18 / 1.0），不是倍率；写 0.58/1.18/1.0 会把贴纸放大到失控。",
+    "transform_x 左右交替（±0.22）；transform_y 0.07–0.12 可避开顶标题 0.84、字幕 -0.20、免责声明 -0.91 与医生脸。",
+    "字幕动效三档，改 subtitle_animation 即可（不用改代码）：① 克制档（当前，只渐显/渐隐）；② 半跟随样板：intro 渐显 + bounce_keyframes [[0s,1.00],[0.12s,1.05],[0.26s,1.00]] + bounce_on_indices 列约两成核心句序号（不写该键才会全句都弹）；③ 全静态：整块删掉。",
+    "描边与阴影已固定在构建器里（0.092 / alpha 0.55 / distance 3，取自壬医生医生那条爆款字幕），不需要在配置里写。",
+    "【特效】effects_enabled 默认 false，特效轨不建。医疗科普里叠发光/光晕一眼假（用户 2026-11-13 明确要去掉）；确实要开才写 true 并在 effects 里列名字（只认 VideoSceneEffectType 枚举）。"
+  ],
+  "subtitle_highlight": {
+    "enabled": true,
+    "color": [
+      1.0,
+      0.8314,
+      0.0
+    ],
+    "max_per_line": 2,
+    "repeat_cap": 2,
+    "repeat_gap": 2,
+    "words": [],
+    "note": "关键词变黄 #FFD400。自动顺序：手动 words > 数字量词（含中文「两周/三种」）> 病名词表 > jieba 术语 > 警告词；警告词每句最多 1 个，避免整条花掉。jieba 术语是「词表外的病名/术语」这一档：装了 jieba 才生效，没装自动跳过",
+    "sentence": {
+      "enabled": true,
+      "color": [
+        1.0,
+        0.8314,
+        0.0
+      ],
+      "neg_color": [
+        1.0,
+        0.2353,
+        0.1765
+      ],
+      "min_score": 3,
+      "per_30s": 3.5,
+      "max_ratio": 0.25,
+      "max_neg_ratio": 0.4,
+      "min_gap": 2,
+      "word_contrast": false,
+      "note": "关键句整句异色：强调/结论/钩子用黄 #FFD400，警告/否定句用红 #FF3C2D。密度按**每 30 秒 3–4 句**（per_30s 3.5），再与条数比例 max_ratio 25% 取小；红色另限 40%（max_neg_ratio）；相邻两句不同时上色（min_gap 2）。关键句默认整句一色、不叠词色（word_contrast false）—— 一句里又是整句黄又是词红，会把普通句的关键词高亮盖掉"
+    },
+    "auto": [
+      "manual",
+      "number",
+      "topic",
+      "warning",
+      "jieba"
+    ],
+    "terms_note": "auto 里的 jieba = 从全片逐字稿抽术语（词性 n/nz/vn/an + TF-IDF，低于头条词 26% 权重的丢掉）。装没装 jieba 都跑得通：没装就退回到只有词表 + 数字 + 警告词。terms_topk / terms_floor 可调术语数量与门槛",
+    "repeat_note": "同一个词全片最多黄 repeat_cap 次（默认按片长自动：≤90s 两 2 次、长片 3 次；写 0 = 不限次）。用满后同句还有别的候选就换一个，不空着；两次之间至少隔 repeat_gap 句，避免连着两句都黄同一个词。manual 指定的词不受此限"
+  },
+  "insert_motion": {
+    "enabled": true,
+    "outro": "渐隐",
+    "outro_duration": "0.1s",
+    "ken_burns_ratio": 0,
+    "photo_only": true,
+    "reason": "INSERT_MOTION_V1：图片插入素材只做「快速渐显进 + 快速渐隐出」，进出场各 0.1s（剪映动画最短档，再短就没有过渡了）。**推拉关键帧默认关闭（ken_burns_ratio=0）**：2026-11-24 实测加了 uniform_scale 关键帧后，带 clip.scale 的小窗尺寸失控（图片被放大、原片看着也被放大、图片出现很慢）。根因是 pyJianYingDraft 把 uniform_scale 关键帧转成 scale_x 并置 uniform_scale.on=true，与 clip.scale 两套缩放并存，剪映以哪套为准不可控。",
+    "intro": "渐显",
+    "intro_duration": "0.1s"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "version": "cover_style_profile_v1",
+  "measured": false,
+  "source": {
+    "kind": "team_baseline",
+    "note": "没有该医生样片封面时的兜底版式：两行 + 白半透明横条 + 黑色下划线，配色走上行白/下行黄。取自 2026-11-13 实跑封面（丁医生 70.43s 抽帧）。不是任何一位医生的专属风格，有样片时必须用 analyze 量该医生自己的行位置与字号。"
+  },
+  "line_palette": {
+    "enabled": true,
+    "mode": "stack",
+    "colors": [
+      [255, 255, 255],
+      [255, 212, 0]
+    ],
+    "accent_rows": "last",
+    "keyword_highlight": false,
+    "source": "team_default",
+    "note": "这是**没有该医生样片时**的团队默认：上行白、下行黄，只有末行黄（3 行以上=前全白/末行黄，单行=黄）。有样片时 analyze 会按样片自动判定单色/双色并覆写本字段——样片单色就单色原样，双色就照样片上下顺序。封面不做行内关键词高亮（那是视频字幕的做法）。想强制别的配色，build 时用 --line-colors。"
+  },
+  "bands": [
+    {
+      "y_ratio": 0.6,
+      "font_ratio": 0.05,
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "color_name": "白色",
+      "align": "center",
+      "x_ratio": 0.5,
+      "stroke_ratio": 0.09,
+      "underline": null
+    },
+    {
+      "y_ratio": 0.663,
+      "font_ratio": 0.0438,
+      "color": [
+        255,
+        212,
+        0
+      ],
+      "color_name": "黄色",
+      "align": "center",
+      "x_ratio": 0.5,
+      "stroke_ratio": 0.09,
+      "underline": {
+        "color": [
+          26,
+          26,
+          26
+        ],
+        "thickness_ratio": 0.0026,
+        "gap_ratio": 0.027
+      }
+    }
+  ],
+  "decor": {
+    "type": "white_glass",
+    "top_ratio": 0.58,
+    "height_ratio": 0.135,
+    "alpha": 0.48
+  }
+}

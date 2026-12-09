@@ -1,0 +1,100 @@
+{
+  "rule_id": "ASR_DEPLOY_V1",
+  "version": "1.1",
+  "created": "2026-11-11",
+  "authority": "语音转写部署的唯一事实来源。模型、模型目录、下载源、计算类型都以这里为准，脚本不写死。",
+  "why": "插入点锚在「真实语音的词边界」上，词级时间戳只能靠 ASR 产出。没有 ASR 就退回字幕时间，字幕一偏画面就偏——这正是员工反馈的「素材和说话对不上」。所以 ASR 不是可选项，是阶段 B 的前置条件。",
+  "model_default": "small",
+  "model_for_long": "large-v3-turbo",
+  "long_threshold_sec": 300,
+  "beam_size": 5,
+  "asr_jobs": 0,
+  "model_dir": "",
+  "hf_endpoint": "https://hf-mirror.com",
+  "compute_type": "int8",
+  "device": "cpu",
+  "install_index_url": "https://mirrors.cloud.tencent.com/pypi/simple/",
+  "install_packages": [
+    "faster-whisper",
+    "pillow",
+    "pyJianYingDraft",
+    "imageio-ffmpeg",
+    "av<19"
+  ],
+  "model_notes": {
+    "small": "实测 464MB（原约 480MB 的判断准确），CPU 上 20 秒口播约十几秒转完，中文短句够用，日常默认。",
+    "large-v3-turbo": "约 1.6GB，口音重 / 语速快 / 长片更稳，重点片再用。",
+    "note": "两个模型可同时装，脚本按 --model 或时长自动挑；模型目录可放共享盘，多人复用不必重复下载。"
+  },
+  "auto_install": {
+    "enabled": true,
+    "trigger": "missing_faster_whisper_or_model",
+    "max_model_mb": 1000,
+    "note": "同事第一次跑之前，envprep 预检发现没装 faster-whisper 会直接 pip 装（v2.107 起必需，与 jieba 同等对待），装完立刻下 small 权重；不需要任何人手动执行命令，也不必一格一格发模型包。只自动装 small，不自动装 large-v3-turbo（避免悄悄吃掉几个 G）。给了 --words（已有词级时间戳）时整套跳过，不装不下载。装失败时提示双击 install_asr.cmd 重试，并保留「一台机器跑转写、其他人 --words 引用」的兜底。网络受限时把 enabled 改成 false 即恢复手动。"
+  },
+  "team_deploy": {
+    "recommended": "一台机器装模型跑转写，把 asr-words.json 发给其他人 --words 引用，零安装。",
+    "independent": "每台机器装一次 faster-whisper + small 模型（几百 MB），首次运行自动下载。",
+    "shared_dir": "模型放共享盘（如 \\\\nas\\models\\faster-whisper），所有人指向同一 --model-dir，只下一次。",
+    "note": "三条都能用，按团队网络与人数选；不必人人都装 large 模型。"
+  },
+  "env": {
+    "HF_ENDPOINT": "国内直连 huggingface.co 多半超时，用 hf-mirror.com 镜像；脚本会自动设置，已设置则不覆盖。",
+    "WHISPER_MODEL_DIR": "可用环境变量临时覆盖 model_dir，方便换机。"
+  },
+  "install_mirrors": [
+    {
+      "index": "https://mirrors.cloud.tencent.com/pypi/simple/",
+      "measured_kb_s": 4391.2,
+      "note": "实测最快，2026-11-11"
+    },
+    {
+      "index": "https://pypi.org/simple/",
+      "measured_kb_s": 1179.5,
+      "note": "官方源，可用但慢一档"
+    },
+    {
+      "index": "https://mirrors.ustc.edu.cn/pypi/simple/",
+      "measured_kb_s": 784.5,
+      "note": "中科大，可用"
+    },
+    {
+      "index": "https://mirrors.aliyun.com/pypi/simple/",
+      "measured_kb_s": 191.8,
+      "note": "索引很快但大文件极慢，装大包会像卡死"
+    },
+    {
+      "index": "https://pypi.tuna.tsinghua.edu.cn/simple/",
+      "measured_kb_s": 0.0,
+      "note": "本机 Range 请求 403；且曾缺 cp313 的 ctranslate2"
+    }
+  ],
+  "known_pitfalls": {
+    "av_19_breaks_faster_whisper": {
+      "symptom": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
+      "cause": "PyAV 19 改了 av.open 的签名，faster-whisper 1.2.1 仍传 metadata_errors",
+      "fix": "pip install \"av<19\"（实测 18.1.0 正常）",
+      "verified": "2026-11-11，Python 3.13.14 + faster-whisper 1.2.1 + av 18.1.0"
+    },
+    "aliyun_slow_for_big_wheels": {
+      "symptom": "pip 装 faster-whisper 十几分钟没动静，看起来像卡死",
+      "cause": "阿里云索引 0.1s 响应，但大文件实测约 190KB/s；ctranslate2 20MB + onnxruntime + av 28MB 合计要十几分钟",
+      "fix": "换腾讯云镜像实测 4.4MB/s，同样的包 45 秒装完；用 setup_asr.py --probe-mirrors 现场测"
+    },
+    "tuna_missing_cp313": {
+      "symptom": "ERROR: No matching distribution found for ctranslate2",
+      "cause": "清华源当时没有 cp313 版本；不是网络问题",
+      "fix": "换有本机 Python 版本 wheel 的源；setup_asr.py 选源时会先校验 wheel 是否匹配"
+    }
+  },
+  "quality_note": "small 模型对医疗词识别不稳（实测把「癌变」听成「矮便」、「尿频尿急」听成「尿瓶尿急」）。但字幕文本来自逐字稿强制对齐，ASR 只提供时间；所以文本错不影响成片字幕，真正受影响的是词边界精度。重点片建议 large-v3-turbo。",
+  "perf_notes": {
+    "measured_on": "i5-12400F / 12 线程 / small / int8 / 89.76s 1080p 片，2026-11-16",
+    "model_load_2_67s": "每次 new WhisperModel() 都要重读 460MB 权重，实测 2.67s。批量 15 条就是白等 40 秒，而且这 40 秒不产出任何东西。现在按线程缓存（ASR_MODEL_CACHE_V1），同一进程里只加载一次：实测第 1 次 6.99s、第 2 次 3.86s。",
+    "single_file_3_97s": "单条转写全 12 线程最快（3.97s）。所以「并行」不会让单条更快，只让一批更早跑完。",
+    "parallel_1_4x": "两路各 6 线程：各 5.6s，吞吐 1.4x；三路各 4 线程：各 7.6s，吞吐 1.56x。再多开始互相拖。asr_jobs=0 时按核数取 min(3, cpu//4)。",
+    "do_not_share_instance": "同实例两线程会互抢线程：同一条片子 7.02s，而两个实例各 3 线程只要 5.62s。所以按线程各持一个实例，别共享。",
+    "beam_size_1_is_1_5x": "beam_size=1 比 5 快约 1.5 倍（2.95s vs 4.48s），代价是个别字更差。字幕文本来自逐字稿，文本错不影响成片，但会影响文案配对，所以默认仍用 5；批量配对赶时间可临时 --beam-size 1。",
+    "cache_first": "已转过的片子按 输出/_asr/<片名>.json 命中直接跳过，不重复算；换模型/换 beam 想重算就删掉这个目录。"
+  }
+}

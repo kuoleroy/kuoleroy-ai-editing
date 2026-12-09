@@ -1,0 +1,85 @@
+{
+  "rule_id": "KEYWORD_CUT_V1",
+  "version": "2.0",
+  "title": "声音不打断，画面卡关键词",
+  "replaces": "SENTENCE_GATE_V1",
+  "applies_to": [
+    "stage_A",
+    "stage_B"
+  ],
+  "why": "数字人口播是「画面可换、声音不换」的 B-roll 结构：插入素材静音铺在画面上，口播原声继续讲。所以真正不能断的是声音，不是画面。画面卡在这一句说到关键词的瞬间切进去，观众看到的就是正在说的东西；等整句读完再切，反而常常错过语义对应点，素材显得与内容无关。",
+  "correction": "旧 SENTENCE_GATE_V1 把「等这句读完」误读成「画面必须等句末之后」，已在 v1.9 废弃。",
+  "authority": "本文件是「素材切入时机」的唯一事实来源。其他文档与脚本只引用 rule_id，不另行定义数值或容差；改规则只改这里。",
+  "audio_rules": {
+    "volume": 0,
+    "hard": true,
+    "meaning": "插入素材一律静音（保留音轨、音量 0），口播原声全程不中断、不被盖住、不被切碎。",
+    "never": [
+      "素材原声一并用",
+      "用素材声音盖住口播",
+      "为了迁就素材把口播切成碎片"
+    ]
+  },
+  "hard_rules": [
+    "插入素材必须 volume=0：声音不打断口播（这是「等这句读完」的真正含义）",
+    "画面允许在句中切入，卡在这一句说到关键词的瞬间（allow_in_sentence_cut）",
+    "切点必须落在词边界上，禁止切在词中间（半个词的音还没说完，画面与语义对不上）",
+    "同一素材不重复使用；同轨插入区间零重叠；片尾最后 0.5s 内不插",
+    "片头卡放 0s（第一句开口之前），此时没有词被打断",
+    "没有关键词命中时退到该句首字的词边界，不猜秒数"
+  ],
+  "stage_b": {
+    "anchor": "关键词第一个字的 ASR start（词级时间戳，真实语音）",
+    "allow_mid_sentence": true,
+    "boundary_tolerance_sec": 0.12,
+    "min_offset_sec": -0.12,
+    "max_offset_sec": 0.12,
+    "recommended_offset_sec": 0.0,
+    "window": "任一词边界 [词 start - 0.12, 词 start + 0.12]；关键词边界优先，句中合法",
+    "keyword_source": "该句文本里最早出现的、与入选素材主题命中的 2-gram；无命中时用素材文件名有效词；再无则退句首",
+    "no_keyword_fallback": "该句第一个字的 ASR start",
+    "min_gap_rule": "相邻插入点间隔 >= 单条插入时长（1.7–2.4s）",
+    "opening_card": "t <= 第一句 start 且 t <= 3.0s 时豁免，仅片头卡",
+    "tail_protect_sec": 0.5,
+    "enforced_by": [
+      "select_inserts.py --scan / --apply / --verify 的 keyword_boundary 门禁",
+      "build_insert_draft.py 复用同一个 verify，门禁自动继承"
+    ],
+    "on_fail": "退出码 2，停止批量与交付；把切入点挪到最近的词边界（优先关键词）"
+  },
+  "timing_source": {
+    "anchor_source": "ASR 词级时间戳（真实语音）",
+    "not": "字幕事件的 start/end —— 字幕是对齐产物，可能因插值/改稿偏移",
+    "why": "插入点跟着字幕走，字幕错 0.5s 画面就错 0.5s，于是「画面说的和听到的对不上」。",
+    "fallback": "没有词级时间戳时退回字幕时间，但必须在报告里标 subtitle_only 并要求补 ASR。"
+  },
+  "cut_back": {
+    "hard": false,
+    "hint": "素材结束回原片也尽量落在词边界，优先落在下一个关键词之前，避免盖掉后面半句的关键信息。"
+  },
+  "stage_a": {
+    "no_timeline": true,
+    "expression": "第 N 句（说到「<关键词>」时切入）",
+    "cue": "听到这一句说到关键词的瞬间就把素材切进去；声音不要动，素材静音铺画面",
+    "forbidden": [
+      "按秒数猜插入点（阶段 A 无词级 ASR 时间戳）",
+      "切在半句话/半个词中间",
+      "把「这一句配什么素材」理解成「这一句开头就切」",
+      "让素材自带声音盖住口播"
+    ],
+    "list_column": "插入时机",
+    "human_check": "闭眼只听声音：口播必须连贯、没有被打断、没有素材原声；再看画面：素材出现时正在说的就是它的内容",
+    "enforced_by": [
+      "剪辑清单.md 每句固定提示与顶部统一规则",
+      "素材匹配候选.csv 的「插入时机」列",
+      "insert_points_候选.json 的 insert_at_keyword / timing_rule / target_in=null"
+    ],
+    "upgrade": "阶段 B 条件齐备后由 select_inserts.py 用 ASR 词边界做机器校验；阶段 A 不写 target_in、不写 plan.json"
+  },
+  "duration_range": {
+    "min": 1.7,
+    "max": 2.4,
+    "typical": 2.0,
+    "why": "插入素材时长区间。select_inserts 的 MIN/MAX_DURATION 与 build_insert_draft 的字幕对齐上限必须同源读这里，否则会出现「对齐放宽到 6s、门禁还卡 1.7–2.4」自相矛盾（v2.123 实跑 13 条全中）。"
+  }
+}

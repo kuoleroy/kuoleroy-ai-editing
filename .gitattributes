@@ -1,0 +1,9 @@
+# 脚本与文档统一 LF；Windows 批处理必须 CRLF
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.zip binary
+*.png binary
+*.jpg binary
+*.wav binary
+*.mp4 binary

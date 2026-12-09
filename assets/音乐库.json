@@ -1,0 +1,153 @@
+{
+  "version": "BGM_LIBRARY_V1",
+  "generated_at": "2026-11-12 17:53",
+  "root_hint": "",
+  "count": 8,
+  "license_summary": {
+    "total": 8,
+    "commercial_ok": 2,
+    "unknown_license": 6,
+    "duration_known": 8
+  },
+  "volume_percent_default": 12,
+  "note": "BGM 走本地文件（草稿里是 extract_music + path），不是剪映音乐库的 resource_id。commercial_ok=false 的曲目依 ONLINE_ASSETS_V1 禁止商用，只能内部试听。",
+  "items": [
+    {
+      "file": "bgm_Bob_mixkit_bgm.mp3",
+      "name": "Bob",
+      "tags": [],
+      "duration_sec": 121.89,
+      "duration_source": "estimate",
+      "size_bytes": 3900513,
+      "license": "Mixkit Free License",
+      "license_grade": "safe",
+      "commercial_ok": true,
+      "source": "https://mixkit.co/free-stock-music/funk/",
+      "author": "Michael Ramir C.",
+      "note": "自动补采落盘。来源可追溯；如需替换或补授权，按 download_url 回源。"
+    },
+    {
+      "file": "bgm_Keep-the-Funk-ON_mixkit_bgm.mp3",
+      "name": "Keep-the-Funk-ON",
+      "tags": [
+        "funk"
+      ],
+      "duration_sec": 150.96,
+      "duration_source": "xing",
+      "size_bytes": 4831652,
+      "license": "Mixkit Free License",
+      "license_grade": "safe",
+      "commercial_ok": true,
+      "source": "https://mixkit.co/free-stock-music/funk/",
+      "author": "Michael Ramir C.",
+      "note": "自动补采落盘。来源可追溯；如需替换或补授权，按 download_url 回源。"
+    },
+    {
+      "file": "鼓点_强节拍卡点_471.mp3",
+      "name": "鼓点 强节拍卡点",
+      "tags": [
+        "卡点",
+        "鼓点"
+      ],
+      "duration_sec": 98.77,
+      "duration_source": "xing",
+      "size_bytes": 3161487,
+      "license": "unknown",
+      "license_grade": "unknown",
+      "commercial_ok": false,
+      "source": "Mixkit（ID 编号体系吻合，未证实）",
+      "author": null,
+      "note": "在线下载但未记录来源站点与许可。按 ONLINE_ASSETS_V1，许可不明=禁止商用，当前仅可内部试听。"
+    },
+    {
+      "file": "鼓点_推进感放克_989.mp3",
+      "name": "鼓点 推进感放克",
+      "tags": [
+        "鼓点",
+        "推进",
+        "放克"
+      ],
+      "duration_sec": 89.18,
+      "duration_source": "xing",
+      "size_bytes": 2854705,
+      "license": "unknown",
+      "license_grade": "unknown",
+      "commercial_ok": false,
+      "source": "Mixkit（ID 编号体系吻合，未证实）",
+      "author": null,
+      "note": "在线下载但未记录来源站点与许可。按 ONLINE_ASSETS_V1，许可不明=禁止商用，当前仅可内部试听。"
+    },
+    {
+      "file": "鼓点_昂扬收尾_32.mp3",
+      "name": "鼓点 昂扬收尾",
+      "tags": [
+        "鼓点",
+        "昂扬",
+        "收尾"
+      ],
+      "duration_sec": 102.19,
+      "duration_source": "xing",
+      "size_bytes": 3270947,
+      "license": "unknown",
+      "license_grade": "unknown",
+      "commercial_ok": false,
+      "source": "Mixkit（ID 编号体系吻合，未证实）",
+      "author": null,
+      "note": "在线下载但未记录来源站点与许可。按 ONLINE_ASSETS_V1，许可不明=禁止商用，当前仅可内部试听。"
+    },
+    {
+      "file": "鼓点_明快推进_872.mp3",
+      "name": "鼓点 明快推进",
+      "tags": [
+        "鼓点",
+        "推进",
+        "明快"
+      ],
+      "duration_sec": 88.42,
+      "duration_source": "xing",
+      "size_bytes": 2830463,
+      "license": "unknown",
+      "license_grade": "unknown",
+      "commercial_ok": false,
+      "source": "Mixkit（ID 编号体系吻合，未证实）",
+      "author": null,
+      "note": "在线下载但未记录来源站点与许可。按 ONLINE_ASSETS_V1，许可不明=禁止商用，当前仅可内部试听。"
+    },
+    {
+      "file": "鼓点_正向节奏底_1167.mp3",
+      "name": "鼓点 正向节奏底",
+      "tags": [
+        "鼓点",
+        "正向",
+        "节奏"
+      ],
+      "duration_sec": 95.14,
+      "duration_source": "xing",
+      "size_bytes": 3045294,
+      "license": "unknown",
+      "license_grade": "unknown",
+      "commercial_ok": false,
+      "source": "Mixkit（ID 编号体系吻合，未证实）",
+      "author": null,
+      "note": "在线下载但未记录来源站点与许可。按 ONLINE_ASSETS_V1，许可不明=禁止商用，当前仅可内部试听。"
+    },
+    {
+      "file": "鼓点_轻快律动_729.mp3",
+      "name": "鼓点 轻快律动",
+      "tags": [
+        "鼓点",
+        "律动",
+        "轻快"
+      ],
+      "duration_sec": 96.89,
+      "duration_source": "estimate",
+      "size_bytes": 3875525,
+      "license": "unknown",
+      "license_grade": "unknown",
+      "commercial_ok": false,
+      "source": "Mixkit（ID 编号体系吻合，未证实）",
+      "author": null,
+      "note": "在线下载但未记录来源站点与许可。按 ONLINE_ASSETS_V1，许可不明=禁止商用，当前仅可内部试听。"
+    }
+  ]
+}

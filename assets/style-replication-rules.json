@@ -1,0 +1,55 @@
+{
+  "rule_id": "STYLE_REPLICA_V1",
+  "version": "1.1",
+  "created": "2026-11-10",
+  "updated": "2026-11-10",
+  "applies_to": ["阶段B", "run_pipeline"],
+  "reference_priority": [
+    "sample_video (样片库 SAMPLE_LIBRARY_V1，团队默认)",
+    "reference_project_plaintext (有就用，精确数值加分，不强制)",
+    "company_baseline"
+  ],
+  "sample_library": {
+    "rule_id": "SAMPLE_LIBRARY_V1",
+    "source": "assets/sample-library-rules.json",
+    "doc": "references/样片库规范.md",
+    "default": true,
+    "note": "团队不要求导出剪映工程；参考只认样片成片与封面。样片选择与降级由 pick_sample.py 负责。"
+  },
+  "hard_rules": {
+    "narrative_order": "复刻参考成片/工程的叙事顺序与每个镜头的功能，不得随意更改整体叙事结构。",
+    "beat_and_shot": "卡点节拍、长短镜搭配对齐参考；单镜默认时长取参考 avg_shot_seconds，夹在 1.7-2.4s。",
+    "subtitle_style": "字幕字体、字号、出现/消失动画、配色对齐参考；读不到则逐帧目视对齐并登记待确认。",
+    "transitions_filters_ratio": "转场、滤镜调色、画面比例、横屏原片裁切方式对齐参考。",
+    "audio_mix": "BGM 选择与音量配比（原声 / BGM / 音效）对齐参考。",
+    "footage_selection": "优先画质稳定、主体清晰、镜头功能匹配的片段；剔除抖动、模糊、重复废片。",
+    "timeline": "时间线逻辑贴近参考工程；工程不可读时以优秀成片作为唯一风格模板。",
+    "copy_proofread": "先按实际素材校对文案，删除多余气口与重复语句，再进入配片；自动剪见 TRIM_REMAP_V1（apply_trim.py），剪完时间戳与逐字稿同步重排。",
+    "sfx_sticker": "按参考加入合适音效与贴纸；贴纸不得遮挡人脸。",
+    "cover": "按封面工程文案制作封面，并放入封面槽。"
+  },
+  "measurable_from_video": [
+    "canvas",
+    "fps",
+    "duration",
+    "avg_shot_seconds(scene_detection)",
+    "loudness_lufs"
+  ],
+  "unmeasurable_from_video": [
+    "font_family",
+    "font_size",
+    "subtitle_animation",
+    "filter_name",
+    "transition_type",
+    "sticker_layout",
+    "bgm_track_name"
+  ],
+  "degrade": "样片缺失时退同医生另一类型样片（type_missing），再无则退公司基线（no_sample）；参考工程是加密草稿时直接用样片，不报错不追问。不得猜参数、不得假装已对齐。",
+  "tie_break": "参数冲突时以该医生的样片为准，并在验收报告注明偏差与 degraded_from。",
+  "never": [
+    "不跨医生借用样片",
+    "不把样片当插入素材放进时间线",
+    "不因为员工没有剪映工程而拒绝出片"
+  ],
+  "note": "唯一事实来源。脚本与文档都引用 STYLE_REPLICA_V1；改判定只改这一处。"
+}

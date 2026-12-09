@@ -1,0 +1,13 @@
+繁简对照数据来源
+================================================================
+文件：TSCharacters.txt（繁→简单字，5062 行）、TSPhrases.txt（繁→简词组，505 行）
+来源：OpenCC（Open Chinese Convert）data/dictionary/
+       https://github.com/BYVoid/OpenCC
+许可：Apache License 2.0
+取用时间：2026-11-16
+说明：原样保留，未做修改。转换规则见 scripts/zh.py。
+
+为什么不用 pip 装 opencc / zhconv
+----------------------------------------------------------------
+技能包要能在同事机器上双击就跑，不能要求装编译环境或联网 pip。
+这两份是纯文本表，读进来建 dict 即可，零新增依赖。

@@ -1,0 +1,4522 @@
+{
+ "version": "JY_STATIC_TABLE_V1",
+ "kind": "transition",
+ "panel": "转场",
+ "captured_at": "2026-11-12 17:21:09",
+ "source": "pyJianYingDraft.TransitionType（剪映 11.7 静态表，含写草稿必需的短 effect_id）",
+ "note": "这些名字可直接写进任务单；in_panel_library=true 表示剪映面板缓存里也有同 id，好看封面/看分类时去 assets/素材库.json 查",
+ "count": 451,
+ "in_panel_library": 118,
+ "items": [
+  {
+   "name": "上下翻页",
+   "enum_name": "上下翻页",
+   "resource_id": "7397337005387944457",
+   "effect_id": "77055399",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "上移",
+   "enum_name": "上移",
+   "resource_id": "6724846395116753416",
+   "effect_id": "2917279",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "下移",
+   "enum_name": "下移",
+   "resource_id": "6724849276100284942",
+   "effect_id": "2917280",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "云朵",
+   "enum_name": "云朵",
+   "resource_id": "6955722927161479694",
+   "effect_id": "2912469",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "云朵 II",
+   "enum_name": "云朵_II",
+   "resource_id": "6955760408737092132",
+   "effect_id": "2912470",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "倒影",
+   "enum_name": "倒影",
+   "resource_id": "6748313807031898627",
+   "effect_id": "369691",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "六边形变焦",
+   "enum_name": "六边形变焦",
+   "resource_id": "7182413216276812346",
+   "effect_id": "7824963",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "分割 II",
+   "enum_name": "分割_II",
+   "resource_id": "6969782622868214302",
+   "effect_id": "4211740",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "分割 III",
+   "enum_name": "分割_III",
+   "resource_id": "6969793843403166215",
+   "effect_id": "4211739",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "分割 IV",
+   "enum_name": "分割_IV",
+   "resource_id": "6969793934356648455",
+   "effect_id": "4211738",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "前后对比 II",
+   "enum_name": "前后对比_II",
+   "resource_id": "7299290706277831218",
+   "effect_id": "28895844",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "动漫漩涡",
+   "enum_name": "动漫漩涡",
+   "resource_id": "6858191448827761160",
+   "effect_id": "878913",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "卡片弹出",
+   "enum_name": "卡片弹出",
+   "resource_id": "7384334283659285032",
+   "effect_id": "72605929",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "发光变焦",
+   "enum_name": "发光变焦",
+   "resource_id": "7402999668767986191",
+   "effect_id": "79046595",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "叠加",
+   "enum_name": "叠加",
+   "resource_id": "6914112332205396488",
+   "effect_id": "1003369",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "叠化",
+   "enum_name": "叠化",
+   "resource_id": "6724845717472416269",
+   "effect_id": "322577",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "叠化扭曲",
+   "enum_name": "叠化扭曲",
+   "resource_id": "7439255870896083466",
+   "effect_id": "92006146",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "右移",
+   "enum_name": "右移",
+   "resource_id": "6726711296063967748",
+   "effect_id": "2917287",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "向上",
+   "enum_name": "向上",
+   "resource_id": "6724227090872275463",
+   "effect_id": "359459",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "向上擦除",
+   "enum_name": "向上擦除",
+   "resource_id": "6724849456891564557",
+   "effect_id": "2917281",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "向下",
+   "enum_name": "向下",
+   "resource_id": "6724227330190873100",
+   "effect_id": "359449",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "向下拖拽",
+   "enum_name": "向下拖拽",
+   "resource_id": "7199528468244075067",
+   "effect_id": "9382531",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "向下擦除",
+   "enum_name": "向下擦除",
+   "resource_id": "6724849752921346573",
+   "effect_id": "2917282",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "向下流动",
+   "enum_name": "向下流动",
+   "resource_id": "6858191469807669773",
+   "effect_id": "878912",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "向右",
+   "enum_name": "向右",
+   "resource_id": "6724227599616184836",
+   "effect_id": "359527",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "向右上",
+   "enum_name": "向右上",
+   "resource_id": "6724227870559834635",
+   "effect_id": "359567",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "向右下",
+   "enum_name": "向右下",
+   "resource_id": "6724228621742903815",
+   "effect_id": "359537",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "向右擦除",
+   "enum_name": "向右擦除",
+   "resource_id": "6724849898857959950",
+   "effect_id": "2917284",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "向左",
+   "enum_name": "向左",
+   "resource_id": "6724227717195108867",
+   "effect_id": "359529",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "向左上",
+   "enum_name": "向左上",
+   "resource_id": "6724230442679013902",
+   "effect_id": "359533",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "向左下",
+   "enum_name": "向左下",
+   "resource_id": "6724230577211314695",
+   "effect_id": "359535",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "向左擦除",
+   "enum_name": "向左擦除",
+   "resource_id": "6724849999336706573",
+   "effect_id": "2917283",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "吸入",
+   "enum_name": "吸入",
+   "resource_id": "7246288124110705209",
+   "effect_id": "15653345",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "回忆 II",
+   "enum_name": "回忆_II",
+   "resource_id": "6748220462746046989",
+   "effect_id": "4211779",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "回忆下滑",
+   "enum_name": "回忆下滑",
+   "resource_id": "7309840407406318117",
+   "effect_id": "33106283",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "圆形扫描",
+   "enum_name": "圆形扫描",
+   "resource_id": "6851775006418932238",
+   "effect_id": "813992",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "圆形遮罩 II",
+   "enum_name": "圆形遮罩_II",
+   "resource_id": "6724850215364334083",
+   "effect_id": "2916675",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "大圆盘",
+   "enum_name": "大圆盘",
+   "resource_id": "7362104359682839055",
+   "effect_id": "59713023",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "岁月的痕迹",
+   "enum_name": "岁月的痕迹",
+   "resource_id": "6982750240663147044",
+   "effect_id": "1185194",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "左下角 II",
+   "enum_name": "左下角_II",
+   "resource_id": "7304868316252738098",
+   "effect_id": "30874190",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "左移",
+   "enum_name": "左移",
+   "resource_id": "6726711499676455435",
+   "effect_id": "2917286",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "开幕",
+   "enum_name": "开幕",
+   "resource_id": "6750893890712113677",
+   "effect_id": "391781",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "弹动发光",
+   "enum_name": "弹动发光",
+   "resource_id": "7347897562436735503",
+   "effect_id": "51950360",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "微抖动",
+   "enum_name": "微抖动",
+   "resource_id": "7368739347845091877",
+   "effect_id": "63860874",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "心形叠化",
+   "enum_name": "心形叠化",
+   "resource_id": "7264829174601224764",
+   "effect_id": "20224653",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "快涂擦除",
+   "enum_name": "快涂擦除",
+   "resource_id": "7450031573954466331",
+   "effect_id": "97482742",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "快门",
+   "enum_name": "快门",
+   "resource_id": "6882983860615778823",
+   "effect_id": "2917720",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "扭曲弹动",
+   "enum_name": "扭曲弹动",
+   "resource_id": "7402970650379293199",
+   "effect_id": "79044291",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "抖动",
+   "enum_name": "抖动",
+   "resource_id": "7252544245444121148",
+   "effect_id": "17223925",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "抖动 II",
+   "enum_name": "抖动_II",
+   "resource_id": "7252544309830881851",
+   "effect_id": "17223924",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "拉远",
+   "enum_name": "拉远",
+   "resource_id": "6724226338418332167",
+   "effect_id": "359365",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "拍摄器",
+   "enum_name": "拍摄器",
+   "resource_id": "7100849808784495135",
+   "effect_id": "2057168",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "推近",
+   "enum_name": "推近",
+   "resource_id": "6724226861666144779",
+   "effect_id": "359359",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "摇镜",
+   "enum_name": "摇镜",
+   "resource_id": "7305969268259033609",
+   "effect_id": "31254345",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "撕纸",
+   "enum_name": "撕纸",
+   "resource_id": "6875627914444935694",
+   "effect_id": "2912468",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "撕纸拉屏",
+   "enum_name": "撕纸拉屏",
+   "resource_id": "7254847807465460280",
+   "effect_id": "17934952",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "收缩抖动",
+   "enum_name": "收缩抖动",
+   "resource_id": "7347676775633130024",
+   "effect_id": "51859926",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "放大左移",
+   "enum_name": "放大左移",
+   "resource_id": "7347582471111709236",
+   "effect_id": "51784590",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1300000,
+   "is_overlap": true
+  },
+  {
+   "name": "放射",
+   "enum_name": "放射",
+   "resource_id": "6724239584663704071",
+   "effect_id": "4212630",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "故障",
+   "enum_name": "故障",
+   "resource_id": "6725771847444468236",
+   "effect_id": "2918080",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "新篇章 II",
+   "enum_name": "新篇章_II",
+   "resource_id": "7174754977544409657",
+   "effect_id": "7089435",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1600000,
+   "is_overlap": true
+  },
+  {
+   "name": "方形模糊",
+   "enum_name": "方形模糊",
+   "resource_id": "7122721406210544164",
+   "effect_id": "3686479",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "旋转拨盘",
+   "enum_name": "旋转拨盘",
+   "resource_id": "7368844683256009242",
+   "effect_id": "63924504",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "旋转翻页",
+   "enum_name": "旋转翻页",
+   "resource_id": "7320577375752688165",
+   "effect_id": "38717232",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "星光",
+   "enum_name": "星光",
+   "resource_id": "7177201869612126777",
+   "effect_id": "7339355",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "星星",
+   "enum_name": "星星",
+   "resource_id": "6751564373317128708",
+   "effect_id": "2916678",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "星星 II",
+   "enum_name": "星星_II",
+   "resource_id": "6789847494898487822",
+   "effect_id": "2916679",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "春日光斑",
+   "enum_name": "春日光斑",
+   "resource_id": "7330599151685603875",
+   "effect_id": "43351778",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "模糊",
+   "enum_name": "模糊",
+   "resource_id": "6911569618171597320",
+   "effect_id": "4212596",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "横向拉幕",
+   "enum_name": "横向拉幕",
+   "resource_id": "6724492948144132621",
+   "effect_id": "2917278",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "水墨",
+   "enum_name": "水墨",
+   "resource_id": "6789847231873683976",
+   "effect_id": "521328",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "水波卷动",
+   "enum_name": "水波卷动",
+   "resource_id": "6858191497280360973",
+   "effect_id": "878910",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "水波向右",
+   "enum_name": "水波向右",
+   "resource_id": "6858191510865711629",
+   "effect_id": "878909",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "水波向左",
+   "enum_name": "水波向左",
+   "resource_id": "6858191524312650248",
+   "effect_id": "878908",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "波光粼粼",
+   "enum_name": "波光粼粼",
+   "resource_id": "7361758664182469157",
+   "effect_id": "59511491",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1167000,
+   "is_overlap": true
+  },
+  {
+   "name": "波点向右",
+   "enum_name": "波点向右",
+   "resource_id": "6858191541706428941",
+   "effect_id": "878907",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "渐变擦除",
+   "enum_name": "渐变擦除",
+   "resource_id": "6919369138800431629",
+   "effect_id": "1017911",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "溶解推进",
+   "enum_name": "溶解推进",
+   "resource_id": "7348406367394206271",
+   "effect_id": "52246665",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 806000,
+   "is_overlap": true
+  },
+  {
+   "name": "滑动",
+   "enum_name": "滑动",
+   "resource_id": "6757982416649851399",
+   "effect_id": "4212349",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "滚动立方",
+   "enum_name": "滚动立方",
+   "resource_id": "7471167302029808138",
+   "effect_id": "105115378",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 733000,
+   "is_overlap": true
+  },
+  {
+   "name": "漩涡",
+   "enum_name": "漩涡",
+   "resource_id": "6851810799510360583",
+   "effect_id": "4211780",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "炫光",
+   "enum_name": "炫光",
+   "resource_id": "6726707814028284423",
+   "effect_id": "4202524",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "炫光 II",
+   "enum_name": "炫光_II",
+   "resource_id": "6950255790762496548",
+   "effect_id": "4202530",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "爱心",
+   "enum_name": "爱心",
+   "resource_id": "6748289440130535947",
+   "effect_id": "2916677",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "玻璃破碎 II",
+   "enum_name": "玻璃破碎_II",
+   "resource_id": "7249622034878042661",
+   "effect_id": "16373363",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "电流",
+   "enum_name": "电流",
+   "resource_id": "7402545346741539365",
+   "effect_id": "78884363",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1167000,
+   "is_overlap": true
+  },
+  {
+   "name": "画笔擦除",
+   "enum_name": "画笔擦除",
+   "resource_id": "6789846828788486664",
+   "effect_id": "2912467",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "白色烟雾",
+   "enum_name": "白色烟雾",
+   "resource_id": "6885646856672514567",
+   "effect_id": "947664",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "百叶窗",
+   "enum_name": "百叶窗",
+   "resource_id": "6789847331060584974",
+   "effect_id": "521326",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "空间旋转 III",
+   "enum_name": "空间旋转_III",
+   "resource_id": "7138602593751667207",
+   "effect_id": "4382158",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "窗格",
+   "enum_name": "窗格",
+   "resource_id": "6747989545448378888",
+   "effect_id": "368721",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "立方旋转",
+   "enum_name": "立方旋转",
+   "resource_id": "7400668689411871251",
+   "effect_id": "78218811",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "竖向拉幕",
+   "enum_name": "竖向拉幕",
+   "resource_id": "6726711903684399619",
+   "effect_id": "2917285",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "竖向模糊",
+   "enum_name": "竖向模糊",
+   "resource_id": "7125661387568714247",
+   "effect_id": "3796327",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "竖向模糊 II",
+   "enum_name": "竖向模糊_II",
+   "resource_id": "7280837008421818936",
+   "effect_id": "23404229",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 660000,
+   "is_overlap": true
+  },
+  {
+   "name": "笔迹涂抹",
+   "enum_name": "笔迹涂抹",
+   "resource_id": "7435897594078843419",
+   "effect_id": "89895305",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "箭头向右",
+   "enum_name": "箭头向右",
+   "resource_id": "6858191587554365966",
+   "effect_id": "878904",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "翻篇",
+   "enum_name": "翻篇",
+   "resource_id": "7034446419641504264",
+   "effect_id": "4212350",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1300000,
+   "is_overlap": true
+  },
+  {
+   "name": "翻页 II",
+   "enum_name": "翻页_II",
+   "resource_id": "7221478593803588152",
+   "effect_id": "12108759",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 900000,
+   "is_overlap": true
+  },
+  {
+   "name": "色彩溶解",
+   "enum_name": "色彩溶解",
+   "resource_id": "6724846004274729480",
+   "effect_id": "322583",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "色彩溶解 II",
+   "enum_name": "色彩溶解_II",
+   "resource_id": "6724866927933526542",
+   "effect_id": "322625",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "色彩溶解 III",
+   "enum_name": "色彩溶解_III",
+   "resource_id": "6724867032312975875",
+   "effect_id": "322627",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "逆时针旋转",
+   "enum_name": "逆时针旋转",
+   "resource_id": "6724226603372515853",
+   "effect_id": "359437",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "逆时针旋转 II",
+   "enum_name": "逆时针旋转_II",
+   "resource_id": "7252544659245765179",
+   "effect_id": "17224251",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "镜像翻转",
+   "enum_name": "镜像翻转",
+   "resource_id": "6848792278710882824",
+   "effect_id": "2917288",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "闪动光斑 II",
+   "enum_name": "闪动光斑_II",
+   "resource_id": "7148374073716773407",
+   "effect_id": "4840333",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "闪回",
+   "enum_name": "闪回",
+   "resource_id": "7250427149318885945",
+   "effect_id": "16638473",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 200000,
+   "is_overlap": true
+  },
+  {
+   "name": "闪白",
+   "enum_name": "闪白",
+   "resource_id": "6724845376098013708",
+   "effect_id": "322575",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "闪白 II",
+   "enum_name": "闪白_II",
+   "resource_id": "7306818286413419017",
+   "effect_id": "31619869",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 300000,
+   "is_overlap": true
+  },
+  {
+   "name": "闪黑",
+   "enum_name": "闪黑",
+   "resource_id": "6724239388189921806",
+   "effect_id": "321493",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "闪黑 II",
+   "enum_name": "闪黑_II",
+   "resource_id": "7264932863613604412",
+   "effect_id": "20257185",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 600000,
+   "is_overlap": true
+  },
+  {
+   "name": "雾化",
+   "enum_name": "雾化",
+   "resource_id": "7216171159589491259",
+   "effect_id": "11387229",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1200000,
+   "is_overlap": true
+  },
+  {
+   "name": "震动",
+   "enum_name": "震动",
+   "resource_id": "7198100561235808825",
+   "effect_id": "9261771",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "顺时针旋转",
+   "enum_name": "顺时针旋转",
+   "resource_id": "6724226684721041932",
+   "effect_id": "359421",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "顺时针旋转 II",
+   "enum_name": "顺时针旋转_II",
+   "resource_id": "7252544556799889975",
+   "effect_id": "17224317",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "风车",
+   "enum_name": "风车",
+   "resource_id": "6748286529921094157",
+   "effect_id": "369485",
+   "is_vip": false,
+   "in_panel_library": true,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "黑板擦除",
+   "enum_name": "黑板擦除",
+   "resource_id": "7433711910723260979",
+   "effect_id": "89071755",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "黑色反转片",
+   "enum_name": "黑色反转片",
+   "resource_id": "7202075814085530149",
+   "effect_id": "9683173",
+   "is_vip": true,
+   "in_panel_library": true,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "X形震闪",
+   "enum_name": "X形震闪",
+   "resource_id": "7403208545111380531",
+   "effect_id": "79087478",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "万花筒",
+   "enum_name": "万花筒",
+   "resource_id": "7257806429086552632",
+   "effect_id": "18722268",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "三屏放大",
+   "enum_name": "三屏放大",
+   "resource_id": "7320254175466492467",
+   "effect_id": "38586528",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "三屏滑入",
+   "enum_name": "三屏滑入",
+   "resource_id": "7312438185261273650",
+   "effect_id": "34443818",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "三屏闪切",
+   "enum_name": "三屏闪切",
+   "resource_id": "7252599996254523959",
+   "effect_id": "17242682",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "下滑",
+   "enum_name": "下滑",
+   "resource_id": "7309694074015977993",
+   "effect_id": "32998125",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 550000,
+   "is_overlap": true
+  },
+  {
+   "name": "中心切开",
+   "enum_name": "中心切开",
+   "resource_id": "7450031574931739146",
+   "effect_id": "97482739",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "中心旋转",
+   "enum_name": "中心旋转",
+   "resource_id": "6858191434294497805",
+   "effect_id": "878914",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "二次元烟效",
+   "enum_name": "二次元烟效",
+   "resource_id": "7436273714729062921",
+   "effect_id": "90037010",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1920000,
+   "is_overlap": true
+  },
+  {
+   "name": "亮点模糊",
+   "enum_name": "亮点模糊",
+   "resource_id": "7123135366504124936",
+   "effect_id": "3705757",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "便利贴",
+   "enum_name": "便利贴",
+   "resource_id": "7302023728441856549",
+   "effect_id": "29871972",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1100000,
+   "is_overlap": true
+  },
+  {
+   "name": "信号故障",
+   "enum_name": "信号故障",
+   "resource_id": "7288149307197231676",
+   "effect_id": "25265947",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "信号故障 II",
+   "enum_name": "信号故障_II",
+   "resource_id": "7342791345162949183",
+   "effect_id": "49094731",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 670000,
+   "is_overlap": false
+  },
+  {
+   "name": "倾斜拉伸",
+   "enum_name": "倾斜拉伸",
+   "resource_id": "7383960886131560960",
+   "effect_id": "72481265",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "倾斜拉开",
+   "enum_name": "倾斜拉开",
+   "resource_id": "7450031573958660646",
+   "effect_id": "97482745",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "倾斜模糊",
+   "enum_name": "倾斜模糊",
+   "resource_id": "7355762441533264394",
+   "effect_id": "56268173",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "像素冲屏",
+   "enum_name": "像素冲屏",
+   "resource_id": "6981689835534684702",
+   "effect_id": "1182216",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "光束",
+   "enum_name": "光束",
+   "resource_id": "6982127832042312206",
+   "effect_id": "4202531",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "全息投影",
+   "enum_name": "全息投影",
+   "resource_id": "7298230450768581129",
+   "effect_id": "28518430",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 400000,
+   "is_overlap": true
+  },
+  {
+   "name": "冰雪结晶",
+   "enum_name": "冰雪结晶",
+   "resource_id": "6919369228701143559",
+   "effect_id": "1017910",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "冲屏扭曲",
+   "enum_name": "冲屏扭曲",
+   "resource_id": "7359133728313971227",
+   "effect_id": "58099421",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 900000,
+   "is_overlap": true
+  },
+  {
+   "name": "冲鸭",
+   "enum_name": "冲鸭",
+   "resource_id": "7030714241359286821",
+   "effect_id": "1441672",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "几何分割",
+   "enum_name": "几何分割",
+   "resource_id": "7130139199394550303",
+   "effect_id": "3985085",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "几何滑动",
+   "enum_name": "几何滑动",
+   "resource_id": "7437386424036364837",
+   "effect_id": "90546381",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "分割",
+   "enum_name": "分割",
+   "resource_id": "6968372308419285540",
+   "effect_id": "4211683",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "分屏下滑",
+   "enum_name": "分屏下滑",
+   "resource_id": "7337974537683735080",
+   "effect_id": "46873416",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 900000,
+   "is_overlap": true
+  },
+  {
+   "name": "前后对比",
+   "enum_name": "前后对比",
+   "resource_id": "7205856572994490935",
+   "effect_id": "10139297",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1200000,
+   "is_overlap": true
+  },
+  {
+   "name": "剧烈摇晃",
+   "enum_name": "剧烈摇晃",
+   "resource_id": "7367356130307084838",
+   "effect_id": "63047898",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 900000,
+   "is_overlap": true
+  },
+  {
+   "name": "动漫云朵",
+   "enum_name": "动漫云朵",
+   "resource_id": "6777178865119793678",
+   "effect_id": "2911876",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "动漫火焰",
+   "enum_name": "动漫火焰",
+   "resource_id": "6777178765643485709",
+   "effect_id": "2911875",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "动漫闪电",
+   "enum_name": "动漫闪电",
+   "resource_id": "6777178696609436174",
+   "effect_id": "2911874",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "压缩",
+   "enum_name": "压缩",
+   "resource_id": "6751618376780485133",
+   "effect_id": "4212466",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "可爱爆炸",
+   "enum_name": "可爱爆炸",
+   "resource_id": "7187674415268631101",
+   "effect_id": "8375167",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "可爱龙龙",
+   "enum_name": "可爱龙龙",
+   "resource_id": "7332697146929451546",
+   "effect_id": "44314889",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "吃掉",
+   "enum_name": "吃掉",
+   "resource_id": "7372506069328728585",
+   "effect_id": "66629623",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 900000,
+   "is_overlap": true
+  },
+  {
+   "name": "后台切换",
+   "enum_name": "后台切换",
+   "resource_id": "7320129407799005734",
+   "effect_id": "38530921",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "向上波动",
+   "enum_name": "向上波动",
+   "resource_id": "7148734739807998495",
+   "effect_id": "4861515",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 5000000,
+   "is_overlap": true
+  },
+  {
+   "name": "向下抖动",
+   "enum_name": "向下抖动",
+   "resource_id": "7338709911791997480",
+   "effect_id": "47241669",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1300000,
+   "is_overlap": true
+  },
+  {
+   "name": "向右拉伸",
+   "enum_name": "向右拉伸",
+   "resource_id": "6987299127025472031",
+   "effect_id": "4211782",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "向右流动",
+   "enum_name": "向右流动",
+   "resource_id": "6858191483573375495",
+   "effect_id": "878911",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "向左拉伸",
+   "enum_name": "向左拉伸",
+   "resource_id": "6987201429622493732",
+   "effect_id": "4211781",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "向左拉屏",
+   "enum_name": "向左拉屏",
+   "resource_id": "7089311972235153950",
+   "effect_id": "1722934",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "向左波动",
+   "enum_name": "向左波动",
+   "resource_id": "7126772940451877406",
+   "effect_id": "3971081",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 5000000,
+   "is_overlap": true
+  },
+  {
+   "name": "喜欢",
+   "enum_name": "喜欢",
+   "resource_id": "7070430644563612191",
+   "effect_id": "1600478",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "四屏转换",
+   "enum_name": "四屏转换",
+   "resource_id": "7337612480610308649",
+   "effect_id": "46644610",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "四格展开",
+   "enum_name": "四格展开",
+   "resource_id": "7412560964198863394",
+   "effect_id": "81987893",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "回忆",
+   "enum_name": "回忆",
+   "resource_id": "6748220149284737550",
+   "effect_id": "4211778",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "回忆拉屏",
+   "enum_name": "回忆拉屏",
+   "resource_id": "7184682990901924410",
+   "effect_id": "8027945",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "回忆拉屏 II",
+   "enum_name": "回忆拉屏_II",
+   "resource_id": "7306440470119322139",
+   "effect_id": "31456359",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "图片放大",
+   "enum_name": "图片放大",
+   "resource_id": "7434055685576348170",
+   "effect_id": "89190525",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "圆形分割",
+   "enum_name": "圆形分割",
+   "resource_id": "7083435788322476581",
+   "effect_id": "4211684",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1500000,
+   "is_overlap": false
+  },
+  {
+   "name": "圆形分割 II",
+   "enum_name": "圆形分割_II",
+   "resource_id": "7317206886053319194",
+   "effect_id": "37127313",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "圆形遮罩",
+   "enum_name": "圆形遮罩",
+   "resource_id": "6725767129519362573",
+   "effect_id": "2916676",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "圆盘旋转",
+   "enum_name": "圆盘旋转",
+   "resource_id": "7341334144485429810",
+   "effect_id": "48516414",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "圣诞光斑",
+   "enum_name": "圣诞光斑",
+   "resource_id": "7450334536455426569",
+   "effect_id": "97572058",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1030000,
+   "is_overlap": true
+  },
+  {
+   "name": "圣诞光斑II",
+   "enum_name": "圣诞光斑II",
+   "resource_id": "7451488401062105610",
+   "effect_id": "98049569",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1030000,
+   "is_overlap": true
+  },
+  {
+   "name": "圣诞树",
+   "enum_name": "圣诞树",
+   "resource_id": "7302357935902954035",
+   "effect_id": "29976594",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "圣诞礼盒",
+   "enum_name": "圣诞礼盒",
+   "resource_id": "7447067834628182578",
+   "effect_id": "96154390",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "复古叠影",
+   "enum_name": "复古叠影",
+   "resource_id": "7200638304591548985",
+   "effect_id": "9529419",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "复古放映",
+   "enum_name": "复古放映",
+   "resource_id": "7237068402945167909",
+   "effect_id": "14192091",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 600000,
+   "is_overlap": true
+  },
+  {
+   "name": "复古放映 II",
+   "enum_name": "复古放映_II",
+   "resource_id": "7240050497804046908",
+   "effect_id": "14607947",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "复古漏光",
+   "enum_name": "复古漏光",
+   "resource_id": "7181752495150993957",
+   "effect_id": "8104139",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "复古漏光 II",
+   "enum_name": "复古漏光_II",
+   "resource_id": "7287881053534949943",
+   "effect_id": "25193261",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 600000,
+   "is_overlap": true
+  },
+  {
+   "name": "复古胶片",
+   "enum_name": "复古胶片",
+   "resource_id": "7261814111816651322",
+   "effect_id": "19552395",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "多层环形",
+   "enum_name": "多层环形",
+   "resource_id": "7373523970538082866",
+   "effect_id": "67116644",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "多屏定格",
+   "enum_name": "多屏定格",
+   "resource_id": "7287860606395224613",
+   "effect_id": "25184085",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "大波浪",
+   "enum_name": "大波浪",
+   "resource_id": "7426688369653977638",
+   "effect_id": "86769062",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 833000,
+   "is_overlap": true
+  },
+  {
+   "name": "字母拼贴",
+   "enum_name": "字母拼贴",
+   "resource_id": "7314304549575987749",
+   "effect_id": "35402126",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "射灯",
+   "enum_name": "射灯",
+   "resource_id": "7368775489445433883",
+   "effect_id": "63886272",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1600000,
+   "is_overlap": true
+  },
+  {
+   "name": "小喇叭",
+   "enum_name": "小喇叭",
+   "resource_id": "7070430823597478407",
+   "effect_id": "1600476",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "小恶魔",
+   "enum_name": "小恶魔",
+   "resource_id": "7075598043252265509",
+   "effect_id": "1628344",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "左移弹动",
+   "enum_name": "左移弹动",
+   "resource_id": "7312690473108247078",
+   "effect_id": "34525642",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "幻影",
+   "enum_name": "幻影",
+   "resource_id": "7218040359715082809",
+   "effect_id": "11634125",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "幻觉",
+   "enum_name": "幻觉",
+   "resource_id": "7395044376621093391",
+   "effect_id": "76465118",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "开心",
+   "enum_name": "开心",
+   "resource_id": "7073053544839909919",
+   "effect_id": "1610838",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "弹出",
+   "enum_name": "弹出",
+   "resource_id": "7394709307842892303",
+   "effect_id": "76381219",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 900000,
+   "is_overlap": true
+  },
+  {
+   "name": "弹幕转场",
+   "enum_name": "弹幕转场",
+   "resource_id": "7028877116259176974",
+   "effect_id": "1433950",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 4000000,
+   "is_overlap": false
+  },
+  {
+   "name": "弹跳",
+   "enum_name": "弹跳",
+   "resource_id": "6747865141120864779",
+   "effect_id": "368205",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "彩色像素",
+   "enum_name": "彩色像素",
+   "resource_id": "7096015235953201701",
+   "effect_id": "4212518",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "彩色滑片",
+   "enum_name": "彩色滑片",
+   "resource_id": "7437386424036381234",
+   "effect_id": "90546380",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "往上翻页",
+   "enum_name": "往上翻页",
+   "resource_id": "7461951141333439013",
+   "effect_id": "102053853",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1040000,
+   "is_overlap": true
+  },
+  {
+   "name": "快速缩放",
+   "enum_name": "快速缩放",
+   "resource_id": "7382154814144123392",
+   "effect_id": "71890617",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "快速震闪",
+   "enum_name": "快速震闪",
+   "resource_id": "7403364394404418074",
+   "effect_id": "79172318",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "惊悚屏闪",
+   "enum_name": "惊悚屏闪",
+   "resource_id": "7425528298395931187",
+   "effect_id": "86397088",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "手机屏放大",
+   "enum_name": "手机屏放大",
+   "resource_id": "7447351620649620005",
+   "effect_id": "96240495",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "打板转场 I",
+   "enum_name": "打板转场_I",
+   "resource_id": "7028143517570437668",
+   "effect_id": "1432322",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 4000000,
+   "is_overlap": false
+  },
+  {
+   "name": "打板转场 II",
+   "enum_name": "打板转场_II",
+   "resource_id": "7029592645538157086",
+   "effect_id": "1437264",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 4000000,
+   "is_overlap": false
+  },
+  {
+   "name": "扫光",
+   "enum_name": "扫光",
+   "resource_id": "7106765945305043463",
+   "effect_id": "4202535",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "扭曲旋入",
+   "enum_name": "扭曲旋入",
+   "resource_id": "7373640088091103763",
+   "effect_id": "67190756",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "扭曲溶解",
+   "enum_name": "扭曲溶解",
+   "resource_id": "7374259106502152741",
+   "effect_id": "67617874",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "扭转弹动",
+   "enum_name": "扭转弹动",
+   "resource_id": "7344986966145896994",
+   "effect_id": "50231600",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "抖动放大",
+   "enum_name": "抖动放大",
+   "resource_id": "7260415521852494397",
+   "effect_id": "19272888",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "抖动缩小",
+   "enum_name": "抖动缩小",
+   "resource_id": "7291972229087105563",
+   "effect_id": "26488746",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "抖动缩小  II",
+   "enum_name": "抖动缩小_II",
+   "resource_id": "7316783851206873651",
+   "effect_id": "36841926",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "折痕胶带",
+   "enum_name": "折痕胶带",
+   "resource_id": "7436273714733257225",
+   "effect_id": "90037011",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "抠像旋转",
+   "enum_name": "抠像旋转",
+   "resource_id": "7386584387128660506",
+   "effect_id": "73423370",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "抽象前景",
+   "enum_name": "抽象前景",
+   "resource_id": "7104215831919202853",
+   "effect_id": "2459634",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "抽象前景 II",
+   "enum_name": "抽象前景_II",
+   "resource_id": "7108564115529929229",
+   "effect_id": "2870170",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "拉伸",
+   "enum_name": "拉伸",
+   "resource_id": "7231391397717217851",
+   "effect_id": "13402655",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 1200000,
+   "is_overlap": true
+  },
+  {
+   "name": "拉伸 II",
+   "enum_name": "拉伸_II",
+   "resource_id": "7259735372039459389",
+   "effect_id": "19137130",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 600000,
+   "is_overlap": true
+  },
+  {
+   "name": "拉开",
+   "enum_name": "拉开",
+   "resource_id": "7384323685026370098",
+   "effect_id": "72601002",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 600000,
+   "is_overlap": true
+  },
+  {
+   "name": "拉框入屏",
+   "enum_name": "拉框入屏",
+   "resource_id": "7297077423487586826",
+   "effect_id": "28115429",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "拍摄器 II",
+   "enum_name": "拍摄器_II",
+   "resource_id": "7109727014780670495",
+   "effect_id": "2958464",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 900000,
+   "is_overlap": true
+  },
+  {
+   "name": "拍摄器 III",
+   "enum_name": "拍摄器_III",
+   "resource_id": "7107542030976291336",
+   "effect_id": "2792048",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "挤压分屏",
+   "enum_name": "挤压分屏",
+   "resource_id": "7435897594074632713",
+   "effect_id": "89895302",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 830000,
+   "is_overlap": true
+  },
+  {
+   "name": "推近 II",
+   "enum_name": "推近_II",
+   "resource_id": "7290852476259930685",
+   "effect_id": "26135688",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 900000,
+   "is_overlap": true
+  },
+  {
+   "name": "推远 II",
+   "enum_name": "推远_II",
+   "resource_id": "7360987817066893862",
+   "effect_id": "59043083",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "摄像机",
+   "enum_name": "摄像机",
+   "resource_id": "7070047850960261668",
+   "effect_id": "1598384",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "摇晃描边",
+   "enum_name": "摇晃描边",
+   "resource_id": "7372137986877559335",
+   "effect_id": "66403340",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "摇晃震动",
+   "enum_name": "摇晃震动",
+   "resource_id": "7343618757530489379",
+   "effect_id": "49545855",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1300000,
+   "is_overlap": true
+  },
+  {
+   "name": "撕纸掉落",
+   "enum_name": "撕纸掉落",
+   "resource_id": "7218114518314914365",
+   "effect_id": "11661051",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1200000,
+   "is_overlap": true
+  },
+  {
+   "name": "放大镜",
+   "enum_name": "放大镜",
+   "resource_id": "7313974602156216858",
+   "effect_id": "35244988",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "故障扫描",
+   "enum_name": "故障扫描",
+   "resource_id": "7425528124013548059",
+   "effect_id": "86396968",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "故障拼贴",
+   "enum_name": "故障拼贴",
+   "resource_id": "7397337004507140618",
+   "effect_id": "77055395",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "故障模糊",
+   "enum_name": "故障模糊",
+   "resource_id": "7302270954602762789",
+   "effect_id": "29927992",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "数字矩阵",
+   "enum_name": "数字矩阵",
+   "resource_id": "7268870949548593725",
+   "effect_id": "20983534",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "斜向分割",
+   "enum_name": "斜向分割",
+   "resource_id": "7085250093527339557",
+   "effect_id": "4211687",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "斜向模糊",
+   "enum_name": "斜向模糊",
+   "resource_id": "7125661284762128910",
+   "effect_id": "3796323",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "斜向闪光",
+   "enum_name": "斜向闪光",
+   "resource_id": "7384331194978013711",
+   "effect_id": "72603864",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "斜线翻页",
+   "enum_name": "斜线翻页",
+   "resource_id": "7339900424956154403",
+   "effect_id": "47905855",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "新篇章",
+   "enum_name": "新篇章",
+   "resource_id": "7174756125902901797",
+   "effect_id": "7089439",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "方形分割",
+   "enum_name": "方形分割",
+   "resource_id": "7127901205820346917",
+   "effect_id": "3895735",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "方形变焦",
+   "enum_name": "方形变焦",
+   "resource_id": "7398512469884277260",
+   "effect_id": "77388758",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "方形模糊 II",
+   "enum_name": "方形模糊_II",
+   "resource_id": "7384005295770440201",
+   "effect_id": "72501238",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "方片翻转",
+   "enum_name": "方片翻转",
+   "resource_id": "7451501266246570534",
+   "effect_id": "98063100",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1100000,
+   "is_overlap": true
+  },
+  {
+   "name": "旋焦",
+   "enum_name": "旋焦",
+   "resource_id": "7215424325036282428",
+   "effect_id": "11286537",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "旋转圆球",
+   "enum_name": "旋转圆球",
+   "resource_id": "7377722094806635048",
+   "effect_id": "69481298",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "旋转圆盘",
+   "enum_name": "旋转圆盘",
+   "resource_id": "7261828356386067005",
+   "effect_id": "19556167",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "旋转圆盘 II",
+   "enum_name": "旋转圆盘_II",
+   "resource_id": "7262674749258469949",
+   "effect_id": "19727008",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "旋转快门",
+   "enum_name": "旋转快门",
+   "resource_id": "7350577049968316979",
+   "effect_id": "53358879",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "旋转模糊",
+   "enum_name": "旋转模糊",
+   "resource_id": "7332480491058106943",
+   "effect_id": "44259414",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1200000,
+   "is_overlap": true
+  },
+  {
+   "name": "旋转穿越",
+   "enum_name": "旋转穿越",
+   "resource_id": "7343092798993732148",
+   "effect_id": "49228871",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1800000,
+   "is_overlap": true
+  },
+  {
+   "name": "旋转纵深",
+   "enum_name": "旋转纵深",
+   "resource_id": "7368687055225754153",
+   "effect_id": "63822177",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 900000,
+   "is_overlap": true
+  },
+  {
+   "name": "旋转震动",
+   "enum_name": "旋转震动",
+   "resource_id": "7326861725213397514",
+   "effect_id": "41492871",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 600000,
+   "is_overlap": true
+  },
+  {
+   "name": "无缝撕裂",
+   "enum_name": "无缝撕裂",
+   "resource_id": "7439255870896083506",
+   "effect_id": "92006145",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "无限穿越 I",
+   "enum_name": "无限穿越_I",
+   "resource_id": "7036984568536109581",
+   "effect_id": "1465694",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1600000,
+   "is_overlap": true
+  },
+  {
+   "name": "无限穿越 II",
+   "enum_name": "无限穿越_II",
+   "resource_id": "7034717113130422791",
+   "effect_id": "1458828",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1600000,
+   "is_overlap": true
+  },
+  {
+   "name": "日历转场",
+   "enum_name": "日历转场",
+   "resource_id": "7460472998944838154",
+   "effect_id": "101496138",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "旧胶片",
+   "enum_name": "旧胶片",
+   "resource_id": "7099310030138118687",
+   "effect_id": "1933296",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "旧胶片 II",
+   "enum_name": "旧胶片_II",
+   "resource_id": "7111634884153578014",
+   "effect_id": "3114014",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "时光穿梭",
+   "enum_name": "时光穿梭",
+   "resource_id": "7306853312400200229",
+   "effect_id": "31645629",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1100000,
+   "is_overlap": true
+  },
+  {
+   "name": "星光叠化",
+   "enum_name": "星光叠化",
+   "resource_id": "7321658733497422363",
+   "effect_id": "39173243",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "星光炸开",
+   "enum_name": "星光炸开",
+   "resource_id": "7306852010320466483",
+   "effect_id": "31644713",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1300000,
+   "is_overlap": true
+  },
+  {
+   "name": "星星 III",
+   "enum_name": "星星_III",
+   "resource_id": "7293358903176204851",
+   "effect_id": "26885516",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "星星变焦",
+   "enum_name": "星星变焦",
+   "resource_id": "7452559875839627786",
+   "effect_id": "98464024",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "星星吸入",
+   "enum_name": "星星吸入",
+   "resource_id": "7312716430875562506",
+   "effect_id": "34540914",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "星星模糊",
+   "enum_name": "星星模糊",
+   "resource_id": "7206157339253019197",
+   "effect_id": "10169537",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "暧昧光晕",
+   "enum_name": "暧昧光晕",
+   "resource_id": "7268613185337299513",
+   "effect_id": "20954940",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "曝光拉丝",
+   "enum_name": "曝光拉丝",
+   "resource_id": "7308617539452408358",
+   "effect_id": "32432969",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "曝光摇镜",
+   "enum_name": "曝光摇镜",
+   "resource_id": "7283720497513108025",
+   "effect_id": "24147753",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "未来光谱",
+   "enum_name": "未来光谱",
+   "resource_id": "7176890183940313658",
+   "effect_id": "7307905",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "未来光谱II",
+   "enum_name": "未来光谱II",
+   "resource_id": "7176914791267570232",
+   "effect_id": "7312585",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "条形模糊",
+   "enum_name": "条形模糊",
+   "resource_id": "7122387202725646862",
+   "effect_id": "3675841",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "模糊放大",
+   "enum_name": "模糊放大",
+   "resource_id": "7301280654015074842",
+   "effect_id": "29614872",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "模糊细闪",
+   "enum_name": "模糊细闪",
+   "resource_id": "7452559875839627785",
+   "effect_id": "98464023",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1170000,
+   "is_overlap": true
+  },
+  {
+   "name": "模糊缩小",
+   "enum_name": "模糊缩小",
+   "resource_id": "7297133348567126566",
+   "effect_id": "28141206",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1200000,
+   "is_overlap": true
+  },
+  {
+   "name": "横向分割",
+   "enum_name": "横向分割",
+   "resource_id": "7083771238564237861",
+   "effect_id": "4211685",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "横向分屏",
+   "enum_name": "横向分屏",
+   "resource_id": "7351341191184519699",
+   "effect_id": "53798168",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "横向模糊",
+   "enum_name": "横向模糊",
+   "resource_id": "7450031573958660645",
+   "effect_id": "97482744",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "横向滑动",
+   "enum_name": "横向滑动",
+   "resource_id": "7433711910727455242",
+   "effect_id": "89071753",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1530000,
+   "is_overlap": true
+  },
+  {
+   "name": "横向震动",
+   "enum_name": "横向震动",
+   "resource_id": "7403329110597964340",
+   "effect_id": "79166394",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "横条挤压",
+   "enum_name": "横条挤压",
+   "resource_id": "7369507828668568116",
+   "effect_id": "64687184",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1200000,
+   "is_overlap": true
+  },
+  {
+   "name": "横移模糊",
+   "enum_name": "横移模糊",
+   "resource_id": "7316901787762430491",
+   "effect_id": "36950128",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "横线",
+   "enum_name": "横线",
+   "resource_id": "6724845810892149251",
+   "effect_id": "2918076",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "樱花飞舞",
+   "enum_name": "樱花飞舞",
+   "resource_id": "7462198817211814426",
+   "effect_id": "102144538",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "气泡转场",
+   "enum_name": "气泡转场",
+   "resource_id": "7028880945671311903",
+   "effect_id": "1433968",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 4000000,
+   "is_overlap": false
+  },
+  {
+   "name": "水滴",
+   "enum_name": "水滴",
+   "resource_id": "7218875183413596730",
+   "effect_id": "11765299",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "水滴 II",
+   "enum_name": "水滴_II",
+   "resource_id": "7231860840452854332",
+   "effect_id": "13482623",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 900000,
+   "is_overlap": true
+  },
+  {
+   "name": "水滴 III",
+   "enum_name": "水滴_III",
+   "resource_id": "7337571999885038130",
+   "effect_id": "46608908",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1100000,
+   "is_overlap": true
+  },
+  {
+   "name": "水滴溶解",
+   "enum_name": "水滴溶解",
+   "resource_id": "7397337004507140646",
+   "effect_id": "77055389",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "汇聚",
+   "enum_name": "汇聚",
+   "resource_id": "7308666709932511753",
+   "effect_id": "32470148",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "泛光",
+   "enum_name": "泛光",
+   "resource_id": "6914112263645303303",
+   "effect_id": "4202527",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "泛白",
+   "enum_name": "泛白",
+   "resource_id": "6949828109663212045",
+   "effect_id": "4202528",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "泡泡模糊",
+   "enum_name": "泡泡模糊",
+   "resource_id": "7159097688955294222",
+   "effect_id": "5663559",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "波动",
+   "enum_name": "波动",
+   "resource_id": "7169480114860724773",
+   "effect_id": "6500749",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "波动 II",
+   "enum_name": "波动_II",
+   "resource_id": "7308652550574576138",
+   "effect_id": "32459394",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 400000,
+   "is_overlap": true
+  },
+  {
+   "name": "波动故障",
+   "enum_name": "波动故障",
+   "resource_id": "7223312837320380983",
+   "effect_id": "12349835",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 600000,
+   "is_overlap": true
+  },
+  {
+   "name": "泼墨晕染",
+   "enum_name": "泼墨晕染",
+   "resource_id": "7424057373741814298",
+   "effect_id": "85924530",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "流光",
+   "enum_name": "流光",
+   "resource_id": "7316789832833831461",
+   "effect_id": "36847370",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "涂鸦放大",
+   "enum_name": "涂鸦放大",
+   "resource_id": "7239925851335168569",
+   "effect_id": "14573363",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "滑动压迫感",
+   "enum_name": "滑动压迫感",
+   "resource_id": "7447351620641231387",
+   "effect_id": "96240496",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "滑动弹出",
+   "enum_name": "滑动弹出",
+   "resource_id": "7343237606043292200",
+   "effect_id": "49343171",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "滑动放大",
+   "enum_name": "滑动放大",
+   "resource_id": "7327132595190239759",
+   "effect_id": "41576555",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "滑块拼贴",
+   "enum_name": "滑块拼贴",
+   "resource_id": "7239990715307004477",
+   "effect_id": "14594823",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "漩涡扭曲",
+   "enum_name": "漩涡扭曲",
+   "resource_id": "7308653984888132123",
+   "effect_id": "32460372",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "漫画撕纸",
+   "enum_name": "漫画撕纸",
+   "resource_id": "7429283264424055305",
+   "effect_id": "87580719",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "火焰湍流",
+   "enum_name": "火焰湍流",
+   "resource_id": "7397337005375361562",
+   "effect_id": "77055404",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "炫光 III",
+   "enum_name": "炫光_III",
+   "resource_id": "6950255930160189988",
+   "effect_id": "4202529",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "炫光弹动",
+   "enum_name": "炫光弹动",
+   "resource_id": "7348337133838406194",
+   "effect_id": "52201950",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "炫光扫描",
+   "enum_name": "炫光扫描",
+   "resource_id": "7371717412736995903",
+   "effect_id": "66131585",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1467000,
+   "is_overlap": true
+  },
+  {
+   "name": "炫光扭动",
+   "enum_name": "炫光扭动",
+   "resource_id": "7435897594703778330",
+   "effect_id": "89895303",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "炸弹",
+   "enum_name": "炸弹",
+   "resource_id": "7076321483282190878",
+   "effect_id": "1632990",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "烟花光斑",
+   "enum_name": "烟花光斑",
+   "resource_id": "7449596462670811686",
+   "effect_id": "97260760",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "烟雾弹",
+   "enum_name": "烟雾弹",
+   "resource_id": "7366189026677625359",
+   "effect_id": "62284094",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1400000,
+   "is_overlap": true
+  },
+  {
+   "name": "烟雾转场",
+   "enum_name": "烟雾转场",
+   "resource_id": "7450031574923350555",
+   "effect_id": "97482746",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "热成像",
+   "enum_name": "热成像",
+   "resource_id": "7435897594074632742",
+   "effect_id": "89895304",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "燃烧",
+   "enum_name": "燃烧",
+   "resource_id": "7089309494550729253",
+   "effect_id": "1722848",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "燃烧 II",
+   "enum_name": "燃烧_II",
+   "resource_id": "7089307363806548510",
+   "effect_id": "1722824",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "燃烧 III",
+   "enum_name": "燃烧_III",
+   "resource_id": "7088523814102897188",
+   "effect_id": "1714536",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "爆米花",
+   "enum_name": "爆米花",
+   "resource_id": "7075173004560306724",
+   "effect_id": "1623902",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "爆闪",
+   "enum_name": "爆闪",
+   "resource_id": "7255132261584998969",
+   "effect_id": "18010162",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "爆闪 II",
+   "enum_name": "爆闪_II",
+   "resource_id": "7259635767096382011",
+   "effect_id": "19102212",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 600000,
+   "is_overlap": true
+  },
+  {
+   "name": "爱心 II",
+   "enum_name": "爱心_II",
+   "resource_id": "6789846472343949837",
+   "effect_id": "2916682",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "爱心上升",
+   "enum_name": "爱心上升",
+   "resource_id": "6789846246069637640",
+   "effect_id": "2916681",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "爱心冲击",
+   "enum_name": "爱心冲击",
+   "resource_id": "7405941767867994624",
+   "effect_id": "80045036",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "爱心模糊",
+   "enum_name": "爱心模糊",
+   "resource_id": "7226945634312393274",
+   "effect_id": "12851969",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 600000,
+   "is_overlap": true
+  },
+  {
+   "name": "爱心气球",
+   "enum_name": "爱心气球",
+   "resource_id": "7267895649599754808",
+   "effect_id": "20810100",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "爱心软糖",
+   "enum_name": "爱心软糖",
+   "resource_id": "7330845783006122515",
+   "effect_id": "43363938",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "爱心遮罩",
+   "enum_name": "爱心遮罩",
+   "resource_id": "7468589287299093029",
+   "effect_id": "104143934",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "环回推近",
+   "enum_name": "环回推近",
+   "resource_id": "7449266731089924658",
+   "effect_id": "97152408",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1533000,
+   "is_overlap": true
+  },
+  {
+   "name": "环形色散",
+   "enum_name": "环形色散",
+   "resource_id": "7384745397022888488",
+   "effect_id": "72761824",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 900000,
+   "is_overlap": true
+  },
+  {
+   "name": "玻璃破碎",
+   "enum_name": "玻璃破碎",
+   "resource_id": "7242225450628420133",
+   "effect_id": "14930013",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "珠光模糊",
+   "enum_name": "珠光模糊",
+   "resource_id": "7181370814594290234",
+   "effect_id": "7738323",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "生气",
+   "enum_name": "生气",
+   "resource_id": "7070430937900651016",
+   "effect_id": "1600475",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "电光",
+   "enum_name": "电光",
+   "resource_id": "7186953120490983997",
+   "effect_id": "8298317",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "电光 II",
+   "enum_name": "电光_II",
+   "resource_id": "7292990637350064690",
+   "effect_id": "26773684",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1300000,
+   "is_overlap": true
+  },
+  {
+   "name": "电视故障 I",
+   "enum_name": "电视故障_I",
+   "resource_id": "7046293801123451405",
+   "effect_id": "2918081",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 1600000,
+   "is_overlap": true
+  },
+  {
+   "name": "电视故障 II",
+   "enum_name": "电视故障_II",
+   "resource_id": "7042278078415901192",
+   "effect_id": "2918082",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 1600000,
+   "is_overlap": true
+  },
+  {
+   "name": "畸变回弹",
+   "enum_name": "畸变回弹",
+   "resource_id": "7434746460186350130",
+   "effect_id": "89406897",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "白光快闪",
+   "enum_name": "白光快闪",
+   "resource_id": "7343136487182963211",
+   "effect_id": "49272367",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 400000,
+   "is_overlap": true
+  },
+  {
+   "name": "白色墨花",
+   "enum_name": "白色墨花",
+   "resource_id": "6858191556055142919",
+   "effect_id": "878906",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "百叶窗 II",
+   "enum_name": "百叶窗_II",
+   "resource_id": "7389190159989740072",
+   "effect_id": "74345085",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "相机缩小",
+   "enum_name": "相机缩小",
+   "resource_id": "7462628239286997531",
+   "effect_id": "102354878",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "相片切换",
+   "enum_name": "相片切换",
+   "resource_id": "7324946677305971226",
+   "effect_id": "40583461",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "相片拼贴",
+   "enum_name": "相片拼贴",
+   "resource_id": "7212523710685647420",
+   "effect_id": "10917367",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 600000,
+   "is_overlap": true
+  },
+  {
+   "name": "眨眼",
+   "enum_name": "眨眼",
+   "resource_id": "6864867302936941064",
+   "effect_id": "2917719",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "矩形分割",
+   "enum_name": "矩形分割",
+   "resource_id": "6858191571196580359",
+   "effect_id": "878905",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "礼物落下",
+   "enum_name": "礼物落下",
+   "resource_id": "7462627865197023782",
+   "effect_id": "102354705",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "空间上移",
+   "enum_name": "空间上移",
+   "resource_id": "7405560276180800009",
+   "effect_id": "79942985",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "空间弹动",
+   "enum_name": "空间弹动",
+   "resource_id": "7265321906830578235",
+   "effect_id": "20330329",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "空间弹动 II",
+   "enum_name": "空间弹动_II",
+   "resource_id": "7269664953584325179",
+   "effect_id": "21121644",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "空间弹动 III",
+   "enum_name": "空间弹动_III",
+   "resource_id": "7265322078276948535",
+   "effect_id": "20330339",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "空间弹动 IV",
+   "enum_name": "空间弹动_IV",
+   "resource_id": "7270393974517404215",
+   "effect_id": "21261060",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "空间旋转",
+   "enum_name": "空间旋转",
+   "resource_id": "7127563142359421471",
+   "effect_id": "3878325",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "空间旋转 II",
+   "enum_name": "空间旋转_II",
+   "resource_id": "7137983390896099871",
+   "effect_id": "4360464",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "空间翻转",
+   "enum_name": "空间翻转",
+   "resource_id": "7218870491400901157",
+   "effect_id": "11764147",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1200000,
+   "is_overlap": true
+  },
+  {
+   "name": "空间翻转 II",
+   "enum_name": "空间翻转_II",
+   "resource_id": "7223591053973000761",
+   "effect_id": "12371701",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1200000,
+   "is_overlap": true
+  },
+  {
+   "name": "空间跳跃",
+   "enum_name": "空间跳跃",
+   "resource_id": "7309399317662405146",
+   "effect_id": "32858947",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 633000,
+   "is_overlap": true
+  },
+  {
+   "name": "穿越",
+   "enum_name": "穿越",
+   "resource_id": "7152422191944962567",
+   "effect_id": "5083535",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "穿越 II",
+   "enum_name": "穿越_II",
+   "resource_id": "7152354215132664357",
+   "effect_id": "5076093",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "穿越 III",
+   "enum_name": "穿越_III",
+   "resource_id": "7341295618863665690",
+   "effect_id": "48498880",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "立体旋转",
+   "enum_name": "立体旋转",
+   "resource_id": "7397337004511334962",
+   "effect_id": "77055394",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "立体翻转",
+   "enum_name": "立体翻转",
+   "resource_id": "7353088031705797159",
+   "effect_id": "54820217",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "立体翻页",
+   "enum_name": "立体翻页",
+   "resource_id": "7156512800867619335",
+   "effect_id": "5379189",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "立体翻页 II",
+   "enum_name": "立体翻页_II",
+   "resource_id": "7156527319274754568",
+   "effect_id": "5381749",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "立方体",
+   "enum_name": "立方体",
+   "resource_id": "6785042367498949127",
+   "effect_id": "519784",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "竖向分割",
+   "enum_name": "竖向分割",
+   "resource_id": "7083771107706147364",
+   "effect_id": "4211686",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "竖向拉伸",
+   "enum_name": "竖向拉伸",
+   "resource_id": "7384005384349946418",
+   "effect_id": "72501228",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "竖移模糊",
+   "enum_name": "竖移模糊",
+   "resource_id": "7270505237935297085",
+   "effect_id": "21300860",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 600000,
+   "is_overlap": true
+  },
+  {
+   "name": "竖线",
+   "enum_name": "竖线",
+   "resource_id": "6724846536041173511",
+   "effect_id": "2918077",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "粉色反转片",
+   "enum_name": "粉色反转片",
+   "resource_id": "7200360240393491000",
+   "effect_id": "9504701",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "粒子",
+   "enum_name": "粒子",
+   "resource_id": "6855565313715474952",
+   "effect_id": "4212632",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "红包雨",
+   "enum_name": "红包雨",
+   "resource_id": "7321942209752732186",
+   "effect_id": "39261991",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "纵向滑动",
+   "enum_name": "纵向滑动",
+   "resource_id": "7433711910727455259",
+   "effect_id": "89071754",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1330000,
+   "is_overlap": true
+  },
+  {
+   "name": "纸团",
+   "enum_name": "纸团",
+   "resource_id": "7238905266912105019",
+   "effect_id": "14451527",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "翻书转场",
+   "enum_name": "翻书转场",
+   "resource_id": "7440002160588231194",
+   "effect_id": "92891048",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1600000,
+   "is_overlap": true
+  },
+  {
+   "name": "翻转冲屏",
+   "enum_name": "翻转冲屏",
+   "resource_id": "7275914638267519525",
+   "effect_id": "22253379",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1200000,
+   "is_overlap": true
+  },
+  {
+   "name": "翻页",
+   "enum_name": "翻页",
+   "resource_id": "6747979085894390279",
+   "effect_id": "368701",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "聚光灯",
+   "enum_name": "聚光灯",
+   "resource_id": "7325700559556579878",
+   "effect_id": "40923539",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1100000,
+   "is_overlap": true
+  },
+  {
+   "name": "胶卷滑动",
+   "enum_name": "胶卷滑动",
+   "resource_id": "7437386424032170547",
+   "effect_id": "90546382",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "胶片切闪",
+   "enum_name": "胶片切闪",
+   "resource_id": "7468603557348905510",
+   "effect_id": "104151439",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1330000,
+   "is_overlap": true
+  },
+  {
+   "name": "胶片定格",
+   "enum_name": "胶片定格",
+   "resource_id": "7211146962513433147",
+   "effect_id": "10764691",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "胶片擦除",
+   "enum_name": "胶片擦除",
+   "resource_id": "7308265370480022026",
+   "effect_id": "32274061",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "胶片融化",
+   "enum_name": "胶片融化",
+   "resource_id": "7346474643827462667",
+   "effect_id": "51067351",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "胶片闪光",
+   "enum_name": "胶片闪光",
+   "resource_id": "7356486482271408666",
+   "effect_id": "56656394",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "色块故障",
+   "enum_name": "色块故障",
+   "resource_id": "7104539089629614606",
+   "effect_id": "2483334",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 3000000,
+   "is_overlap": false
+  },
+  {
+   "name": "色差故障",
+   "enum_name": "色差故障",
+   "resource_id": "6724239785205961228",
+   "effect_id": "2918075",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "色差逆时针",
+   "enum_name": "色差逆时针",
+   "resource_id": "6940500629013926413",
+   "effect_id": "1069274",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "色差顺时针",
+   "enum_name": "色差顺时针",
+   "resource_id": "6940520116035523080",
+   "effect_id": "1069374",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "色彩溶解 IV",
+   "enum_name": "色彩溶解_IV",
+   "resource_id": "7171714374912971271",
+   "effect_id": "6736571",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "色彩溶解 V",
+   "enum_name": "色彩溶解_V",
+   "resource_id": "7171714652248740365",
+   "effect_id": "6736575",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "色彩负片",
+   "enum_name": "色彩负片",
+   "resource_id": "7438535170317095451",
+   "effect_id": "91077958",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "色散晃镜",
+   "enum_name": "色散晃镜",
+   "resource_id": "7340477409478578738",
+   "effect_id": "48127374",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 600000,
+   "is_overlap": true
+  },
+  {
+   "name": "色散波纹",
+   "enum_name": "色散波纹",
+   "resource_id": "7385028833356812840",
+   "effect_id": "72834771",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "色散漩涡",
+   "enum_name": "色散漩涡",
+   "resource_id": "7402904919188967963",
+   "effect_id": "79026278",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "色散闪烁",
+   "enum_name": "色散闪烁",
+   "resource_id": "7234416277974946365",
+   "effect_id": "13830295",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "色散闪烁 II",
+   "enum_name": "色散闪烁_II",
+   "resource_id": "7281584246882308665",
+   "effect_id": "23586159",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "草图转场",
+   "enum_name": "草图转场",
+   "resource_id": "7439255870891889162",
+   "effect_id": "92006144",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "荧光爆闪",
+   "enum_name": "荧光爆闪",
+   "resource_id": "7342499359503684150",
+   "effect_id": "48938221",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "菱格翻转",
+   "enum_name": "菱格翻转",
+   "resource_id": "6983867136510792206",
+   "effect_id": "1187052",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1450000,
+   "is_overlap": true
+  },
+  {
+   "name": "蓝光扫描",
+   "enum_name": "蓝光扫描",
+   "resource_id": "7275176500381356599",
+   "effect_id": "22119723",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "蓝色反转片",
+   "enum_name": "蓝色反转片",
+   "resource_id": "7200358812316865085",
+   "effect_id": "9504705",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "蓝色线条",
+   "enum_name": "蓝色线条",
+   "resource_id": "6858191605384352263",
+   "effect_id": "878903",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "虹光旋入",
+   "enum_name": "虹光旋入",
+   "resource_id": "7401039727761035815",
+   "effect_id": "78355265",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "融化",
+   "enum_name": "融化",
+   "resource_id": "7198096122970116663",
+   "effect_id": "9261283",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "融化 II",
+   "enum_name": "融化_II",
+   "resource_id": "7200339965442527803",
+   "effect_id": "9503051",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "课本转场",
+   "enum_name": "课本转场",
+   "resource_id": "7440040705499599411",
+   "effect_id": "92924027",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1600000,
+   "is_overlap": true
+  },
+  {
+   "name": "负片下滑",
+   "enum_name": "负片下滑",
+   "resource_id": "7302412902181376539",
+   "effect_id": "29999964",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 600000,
+   "is_overlap": true
+  },
+  {
+   "name": "赛博马赛克",
+   "enum_name": "赛博马赛克",
+   "resource_id": "7450031573962854963",
+   "effect_id": "97482741",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "超赞",
+   "enum_name": "超赞",
+   "resource_id": "7070430749547041293",
+   "effect_id": "1600477",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "边框切换",
+   "enum_name": "边框切换",
+   "resource_id": "7434412782285509157",
+   "effect_id": "89307364",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "运镜压缩",
+   "enum_name": "运镜压缩",
+   "resource_id": "7447351621266182665",
+   "effect_id": "96240499",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "迷幻波纹",
+   "enum_name": "迷幻波纹",
+   "resource_id": "7441523705835950619",
+   "effect_id": "93683056",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "迷幻频闪",
+   "enum_name": "迷幻频闪",
+   "resource_id": "7436273714733257242",
+   "effect_id": "90037012",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "透镜故障",
+   "enum_name": "透镜故障",
+   "resource_id": "7097849004062413343",
+   "effect_id": "1889546",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "重叠上滑",
+   "enum_name": "重叠上滑",
+   "resource_id": "7232587870672785980",
+   "effect_id": "13582109",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1200000,
+   "is_overlap": true
+  },
+  {
+   "name": "金币祝福",
+   "enum_name": "金币祝福",
+   "resource_id": "7326856503963423282",
+   "effect_id": "41488441",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "金沙",
+   "enum_name": "金沙",
+   "resource_id": "7439681605804757541",
+   "effect_id": "92634974",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1740000,
+   "is_overlap": true
+  },
+  {
+   "name": "金色光斑",
+   "enum_name": "金色光斑",
+   "resource_id": "7317211103652483621",
+   "effect_id": "37131315",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "钱兔无量",
+   "enum_name": "钱兔无量",
+   "resource_id": "7189608212193088060",
+   "effect_id": "8605167",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "镜头速移",
+   "enum_name": "镜头速移",
+   "resource_id": "7418201851507511849",
+   "effect_id": "83974069",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 567000,
+   "is_overlap": true
+  },
+  {
+   "name": "长曝光",
+   "enum_name": "长曝光",
+   "resource_id": "7306435255286633010",
+   "effect_id": "31452163",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "闪光灯",
+   "enum_name": "闪光灯",
+   "resource_id": "6986584807543149063",
+   "effect_id": "4202532",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "闪光灯 II",
+   "enum_name": "闪光灯_II",
+   "resource_id": "7244074212158083641",
+   "effect_id": "15250161",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1900000,
+   "is_overlap": true
+  },
+  {
+   "name": "闪光灯 III",
+   "enum_name": "闪光灯_III",
+   "resource_id": "7246234663755190839",
+   "effect_id": "15638113",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "闪动光斑",
+   "enum_name": "闪动光斑",
+   "resource_id": "6777178510050988551",
+   "effect_id": "4202525",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "闪屏故障",
+   "enum_name": "闪屏故障",
+   "resource_id": "7348352782744687130",
+   "effect_id": "52211013",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "闹钟",
+   "enum_name": "闹钟",
+   "resource_id": "7074854214479909390",
+   "effect_id": "1621980",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  },
+  {
+   "name": "雨刷转场",
+   "enum_name": "雨刷转场",
+   "resource_id": "7447351621249405477",
+   "effect_id": "96240497",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "雪花叠化",
+   "enum_name": "雪花叠化",
+   "resource_id": "7447044441472242185",
+   "effect_id": "96135908",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 3000000,
+   "is_overlap": true
+  },
+  {
+   "name": "雪花四散",
+   "enum_name": "雪花四散",
+   "resource_id": "7445177785405936165",
+   "effect_id": "95320371",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "雪花故障",
+   "enum_name": "雪花故障",
+   "resource_id": "6724866446842663431",
+   "effect_id": "2918079",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": false
+  },
+  {
+   "name": "雪花环绕",
+   "enum_name": "雪花环绕",
+   "resource_id": "7445177785397547547",
+   "effect_id": "95320370",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "雪雾",
+   "enum_name": "雪雾",
+   "resource_id": "7309372378096603699",
+   "effect_id": "32838061",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1700000,
+   "is_overlap": true
+  },
+  {
+   "name": "震动 II",
+   "enum_name": "震动_II",
+   "resource_id": "7195815265337086520",
+   "effect_id": "9041507",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "震动缩小",
+   "enum_name": "震动缩小",
+   "resource_id": "7339865466506056207",
+   "effect_id": "47887388",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1100000,
+   "is_overlap": true
+  },
+  {
+   "name": "霓虹闪光",
+   "enum_name": "霓虹闪光",
+   "resource_id": "7337938801882305074",
+   "effect_id": "46839548",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 600000,
+   "is_overlap": true
+  },
+  {
+   "name": "霓虹闪光 II",
+   "enum_name": "霓虹闪光_II",
+   "resource_id": "7337946710041170470",
+   "effect_id": "46846588",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "顺时针三角",
+   "enum_name": "顺时针三角",
+   "resource_id": "7450031573962854939",
+   "effect_id": "97482743",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1500000,
+   "is_overlap": true
+  },
+  {
+   "name": "频闪",
+   "enum_name": "频闪",
+   "resource_id": "7083767957662208549",
+   "effect_id": "1674710",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "飘雪",
+   "enum_name": "飘雪",
+   "resource_id": "7169510140138230285",
+   "effect_id": "6506905",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "飘雪 II",
+   "enum_name": "飘雪_II",
+   "resource_id": "7170983464416580133",
+   "effect_id": "6658449",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "马赛克",
+   "enum_name": "马赛克",
+   "resource_id": "6724866519022440967",
+   "effect_id": "4212631",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "马赛克 II",
+   "enum_name": "马赛克_II",
+   "resource_id": "7322278354579624486",
+   "effect_id": "39369063",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "马赛克III",
+   "enum_name": "马赛克III",
+   "resource_id": "7397337004502946314",
+   "effect_id": "77055400",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1000000,
+   "is_overlap": true
+  },
+  {
+   "name": "鱼眼",
+   "enum_name": "鱼眼",
+   "resource_id": "7158359902950265352",
+   "effect_id": "5508285",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "鱼眼 II",
+   "enum_name": "鱼眼_II",
+   "resource_id": "7152723523721499167",
+   "effect_id": "5096381",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 800000,
+   "is_overlap": true
+  },
+  {
+   "name": "鱼眼 III",
+   "enum_name": "鱼眼_III",
+   "resource_id": "7270399429297836605",
+   "effect_id": "21261750",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 1333000,
+   "is_overlap": true
+  },
+  {
+   "name": "鱼眼波纹",
+   "enum_name": "鱼眼波纹",
+   "resource_id": "7433711910731649563",
+   "effect_id": "89071756",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 600000,
+   "is_overlap": true
+  },
+  {
+   "name": "鸿运四叶草",
+   "enum_name": "鸿运四叶草",
+   "resource_id": "7460402504589644326",
+   "effect_id": "101453156",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 2000000,
+   "is_overlap": true
+  },
+  {
+   "name": "黑白摇镜",
+   "enum_name": "黑白摇镜",
+   "resource_id": "7306819191724577331",
+   "effect_id": "31620427",
+   "is_vip": true,
+   "in_panel_library": false,
+   "default_duration_us": 700000,
+   "is_overlap": true
+  },
+  {
+   "name": "黑色块",
+   "enum_name": "黑色块",
+   "resource_id": "6724866346569437710",
+   "effect_id": "2918078",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": true
+  },
+  {
+   "name": "黑色烟雾",
+   "enum_name": "黑色烟雾",
+   "resource_id": "6885647017452769805",
+   "effect_id": "947663",
+   "is_vip": false,
+   "in_panel_library": false,
+   "default_duration_us": 500000,
+   "is_overlap": false
+  }
+ ]
+}

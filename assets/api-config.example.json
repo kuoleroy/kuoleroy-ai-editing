@@ -1,0 +1,6 @@
+{
+  "_说明": "把下面 api_key 的值改成你自己的 DeepSeek API key 后，重命名为 api-config.json 即可。这个文件不要提交、不要发给同事。",
+  "deepseek_api_key": "在这里填 sk- 开头的 key",
+  "model": "deepseek-flash",
+  "_model说明": "看图用 deepseek-flash（原生多模态视觉）；换模型只改这里，脚本默认读它"
+}

@@ -1,0 +1,268 @@
+{
+  "schema_version": "1.0",
+  "project": "",
+  "doctor": "",
+  "topic": "",
+  "date": "",
+  "status": "draft",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "inputs": {
+    "封面模板": "封面模板/",
+    "工程文件": "工程文件/",
+    "数字人原片": "数字人原片/",
+    "素材": "素材/",
+    "文案": "文案/",
+    "参考工程": "",
+    "样片成片": "",
+    "封面工程": "",
+    "note": "五文件夹缺项先报告，不脑补；参考工程/样片/封面工程为 STYLE_REPLICA_V1 可选输入"
+  },
+  "style_profile": {
+    "source": "",
+    "card": "",
+    "source_type": "",
+    "reference_priority": [
+      "reference_project_plaintext",
+      "sample_video",
+      "company_baseline"
+    ],
+    "note": "STYLE_REPLICA_V1：明文工程优先，读不了退成片，再退公司基线；不同医生分别建卡；与基线冲突时以风格卡为准并在验收报告注明偏差",
+    "overrides": {}
+  },
+  "tracks": [
+    "滤镜",
+    "顶标题",
+    "字幕",
+    "免责声明",
+    "贴纸",
+    "视频分镜",
+    "插入素材",
+    "原声",
+    "BGM",
+    "转场音效"
+  ],
+  "params": {
+    "title_y": 0.84,
+    "subtitle_y": -0.2,
+    "disclaimer_y": -0.91,
+    "title_font_size": 12,
+    "subtitle_font_size": 12,
+    "subtitle_px_ass": 110,
+    "disclaimer_px_ass": 52,
+    "digital_human_scale": 1.18,
+    "avg_shot_seconds": "1.7-2.4",
+    "beauty": {
+      "preset": "high",
+      "apply_to": "所有视频分镜片段",
+      "applied_by": "add_beauty.py（构建完自动跑，无需人工）",
+      "note": "全员有剪映会员，会员素材直接用。high = 美白91/匀肤61/磨皮55/丰盈34/祛法令纹24/祛黑眼圈14；改档位去 add_beauty.py 的 PRESETS，不要在任务单里写数值"
+    },
+    "title_always_on": true,
+    "title_no_drug_name": true
+  },
+  "subtitles": {
+    "source": "文案/逐字稿.txt",
+    "timeline": "asr_word_level",
+    "max_chars": 11,
+    "single_line": true,
+    "no_punctuation": true,
+    "auto_wrap": false,
+    "tail_pad_seconds": 0.6,
+    "protect_words": [],
+    "note": "禁止按字数估时；无词级时间戳或 ASR 未覆盖全片即质检 FAIL；--duration 取 delivery.final_duration",
+    "highlight": {
+      "enabled": true,
+      "max_per_line": 2,
+      "words": [],
+      "note": "关键词变黄（#FFD400）。words 留空则自动挑：数字量词 > 病名 > 警告词；真正配的是 工具/贴纸与动效配置.json 的 subtitle_highlight，这里只是登记意图"
+    }
+  },
+  "assets": {
+    "min_inserts": 3,
+    "recommended_inserts": 5,
+    "insert_points": [],
+    "insert_points_schema": {
+      "type": "video | image（视频片段用 video）",
+      "source": "素材路径，相对项目目录优先；绝对路径也可",
+      "source_in": "源片段入点（秒）；仅 video 必填",
+      "source_out": "源片段出点（秒）；仅 video 必填，且 source_out - source_in >= duration + 0.2",
+      "target_in": "成片时间轴插入点（秒）。KEYWORD_CUT_V1：落在该句关键词的 ASR 词边界上（任一 词 start ±0.12s），允许句中、禁止切在词中间。唯一豁免是片头卡（t <= 第一句 start 且 <= 3s）。旧 SENTENCE_GATE_V1（必须等句末）已废弃。开头 3s 内须有插入",
+      "duration": "1.7-2.4 秒，对齐 params.avg_shot_seconds",
+      "volume": "必须为 0（静音 ≠ 删音轨），方便人工恢复",
+      "fit": "fullscreen（默认，整屏替换）| pip（须附 safe_area=top12_bottom22 并人工确认不压医生脸）",
+      "hard_subtitle_clean": "是否清除平台硬字幕",
+      "license_status": "approved | unknown | rejected；非 approved 一律禁用，裁水印不等于取得授权",
+      "semantic_anchor": "对应字幕句，供人工核对语义匹配",
+      "source_fps": "ffprobe 实测帧率；与 canvas.fps 不一致时登记 acceptance.deferred_items",
+      "source_resolution": "ffprobe 实测分辨率",
+      "note": "备注"
+    },
+    "insert_points_workflow": "select_inserts.py --scan 生成候选（不自动定稿）→ 人工确认语义/源入出点/授权 → --apply 写入本数组并质检 → --verify 复核；退出码 2 必须停止批量与交付",
+    "insert_timing_rule": "KEYWORD_CUT_V1；唯一事实来源 assets/insert-timing-rules.json，其他字段不得另定容差",
+    "library": "",
+    "public_library": "",
+    "jianying_cache_dir": "",
+    "jianying_cache_note": "剪映缓存（User Data）目录：贴纸 / 音效 / BGM 的本机来源。留空则自动找 %LOCALAPPDATA%\\JianyingPro\\User Data；填的话三种层级都认（...\\JianyingPro、...\\JianyingPro\\User Data、...\\User Data\\Cache）。开跑前 envprep.py 会检查它，并把结果写进环境变量供采集脚本使用",
+    "public_readonly": true,
+    "path_note": "剪映缓存路径（jianying_cache_dir）除外：它是**本机**路径，填了只影响这台机器，不会分发给别人。其余字段**不要写盘符**（2026-11-21 修正：模板里残留过 G:/AI剪辑/AI素材库 与 D:/君竹素材库【最新】，那是两台不同机器上的路径，同事一台都命中不了）。素材目录由命令行的 --images / --videos / --root 指定，run_pipeline 会把实际路径写进本字段；留空表示未指定。公共库要共享就填 UNC（\\\\nas\\...），不要填本地盘符。",
+    "categorize_by": "病症",
+    "clean_hard_subtitles": true,
+    "auto_provision": {
+      "rule_id": "ONLINE_AUTOPROVISION_V1",
+      "enabled": true,
+      "kinds": [
+        "bgm",
+        "sfx",
+        "sticker"
+      ],
+      "when_missing": "构建工程前若任务单要求 BGM/音效/贴纸但本地库无匹配文件，自动联网找并落盘",
+      "cache": "命中 _整理记录/线上素材索引.json 则直接用本地文件，不再联网",
+      "license_gate": "off（业务已确认不做版权阻断；来源 sidecar 仍强制写）"
+    }
+  },
+  "audio": {
+    "voice_lufs": -16,
+    "voice_peak_db": -1.3,
+    "bgm": {
+      "candidates": [],
+      "confirmed": "",
+      "source": "jianying",
+      "pick": [],
+      "library": "",
+      "free_only": false,
+      "min_duration": 60,
+      "volume_percent": 12,
+      "fade_in_seconds": 1.0,
+      "fade_out_seconds": 1.5,
+      "loop": true,
+      "allow_unlicensed": false,
+      "note": "confirmed 点名文件则优先用；留空则按 pick / query 风格词挑曲。source 决定挑曲顺序（v2.14 起默认剪映优先）：留空或\"jianying\"=剪映曲库→线上补采→本地曲库；\"online\"=线上→剪映→本地；\"local\"=只用本地文件，不联网、不碰剪映曲库。挑曲词优先用 query，没写才取 pick 首个词。剪映曲库挑中后若本地没有音频文件，会自动下载并转 mp3（草稿里的音频只认 path，剪映自己也是这么做的）。三档都空则不建 BGM 轨并在报告里写明，绝不随便凑一首。loop=true 时素材短于成片会自动循环铺满，接缝 0.06s 微淡；loop=false 则只铺前 N 秒、其后静音"
+    },
+    "sfx": {
+      "volume_percent": 45,
+      "count_range": "12-26",
+      "items": [],
+      "items_schema": {
+        "file": "音效文件绝对路径（本地库或自动补采落盘位置）",
+        "t": "插入秒数（相对成片起点）",
+        "duration": "音效持续秒数，默认 0.8；不得超过该处画面段剩余时长",
+        "name": "音效名称，如 whoosh / 转场嗖 / 提示叮",
+        "anchor": "对应哪句/哪个切点，便于人工核对",
+        "volume_percent": "单条音量，缺省用顶层 volume_percent"
+      },
+      "timing_rule": "音效只做点缀：不压口播、不与 BGM 抢中频；转场音效卡在画面切点前 0.05–0.15s，耳朵听到「嗖」的同时画面刚好切走。",
+      "note": "本地没有音效时自动补采（联网优先，失败自动改用随包音效库的 resource_id 造轨，剪映打开时自己下载）。auto=false 才会整条不建音效轨——正常片子不要关。",
+      "auto": true,
+      "query": "转场"
+    },
+    "speed_override": 1.0
+  },
+  "cover": {
+    "width": 1080,
+    "height": 1920,
+    "title": "",
+    "subtitle_lines": [],
+    "no_drug_name": true,
+    "text_in_gray_box": true,
+    "text_vertically_centered": true,
+    "prompt_template": "assets/封面生成提示词.md",
+    "source_priority": [
+      "封面模板/ 既有封面复刻换文案",
+      "成片抽帧 + 抠图白边",
+      "提示词生成底图（无模板时兜底）"
+    ],
+    "portrait_source": "",
+    "portrait_license": "",
+    "style_variant": "",
+    "accent_color": "#FFD400",
+    "ai_text_rendering": false,
+    "text_overlay_tool": "",
+    "compliance_reviewed": false,
+    "note": "人像必须来自本人授权真人素材，禁止文生图凭空生成医生脸；中文文案后期叠加且逐字取自本字段，禁止模型直出；医疗合规人工复核后置 true"
+  },
+  "top_title": {
+    "text": "",
+    "note": "写任务单时由 AI 按内容自拟，8–14 字，前 2–4 字放钩子。**不要照抄文案/文档的大标题**，也不要带药名。留空会退回占位文案「健康科普：先把结论说清楚」，等于没写。",
+    "size": 12,
+    "transform_y": 0.84,
+    "pill": {
+      "enabled": false,
+      "color": "#FFD400",
+      "note": "黄底胶囊（标题底条）默认不建——它可有可无。要建就把 enabled 设 true，此时标题自动用黑字；不建时标题自动换白字黑描边，保证压在深色画面上也看得清。"
+    }
+  },
+  "delivery": {
+    "draft_name": "",
+    "final_duration": 0.0,
+    "final_duration_note": "片尾清理后的最终成片时长（秒）；build_subtitles.py 的 --duration 取此值，不要用原始素材容器时长",
+    "main_video": "",
+    "main_video_note": "口播原片路径。工程以 final_duration 为最终时间轴；做过片尾清理或节奏压缩后，字幕与插入点必须整体重排，不能沿用原始 ASR 时间",
+    "draft_dir": "",
+    "draft_dir_note": "换机必填：本机剪映草稿根目录（示例 <JIANYING_DRAFTS>/JianyingPro Drafts），禁止硬编码盘符",
+    "mp4": "",
+    "cover": "",
+    "plan": "输出/剪辑任务单.json",
+    "subtitles": [],
+    "notes": "",
+    "qc_report": "",
+    "one_video_one_project": true,
+    "keep_all_versions": true,
+    "walkin": "auto",
+    "walkin_note": "走位素材保护：auto=扫描后按判据决定（默认）；force=强制按走进走出剪；off=不扫。【重要】文案标题里标了「（走进走出）」的条目，这里必须写 force —— 编导的标注比视频推断可靠：坐姿口播里医生起身会被误判成走位，真走位也可能因为空镜不够被判掉，两种都会剪坏。"
+  },
+  "history_versions": [],
+  "acceptance": {
+    "sample_approved": false,
+    "batch_started": false,
+    "deferred_items": [],
+    "note": "先剪 1 条样板给用户验收，通过后才批量；样板阶段未完成的规范项（如插入素材、BGM、美颜、风格卡）必须登记在 deferred_items，批量前清零"
+  },
+  "filter_enabled": false,
+  "filter": {},
+  "filter_note": "默认不建滤镜轨（v2.24）：原生滤镜整片统一推色，医疗口播肤色一偏就显脏。要调色才把 filter_enabled 改 true 并填 {\"type\": \"青橙电影\", \"intensity\": 25}，强度建议 ≤30",
+  "transition": {
+    "enabled": false,
+    "type": [],
+    "duration": 0.35,
+    "auto_cut": true,
+    "min_segment": 8,
+    "max_cuts": 6,
+    "tail_guard": 2,
+    "split_at": [],
+    "note": "默认关：60 秒口播短视频不切段、不加转场。要开就把 enabled 设 true 并填 type（如 [\"叠化\",\"闪白\"]），切点默认取字幕句末（auto_cut），每段不短于 min_segment 秒、最多 max_cuts 个切点、不切进片尾 tail_guard 秒；也可在 split_at 里写死秒数。转场只挂在视频分镜内部，插入素材与声音轨不受影响"
+  },
+  "effects": [],
+  "effects_note": "原生视频特效（可选）：[{\"name\":\"光晕\",\"start\":30.0,\"duration\":2.5}]，name 取 pyJianYingDraft.VideoSceneEffectType 枚举名；特效轨紧随滤镜轨。静态表里没有的名字（如灵机一动/阳光）会跳过并在 notes 点名",
+  "subtitle_highlight": {
+    "enabled": true,
+    "auto": [
+      "manual",
+      "number",
+      "topic",
+      "warning",
+      "jieba"
+    ],
+    "words": [],
+    "max_per_line": 2,
+    "repeat_cap": null,
+    "repeat_gap": 2,
+    "color": null,
+    "sentence": {
+      "enabled": true
+    },
+    "note": "关键词变黄：数字量词 / 病名词表 / jieba 术语 / 警告词；每句最多 2 处；同一词全片默认 2 次（短片）/3 次（长片）；color 为空用内置黄"
+  },
+  "keyword_card": {
+    "enabled": false,
+    "note": "默认不建。用户 2026-11-26：「大字幕口播金句轨道给我删掉，太丑了」。要恢复就 enabled=true"
+  },
+  "trim": {
+    "mode": "draft",
+    "map": "",
+    "note": "draft 模式的分段表路径，由 run_pipeline 写入"
+  }
+}

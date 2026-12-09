@@ -1,0 +1,19 @@
+# ── 运行时缓存（本机采集，不进仓库）──
+assets/_local/
+deps/
+__pycache__/
+*.pyc
+*.pyo
+
+# ── 临时与备份 ──
+*.bak
+*.bak_*
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+
+# ── 本机实跑产物 ──
+output/
+outputs/
+*.log

@@ -1,0 +1,64 @@
+{
+  "version": "1.1",
+  "stage": "A",
+  "note": "本地库：BGM 已入库 6 首；音效 / 贴纸仍为空。空字段不再等于「没办法」——v2.1 起用 scripts/find_online_assets.py 去线上找候选（只出名称/直链/许可分级，不静默下载），贴纸缺货时优先本地渲染（系统 emoji + 中文强调字）。见 references/线上素材与ASR部署.md。",
+  "default_profile": "medical",
+  "profiles": {
+    "medical": "assets/profiles/medical.json",
+    "general": "assets/profiles/general.json"
+  },
+  "local_libraries": {
+    "image": "",
+    "video": "",
+    "sfx": "",
+    "sticker": "",
+    "bgm": "",
+    "note": "**一律不要写死盘符**（2026-11-20 修正：写死 D:/work/素材 导致同事音效轨全丢）。留空表示未初始化，补采时自动落到「批次目录/_素材库/」，这样音效/贴纸/BGM 跟着批次一起交付，换机器不会丢。image / video 始终由使用时传 --root / --images / --videos 指定。"
+  },
+  "gaps": [
+    "sfx",
+    "sticker"
+  ],
+  "gap_labels": {
+    "sfx": "音效",
+    "sticker": "贴纸",
+    "bgm": "BGM / 背景音乐"
+  },
+  "rights_policy": {
+    "version": "RIGHTS_POLICY_V1",
+    "mode": "trusted_local",
+    "trusted_roots": [],
+    "keep_external_gate": true,
+    "record_trace": true,
+    "note": "内部自有素材（自己拍的医生出镜/实拍/口播原片）不再逐片追问授权：unknown 直接视为 approved，并写 _整理记录/授权记录.csv 留痕。线上找来的 BGM/音效/贴纸不受此豁免，仍须 --license-ack 与许可分级。rejected（明确拒绝）任何模式都不放行。改 mode=confirm 或加 --require-rights 可退回逐条确认；mode=strict 连 --trust-rights 都覆盖不了。trusted_roots 留空表示「本地全部信任」，填了目录则只有目录内的算自有。"
+  },
+  "external_policy": {
+    "enabled": true,
+    "mode": "auto_provision",
+    "allow_auto_download": true,
+    "allow_paid_api": false,
+    "allow_upload_third_party_media": false,
+    "require_license_record": true,
+    "require_human_confirmation": false,
+    "license_blocking": false,
+    "strict_flag": "--strict-license",
+    "note": "v2.2 起：本地库缺 BGM / 音效 / 贴纸时，自动联网按语义关键词找、下载、落盘入库、写来源 sidecar、更新本地索引，下次同需求直接复用（ONLINE_AUTOPROVISION_V1）。业务负责人已确认当前不把版权作为阻断项，因此 unknown / noncommercial 不阻止下载；但 require_license_record 仍为 true —— 每个文件旁必须写 .license.json（来源页、直链、许可、时间、sha256），「不拦」不等于「不留痕」。需要恢复旧硬门禁时加 --strict-license，或把 license_blocking 改回 true。付费 API 与上传第三方媒体仍禁止。"
+  },
+  "timeline_policy": {
+    "asr_word_timestamps": false,
+    "note": "阶段 A 无词级时间戳，配片候选不含 target_in；禁止直接写 plan.json 的 assets.insert_points，禁止直接构建剪映工程。等 ASR 齐备后改走阶段 B 的 select_inserts.py。"
+  },
+  "upgrade_path": "本地音效 / 贴纸 / BGM 库建好后，把路径填入 local_libraries 对应字段、从 gaps 中移除；阶段 A 的配片清单会自动优先列本地素材，外部候选退为兜底。",
+  "online_fallback": {
+    "script": "scripts/find_online_assets.py",
+    "rule_file": "assets/online-assets-sources.json",
+    "policy": "ONLINE_ASSETS_V1",
+    "mode": "suggest_only",
+    "note": "落盘必须 --download --pick --license-ack；unknown / noncommercial 一律拒绝；每个文件旁写 .license.json 并在登记表留痕。"
+  },
+  "asr": {
+    "script": "scripts/setup_asr.py",
+    "config": "assets/asr-config.json",
+    "state": "small 模型已装（目录由 scripts/pathportable.py 解析：已有权重就复用，任何盘都对；本机曾落在 D:/work/models/faster-whisper），faster-whisper 1.2.1 + av 18.1.0"
+  }
+}

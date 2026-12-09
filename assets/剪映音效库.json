@@ -1,0 +1,695 @@
+{
+  "version": 1,
+  "rule_id": "JY_SFX_HARVEST_V1",
+  "source": "本机剪映草稿（采集机器 11.x；剪映大版本更新后需重采）",
+  "note": "从本机剪映草稿里收集「用过的音效」。带 resource_id 的可在工程里直接引用，剪映会按 id 从云端下载，换机器不丢。全量音效库仍需扫剪映音效面板（面板清单被清空时拿不到）。",
+  "drafts_scanned": 57,
+  "count": 63,
+  "items": [
+    {
+      "resource_id": "6996448284516551973",
+      "name": "叮",
+      "md5": "024b1c22b96d74c96677efa3a21a6130",
+      "duration_us": 800000,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)",
+        "11月17日 (1)",
+        "20261120-辛医生-夜尿频繁，不用过度治疗，记好一个实用招"
+      ]
+    },
+    {
+      "resource_id": "7296379750174444819",
+      "name": "综艺叮声",
+      "md5": "5bc55e56ad1d3a463688fd572838d0a1",
+      "duration_us": 900000,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)",
+        "11月17日 (3)",
+        "2026-11-19-癸医生"
+      ]
+    },
+    {
+      "resource_id": "6896680704210521358",
+      "name": "砰，拳击声",
+      "md5": "90410dc9dc7946e63774ea33f428277e",
+      "duration_us": 366666,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "11月17日 (3)",
+        "2026-11-19-癸医生",
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)",
+        "20261120-辛医生-夜尿频繁，不用过度治疗，记好一个实用招"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "回答正确_1",
+      "md5": "d5e0a56a412c541c47726bd19c190e58",
+      "duration_us": 365000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)",
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "唰_2",
+      "md5": "0291b72047769e085e7595ce5d65dbd2",
+      "duration_us": 560000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)",
+        "20261120-辛医生-夜尿频繁，不用过度治疗，记好一个实用招"
+      ]
+    },
+    {
+      "resource_id": "6896679799100689672",
+      "name": "唰",
+      "md5": "0291b72047769e085e7595ce5d65dbd2",
+      "duration_us": 500000,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "11月17日 (3)",
+        "2026-11-19-癸医生",
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)"
+      ]
+    },
+    {
+      "resource_id": "6974681570695236871",
+      "name": "身体倒地的",
+      "md5": "cabdcb0e5652f56d06cc457e886a87dc",
+      "duration_us": 833333,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "嗖_2",
+      "md5": "d07cd9886b155509416e9607281d1bc0",
+      "duration_us": 367000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "系统警告_2",
+      "md5": "6c15b1af3c48d4faf96d9b0edebf022e",
+      "duration_us": 444000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "6974688834588036388",
+      "name": "一滴水滴声",
+      "md5": "fd8b75a140bba2a6bad77df92e6598dd",
+      "duration_us": 1633333,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "6896679333541285133",
+      "name": "滴，提示音",
+      "md5": "0f20dc8e92167f5567ed6033214d07f6",
+      "duration_us": 1000000,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "7018704215384198436",
+      "name": "骨折折断",
+      "md5": "b06a2144f947a20f1120a81c851a69ea",
+      "duration_us": 533333,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "错误_2",
+      "md5": "74144ef7b1c8fd8917788b9af6a2f911",
+      "duration_us": 1390000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "嚯！_2",
+      "md5": "2906f97517da1b7367b521c61d78582e",
+      "duration_us": 333000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "任务完成_2",
+      "md5": "93a6b50a8e0fec1cbf71e8283a3d0caa",
+      "duration_us": 1541000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "打卡成功_2",
+      "md5": "3814381aa36f468eb5af75dfc4c12266",
+      "duration_us": 600000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "Swish_2",
+      "md5": "e63eeb752c31a6c00310ffa6caf71edb",
+      "duration_us": 1500000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "啵，点赞_2",
+      "md5": "86aac7ab5eca3419a32aff159bb994a7",
+      "duration_us": 192000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "6906409561431854343",
+      "name": "诡异的滴水声",
+      "md5": "72a4200a2eedc379937675c34b017f2e",
+      "duration_us": 2766666,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "啵，轻气泡音3",
+      "md5": "14585b4db1ee0513afab490dde6aaddb",
+      "duration_us": 182000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "6896679799100624136",
+      "name": "提示音",
+      "md5": "8c180184580af43efc914f665def9cdf",
+      "duration_us": 1333333,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "叮咚，提示音2_1",
+      "md5": "ce0183e92cb284b430839ca81c072c60",
+      "duration_us": 333000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "6896679370962767117",
+      "name": "打字机键盘敲击声2",
+      "md5": "93e68828d788a4ec170be64d7a9be2c3",
+      "duration_us": 6866666,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "叮铃，任务完成_2",
+      "md5": "3955105a21b1715d910376528d288e89",
+      "duration_us": 1200000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "6896683475655576839",
+      "name": "嘟咚，提示音1",
+      "md5": "26fac03104a2059d7c1bb4ecd0eccb4d",
+      "duration_us": 666666,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "6896679852296899847",
+      "name": "打响指的声音",
+      "md5": "df9b2f7f7c14756cc60af30e55f090c7",
+      "duration_us": 333333,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "6942413675835739406",
+      "name": "啵一声",
+      "md5": "bb583a59a31219c3c516ac8bf1cecdc1",
+      "duration_us": 400000,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "砰，拳击声_2",
+      "md5": "90410dc9dc7946e63774ea33f428277e",
+      "duration_us": 365000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "匕首_2",
+      "md5": "dffed15ac21ad83433ecd38d2bf98b13",
+      "duration_us": 1436000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "7046784108986371359",
+      "name": "综艺开始 系统音",
+      "md5": "55f87aef1c1a65dcf3acb895ad541729",
+      "duration_us": 566666,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "出提用0",
+      "md5": "31074e600ea9215092119b172db27399",
+      "duration_us": 768000,
+      "category_name": "",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "7296373109773421862",
+      "name": "疑惑",
+      "md5": "60468d3b01118b03cd9deac8e08fde93",
+      "duration_us": 700000,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "1120-壬医生-骨疏康胶囊-广告-编导甲",
+        "1120-壬医生-骨疏康胶囊-广告-编导甲 (1)"
+      ]
+    },
+    {
+      "resource_id": "6896683209522744590",
+      "name": "嚯！",
+      "md5": "2906f97517da1b7367b521c61d78582e",
+      "duration_us": 333333,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "11月17日 (3)",
+        "2026-11-19-癸医生"
+      ]
+    },
+    {
+      "resource_id": "7045175310488177927",
+      "name": "综艺 咚",
+      "md5": "d7d4436d232a487269182d85cf750cd5",
+      "duration_us": 366666,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "11月17日 (3)",
+        "2026-11-19-癸医生"
+      ]
+    },
+    {
+      "resource_id": "6896683369166392583",
+      "name": "金币散落音效",
+      "md5": "6d5010f8b55ec33c5e118e3e957c1653",
+      "duration_us": 1466666,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "11月17日 (3)",
+        "2026-11-19-癸医生"
+      ]
+    },
+    {
+      "resource_id": "6896679322715720974",
+      "name": "“喂”",
+      "md5": "d9a0541219d2e8d786d22794ce795e9b",
+      "duration_us": 800000,
+      "category_name": "收藏",
+      "seen_in": [
+        "11月17日 (3)",
+        "2026-11-19-癸医生"
+      ]
+    },
+    {
+      "resource_id": "6896679349576109325",
+      "name": "噗，短放屁声",
+      "md5": "6e43a7fed9f93838191d50498ac6fd37",
+      "duration_us": 833333,
+      "category_name": "收藏",
+      "seen_in": [
+        "11月17日 (3)",
+        "2026-11-19-癸医生"
+      ]
+    },
+    {
+      "resource_id": "6976927652682763550",
+      "name": "刀子捅人",
+      "md5": "c83fd730b5721ec051121f37c125ef39",
+      "duration_us": 1033333,
+      "category_name": "收藏",
+      "seen_in": [
+        "11月17日 (3)",
+        "2026-11-19-癸医生"
+      ]
+    },
+    {
+      "resource_id": "6975027611432930590",
+      "name": "出提用0",
+      "md5": "31074e600ea9215092119b172db27399",
+      "duration_us": 800000,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "11月17日 (3)",
+        "2026-11-19-癸医生"
+      ]
+    },
+    {
+      "resource_id": "6896679322715786510",
+      "name": "啵1",
+      "md5": "5bb4c18515e6059da16432af0db0f1dc",
+      "duration_us": 366666,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "11月17日 (3)",
+        "2026-11-19-癸医生"
+      ]
+    },
+    {
+      "resource_id": "6896679424402394376",
+      "name": "键盘打字长音效2",
+      "md5": "c86dd32cbd27e5dc1e71bf5eeec39c72",
+      "duration_us": 15600000,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "11月17日 (3)",
+        "2026-11-19-癸医生"
+      ]
+    },
+    {
+      "resource_id": "6896680171533847815",
+      "name": "游戏任务完成",
+      "md5": "e969525f0a2f34df4e09969a96ff245f",
+      "duration_us": 1600000,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "11月17日 (3)",
+        "2026-11-19-癸医生"
+      ]
+    },
+    {
+      "resource_id": "6966538907387301157",
+      "name": "正确",
+      "md5": "a36327fd20dd524f16a036ebfdffccee",
+      "duration_us": 2000000,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "11月17日 (3)",
+        "2026-11-19-癸医生"
+      ]
+    },
+    {
+      "resource_id": "7298262125380652315",
+      "name": "提示正确",
+      "md5": "0aec74aea61e8e7cc3d4694546873a3b",
+      "duration_us": 3200000,
+      "category_name": "heycan_search_sound",
+      "seen_in": [
+        "11月17日 (3)",
+        "2026-11-19-癸医生"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "啵1_2",
+      "md5": "5bb4c18515e6059da16432af0db0f1dc",
+      "duration_us": 340000,
+      "category_name": "",
+      "seen_in": [
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)",
+        "20261120-辛医生-夜尿频繁，不用过度治疗，记好一个实用招"
+      ]
+    },
+    {
+      "resource_id": "7072236855973924103",
+      "name": "综艺咚",
+      "md5": "e0b6cdbe113da884ac73a6b4cf87996a",
+      "duration_us": 2483333,
+      "category_name": "收藏",
+      "seen_in": [
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "咳嗽声_1",
+      "md5": "b8c1221519cc54b8c9f0c15bde843ad3",
+      "duration_us": 1000000,
+      "category_name": "",
+      "seen_in": [
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "综艺咚_4",
+      "md5": "d7d4436d232a487269182d85cf750cd5",
+      "duration_us": 336000,
+      "category_name": "",
+      "seen_in": [
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "叮呤提示声",
+      "md5": "af4253f51eeaa29cd39891e16009d5d5",
+      "duration_us": 1335000,
+      "category_name": "",
+      "seen_in": [
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "错误音效",
+      "md5": "0b118a7f7f49f7b3424533e40e6ee1cd",
+      "duration_us": 984000,
+      "category_name": "",
+      "seen_in": [
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "金币散落音效_2",
+      "md5": "6d5010f8b55ec33c5e118e3e957c1653",
+      "duration_us": 1467000,
+      "category_name": "",
+      "seen_in": [
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "盖章_1",
+      "md5": "f2c28329e88e189b89fa16f59fc65464",
+      "duration_us": 950000,
+      "category_name": "",
+      "seen_in": [
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "Ding，可爱提示音_2",
+      "md5": "b8884ca9ac88f31ed37004737e63a961",
+      "duration_us": 1541000,
+      "category_name": "",
+      "seen_in": [
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "卡通弹跳音2_2",
+      "md5": "6abccdbd37f8556b71196c41f8e61194",
+      "duration_us": 367000,
+      "category_name": "",
+      "seen_in": [
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "滴，提示音",
+      "md5": "0f20dc8e92167f5567ed6033214d07f6",
+      "duration_us": 1310000,
+      "category_name": "",
+      "seen_in": [
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "嘟咚，提示音1_2",
+      "md5": "26fac03104a2059d7c1bb4ecd0eccb4d",
+      "duration_us": 653000,
+      "category_name": "",
+      "seen_in": [
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "综艺-咚咚",
+      "md5": "b4eb4178cc2a0b16553d7e24889f781f",
+      "duration_us": 800000,
+      "category_name": "",
+      "seen_in": [
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)"
+      ]
+    },
+    {
+      "resource_id": "6896679354860834056",
+      "name": "回答正确",
+      "md5": "d5e0a56a412c541c47726bd19c190e58",
+      "duration_us": 366666,
+      "category_name": "收藏",
+      "seen_in": [
+        "20261112-子医生-（11.12）久咳老不好，别只想着止咳 记好这个实用药 (1)"
+      ]
+    },
+    {
+      "resource_id": "6969825019111279908",
+      "name": "礼物",
+      "md5": "1dd24357537d783ace82806fd10dd952",
+      "duration_us": 866666,
+      "category_name": "收藏",
+      "seen_in": [
+        "20261120-辛医生-夜尿频繁，不用过度治疗，记好一个实用招"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "叮_13",
+      "md5": "024b1c22b96d74c96677efa3a21a6130",
+      "duration_us": 800000,
+      "category_name": "",
+      "seen_in": [
+        "20261120-辛医生-夜尿频繁，不用过度治疗，记好一个实用招"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "小孩哭泣声",
+      "md5": "803207587e54fbc49844d399bbe9ab6b",
+      "duration_us": 1283333,
+      "category_name": "",
+      "seen_in": [
+        "20261120-辛医生-夜尿频繁，不用过度治疗，记好一个实用招"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "正确_1",
+      "md5": "a36327fd20dd524f16a036ebfdffccee",
+      "duration_us": 1000000,
+      "category_name": "",
+      "seen_in": [
+        "20261120-辛医生-夜尿频繁，不用过度治疗，记好一个实用招"
+      ]
+    },
+    {
+      "resource_id": "",
+      "name": "哇呜_1",
+      "md5": "6007588a2192f94096511bba91692259",
+      "duration_us": 900000,
+      "category_name": "",
+      "seen_in": [
+        "20261120-辛医生-夜尿频繁，不用过度治疗，记好一个实用招"
+      ]
+    }
+  ],
+  "source_machine_note": "采集时草稿根为 D://Program Files\\JianyingPro Drafts；换机器只影响「重采」，不影响已采到的 resource_id"
+}

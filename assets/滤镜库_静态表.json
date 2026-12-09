@@ -1,0 +1,8348 @@
+{
+ "version": "JY_STATIC_TABLE_V1",
+ "kind": "filter",
+ "panel": "滤镜",
+ "captured_at": "2026-11-12 17:21:09",
+ "source": "pyJianYingDraft.FilterType（剪映 11.7 静态表，含写草稿必需的短 effect_id）",
+ "note": "这些名字可直接写进任务单；in_panel_library=true 表示剪映面板缓存里也有同 id，好看封面/看分类时去 assets/素材库.json 查",
+ "count": 1042,
+ "in_panel_library": 145,
+ "items": [
+  {
+   "name": "Pocket3",
+   "enum_name": "Pocket3",
+   "resource_id": "7493462285889899803",
+   "effect_id": "7493462285889899803",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "ins古早味",
+   "enum_name": "ins古早味",
+   "resource_id": "7547377459126209827",
+   "effect_id": "7547377459126209827",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "丝滑皮肤",
+   "enum_name": "丝滑皮肤",
+   "resource_id": "7495673180904885516",
+   "effect_id": "7495673180904885516",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "中性奶杏",
+   "enum_name": "中性奶杏",
+   "resource_id": "7385203623703137575",
+   "effect_id": "7385203623703137575",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "亮丽",
+   "enum_name": "亮丽",
+   "resource_id": "7413406043608272154",
+   "effect_id": "7413406043608272154",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "亮肤",
+   "enum_name": "亮肤",
+   "resource_id": "7127655008715230495",
+   "effect_id": "7127655008715230495",
+   "is_vip": false,
+   "in_panel_library": true
+  },
+  {
+   "name": "余晖",
+   "enum_name": "余晖",
+   "resource_id": "7278616064018107707",
+   "effect_id": "7278616064018107707",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "佳能G12",
+   "enum_name": "佳能G12",
+   "resource_id": "7485292050917657906",
+   "effect_id": "7485292050917657906",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "佳能清透感",
+   "enum_name": "佳能清透感",
+   "resource_id": "7605630861400083763",
+   "effect_id": "7605630861400083763",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "元气焕肤",
+   "enum_name": "元气焕肤",
+   "resource_id": "7475923492119006473",
+   "effect_id": "7475923492119006473",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "冬绪电影",
+   "enum_name": "冬绪电影",
+   "resource_id": "7570270935157148968",
+   "effect_id": "7570270935157148968",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "冰清蓝",
+   "enum_name": "冰清蓝",
+   "resource_id": "7494313060480388389",
+   "effect_id": "7494313060480388389",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "冰肌",
+   "enum_name": "冰肌",
+   "resource_id": "7199089344756370743",
+   "effect_id": "7199089344756370743",
+   "is_vip": false,
+   "in_panel_library": true
+  },
+  {
+   "name": "冷月夜",
+   "enum_name": "冷月夜",
+   "resource_id": "7281165355353951543",
+   "effect_id": "7281165355353951543",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "冷白",
+   "enum_name": "冷白",
+   "resource_id": "7127614731187178783",
+   "effect_id": "7127614731187178783",
+   "is_vip": false,
+   "in_panel_library": true
+  },
+  {
+   "name": "原生肤",
+   "enum_name": "原生肤",
+   "resource_id": "7366582938638503187",
+   "effect_id": "7366582938638503187",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "原生自然",
+   "enum_name": "原生自然",
+   "resource_id": "7473037215426153728",
+   "effect_id": "7473037215426153728",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "去黄",
+   "enum_name": "去黄",
+   "resource_id": "7302338306849656127",
+   "effect_id": "7302338306849656127",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "去黄韩系",
+   "enum_name": "去黄韩系",
+   "resource_id": "7598448281483529510",
+   "effect_id": "7598448281483529510",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "古早感胶片",
+   "enum_name": "古早感胶片",
+   "resource_id": "7576707005788867875",
+   "effect_id": "7576707005788867875",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "古早记忆",
+   "enum_name": "古早记忆",
+   "resource_id": "7366562482812456255",
+   "effect_id": "7366562482812456255",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "味蕾",
+   "enum_name": "味蕾",
+   "resource_id": "7281166220794055997",
+   "effect_id": "7281166220794055997",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "哈苏I",
+   "enum_name": "哈苏I",
+   "resource_id": "7291596720956329266",
+   "effect_id": "7291596720956329266",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "增色II",
+   "enum_name": "增色II",
+   "resource_id": "7411476796526300452",
+   "effect_id": "7411476796526300452",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "增质CCD",
+   "enum_name": "增质CCD",
+   "resource_id": "7500847387959708978",
+   "effect_id": "7500847387959708978",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "夜景增色II",
+   "enum_name": "夜景增色II",
+   "resource_id": "7411477748130139403",
+   "effect_id": "7411477748130139403",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "奶昔",
+   "enum_name": "奶昔",
+   "resource_id": "7172169921726565670",
+   "effect_id": "7172169921726565670",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "奶油白",
+   "enum_name": "奶油白",
+   "resource_id": "7398438142321134898",
+   "effect_id": "7398438142321134898",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "奶油白肤",
+   "enum_name": "奶油白肤",
+   "resource_id": "7459030855810387251",
+   "effect_id": "7459030855810387251",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "威尼之都",
+   "enum_name": "威尼之都",
+   "resource_id": "7406553962922429735",
+   "effect_id": "7406553962922429735",
+   "is_vip": false,
+   "in_panel_library": true
+  },
+  {
+   "name": "家宴",
+   "enum_name": "家宴",
+   "resource_id": "7330584144524643595",
+   "effect_id": "7330584144524643595",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "小清新",
+   "enum_name": "小清新",
+   "resource_id": "7482421927462653220",
+   "effect_id": "7482421927462653220",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "山晴",
+   "enum_name": "山晴",
+   "resource_id": "7246723856222719269",
+   "effect_id": "7246723856222719269",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "川秋电影感",
+   "enum_name": "川秋电影感",
+   "resource_id": "7561143628266065204",
+   "effect_id": "7561143628266065204",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "徕卡I",
+   "enum_name": "徕卡I",
+   "resource_id": "7268562944093408523",
+   "effect_id": "7268562944093408523",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "徕卡II",
+   "enum_name": "徕卡II",
+   "resource_id": "7268563047776587020",
+   "effect_id": "7268563047776587020",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "文艺少女",
+   "enum_name": "文艺少女",
+   "resource_id": "7409360036096527670",
+   "effect_id": "7409360036096527670",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "日出",
+   "enum_name": "日出",
+   "resource_id": "7325383700240256296",
+   "effect_id": "7325383700240256296",
+   "is_vip": false,
+   "in_panel_library": true
+  },
+  {
+   "name": "日落飞车",
+   "enum_name": "日落飞车",
+   "resource_id": "7505662247407013135",
+   "effect_id": "7505662247407013135",
+   "is_vip": false,
+   "in_panel_library": true
+  },
+  {
+   "name": "旧时来信",
+   "enum_name": "旧时来信",
+   "resource_id": "7366562830486621459",
+   "effect_id": "7366562830486621459",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "旷野",
+   "enum_name": "旷野",
+   "resource_id": "7275698024892943655",
+   "effect_id": "7275698024892943655",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "明媚自然",
+   "enum_name": "明媚自然",
+   "resource_id": "7480823852470177034",
+   "effect_id": "7480823852470177034",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "明媚透亮",
+   "enum_name": "明媚透亮",
+   "resource_id": "7506413750665121060",
+   "effect_id": "7506413750665121060",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "春日序",
+   "enum_name": "春日序",
+   "resource_id": "7477922252470652198",
+   "effect_id": "7477922252470652198",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "春日温柔",
+   "enum_name": "春日温柔",
+   "resource_id": "7477942092459773193",
+   "effect_id": "7477942092459773193",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "春日花田",
+   "enum_name": "春日花田",
+   "resource_id": "7611799763343789318",
+   "effect_id": "7611799763343789318",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "春游踏青",
+   "enum_name": "春游踏青",
+   "resource_id": "7493581083628408102",
+   "effect_id": "7493581083628408102",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "晴好",
+   "enum_name": "晴好",
+   "resource_id": "7281163707227344189",
+   "effect_id": "7281163707227344189",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "晴秋",
+   "enum_name": "晴秋",
+   "resource_id": "7410233668351937846",
+   "effect_id": "7410233668351937846",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "晶透",
+   "enum_name": "晶透",
+   "resource_id": "7199095242476293435",
+   "effect_id": "7199095242476293435",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "暖食增色",
+   "enum_name": "暖食增色",
+   "resource_id": "7533181577170373934",
+   "effect_id": "7533181577170373934",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "暗光提亮",
+   "enum_name": "暗光提亮",
+   "resource_id": "7446318175991368997",
+   "effect_id": "7446318175991368997",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "暗调发光",
+   "enum_name": "暗调发光",
+   "resource_id": "7413717074037525769",
+   "effect_id": "7413717074037525769",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "暗调电影",
+   "enum_name": "暗调电影",
+   "resource_id": "7402945560623336758",
+   "effect_id": "7402945560623336758",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "柔光",
+   "enum_name": "柔光",
+   "resource_id": "7395596262252334373",
+   "effect_id": "7395596262252334373",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "棕宥",
+   "enum_name": "棕宥",
+   "resource_id": "7332348414933421366",
+   "effect_id": "7332348414933421366",
+   "is_vip": false,
+   "in_panel_library": true
+  },
+  {
+   "name": "森秋",
+   "enum_name": "森秋",
+   "resource_id": "7274575376095923497",
+   "effect_id": "7274575376095923497",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "橘海",
+   "enum_name": "橘海",
+   "resource_id": "7278615838628924733",
+   "effect_id": "7278615838628924733",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "殷粉",
+   "enum_name": "殷粉",
+   "resource_id": "7169357894868061478",
+   "effect_id": "7169357894868061478",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "气色",
+   "enum_name": "气色",
+   "resource_id": "7417468417852099894",
+   "effect_id": "7417468417852099894",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "气色透亮",
+   "enum_name": "气色透亮",
+   "resource_id": "7527311213869403402",
+   "effect_id": "7527311213869403402",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "氧气甜白",
+   "enum_name": "氧气甜白",
+   "resource_id": "7470913918186163468",
+   "effect_id": "7470913918186163468",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "水光红润",
+   "enum_name": "水光红润",
+   "resource_id": "7546838732532436224",
+   "effect_id": "7546838732532436224",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "浓郁秋意",
+   "enum_name": "浓郁秋意",
+   "resource_id": "7562593990671895808",
+   "effect_id": "7562593990671895808",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "海盐",
+   "enum_name": "海盐",
+   "resource_id": "7473034636436852031",
+   "effect_id": "7473034636436852031",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "润光",
+   "enum_name": "润光",
+   "resource_id": "7199093300526173501",
+   "effect_id": "7199093300526173501",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "深秋",
+   "enum_name": "深秋",
+   "resource_id": "7295596083101633842",
+   "effect_id": "7295596083101633842",
+   "is_vip": false,
+   "in_panel_library": true
+  },
+  {
+   "name": "清冷暗黑",
+   "enum_name": "清冷暗黑",
+   "resource_id": "7398191077364124955",
+   "effect_id": "7398191077364124955",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "清新感",
+   "enum_name": "清新感",
+   "resource_id": "7493819626330017078",
+   "effect_id": "7493819626330017078",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "清新明亮",
+   "enum_name": "清新明亮",
+   "resource_id": "7429759193361435955",
+   "effect_id": "7429759193361435955",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "清新花妍",
+   "enum_name": "清新花妍",
+   "resource_id": "7478775634630659378",
+   "effect_id": "7478775634630659378",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "清晰ll",
+   "enum_name": "清晰ll",
+   "resource_id": "7127669764792634637",
+   "effect_id": "7127669764792634637",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "清晰净透",
+   "enum_name": "清晰净透",
+   "resource_id": "7483183184826420519",
+   "effect_id": "7483183184826420519",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "清晰增色",
+   "enum_name": "清晰增色",
+   "resource_id": "7428650549572144411",
+   "effect_id": "7428650549572144411",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "清晰自然",
+   "enum_name": "清晰自然",
+   "resource_id": "7473805985388317978",
+   "effect_id": "7473805985388317978",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "清透II",
+   "enum_name": "清透II",
+   "resource_id": "7472986633399225635",
+   "effect_id": "7472986633399225635",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "清透美食",
+   "enum_name": "清透美食",
+   "resource_id": "7403664041945681191",
+   "effect_id": "7403664041945681191",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "港历",
+   "enum_name": "港历",
+   "resource_id": "7346017304909581587",
+   "effect_id": "7346017304909581587",
+   "is_vip": false,
+   "in_panel_library": true
+  },
+  {
+   "name": "港风复古",
+   "enum_name": "港风复古",
+   "resource_id": "7493874443639377164",
+   "effect_id": "7493874443639377164",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "漠土",
+   "enum_name": "漠土",
+   "resource_id": "7347670931646549282",
+   "effect_id": "7347670931646549282",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "灰芋",
+   "enum_name": "灰芋",
+   "resource_id": "7199460195502689574",
+   "effect_id": "7199460195502689574",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "烈空",
+   "enum_name": "烈空",
+   "resource_id": "7246722333010824508",
+   "effect_id": "7246722333010824508",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "烟花璀璨",
+   "enum_name": "烟花璀璨",
+   "resource_id": "7328363415313993001",
+   "effect_id": "7328363415313993001",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "焕肤",
+   "enum_name": "焕肤",
+   "resource_id": "7127674287238008078",
+   "effect_id": "7127674287238008078",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "牙白",
+   "enum_name": "牙白",
+   "resource_id": "7172285234296278309",
+   "effect_id": "7172285234296278309",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "牧野",
+   "enum_name": "牧野",
+   "resource_id": "7397751642390564134",
+   "effect_id": "7397751642390564134",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "琥珀",
+   "enum_name": "琥珀",
+   "resource_id": "7295599414180138250",
+   "effect_id": "7295599414180138250",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "甜妹感",
+   "enum_name": "甜妹感",
+   "resource_id": "7486871767642950966",
+   "effect_id": "7486871767642950966",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "电影柔光",
+   "enum_name": "电影柔光",
+   "resource_id": "7447126702137904420",
+   "effect_id": "7447126702137904420",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "画质修复",
+   "enum_name": "画质修复",
+   "resource_id": "7507148382536764682",
+   "effect_id": "7507148382536764682",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "白富美",
+   "enum_name": "白富美",
+   "resource_id": "7302336985513970963",
+   "effect_id": "7302336985513970963",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "白瓷亮肤",
+   "enum_name": "白瓷亮肤",
+   "resource_id": "7545707655537397044",
+   "effect_id": "7545707655537397044",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "白皙去黄",
+   "enum_name": "白皙去黄",
+   "resource_id": "7531992666729352482",
+   "effect_id": "7531992666729352482",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "秋叶黄",
+   "enum_name": "秋叶黄",
+   "resource_id": "7542556208268348712",
+   "effect_id": "7542556208268348712",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "秋季电影感",
+   "enum_name": "秋季电影感",
+   "resource_id": "7540164276858801448",
+   "effect_id": "7540164276858801448",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "秋意电影感",
+   "enum_name": "秋意电影感",
+   "resource_id": "7551307375555185956",
+   "effect_id": "7551307375555185956",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "秋日物语II",
+   "enum_name": "秋日物语II",
+   "resource_id": "7404121905780772122",
+   "effect_id": "7404121905780772122",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "秋日自然",
+   "enum_name": "秋日自然",
+   "resource_id": "7556996788276841791",
+   "effect_id": "7556996788276841791",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "空灵",
+   "enum_name": "空灵",
+   "resource_id": "7353555308448419098",
+   "effect_id": "7353555308448419098",
+   "is_vip": false,
+   "in_panel_library": true
+  },
+  {
+   "name": "粉柔撕拉片",
+   "enum_name": "粉柔撕拉片",
+   "resource_id": "7503540725334723875",
+   "effect_id": "7503540725334723875",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "粉橘",
+   "enum_name": "粉橘",
+   "resource_id": "7131467442789846285",
+   "effect_id": "7131467442789846285",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "粉白",
+   "enum_name": "粉白",
+   "resource_id": "7156647258342034702",
+   "effect_id": "7156647258342034702",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "繁花似锦",
+   "enum_name": "繁花似锦",
+   "resource_id": "7322666518536359204",
+   "effect_id": "7322666518536359204",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "绿妍II",
+   "enum_name": "绿妍II",
+   "resource_id": "7361401117672066345",
+   "effect_id": "7361401117672066345",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "绿野漫旅",
+   "enum_name": "绿野漫旅",
+   "resource_id": "7409674961595518258",
+   "effect_id": "7409674961595518258",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "美拉德",
+   "enum_name": "美拉德",
+   "resource_id": "7273782607257685309",
+   "effect_id": "7273782607257685309",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "美食增色",
+   "enum_name": "美食增色",
+   "resource_id": "7403664465390013735",
+   "effect_id": "7403664465390013735",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "胶片电影",
+   "enum_name": "胶片电影",
+   "resource_id": "7496103061845249316",
+   "effect_id": "7496103061845249316",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "菁润明肤",
+   "enum_name": "菁润明肤",
+   "resource_id": "7396300458781936906",
+   "effect_id": "7396300458781936906",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "落日电影",
+   "enum_name": "落日电影",
+   "resource_id": "7501223866988039434",
+   "effect_id": "7501223866988039434",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "落牧",
+   "enum_name": "落牧",
+   "resource_id": "7375415880118783295",
+   "effect_id": "7375415880118783295",
+   "is_vip": false,
+   "in_panel_library": true
+  },
+  {
+   "name": "薄荷奶绿",
+   "enum_name": "薄荷奶绿",
+   "resource_id": "7478775705195547930",
+   "effect_id": "7478775705195547930",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "质感晴春",
+   "enum_name": "质感晴春",
+   "resource_id": "7482408418578271514",
+   "effect_id": "7482408418578271514",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "质感电影",
+   "enum_name": "质感电影",
+   "resource_id": "7395858604311596299",
+   "effect_id": "7395858604311596299",
+   "is_vip": false,
+   "in_panel_library": true
+  },
+  {
+   "name": "超清画质",
+   "enum_name": "超清画质",
+   "resource_id": "7460107425375472935",
+   "effect_id": "7460107425375472935",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "超白",
+   "enum_name": "超白",
+   "resource_id": "7302338645938261287",
+   "effect_id": "7302338645938261287",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "超透白皙",
+   "enum_name": "超透白皙",
+   "resource_id": "7554056334228917514",
+   "effect_id": "7554056334228917514",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "轻肤III",
+   "enum_name": "轻肤III",
+   "resource_id": "7387063538507975974",
+   "effect_id": "7387063538507975974",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "逆光拯救",
+   "enum_name": "逆光拯救",
+   "resource_id": "7503403496117521690",
+   "effect_id": "7503403496117521690",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "透氧肌肤",
+   "enum_name": "透氧肌肤",
+   "resource_id": "7486780026029870386",
+   "effect_id": "7486780026029870386",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "通透暖食",
+   "enum_name": "通透暖食",
+   "resource_id": "7409674549467352374",
+   "effect_id": "7409674549467352374",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "通透氧感",
+   "enum_name": "通透氧感",
+   "resource_id": "7506758417143450890",
+   "effect_id": "7506758417143450890",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "野林",
+   "enum_name": "野林",
+   "resource_id": "7395470918245502234",
+   "effect_id": "7395470918245502234",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "阳光肤",
+   "enum_name": "阳光肤",
+   "resource_id": "7234795543178775868",
+   "effect_id": "7234795543178775868",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "陶瓷肌",
+   "enum_name": "陶瓷肌",
+   "resource_id": "7234793127867878712",
+   "effect_id": "7234793127867878712",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "韩系INS",
+   "enum_name": "韩系INS",
+   "resource_id": "7407460599929572627",
+   "effect_id": "7407460599929572627",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "高清II",
+   "enum_name": "高清II",
+   "resource_id": "7325426821267295551",
+   "effect_id": "7325426821267295551",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "高清亮粉",
+   "enum_name": "高清亮粉",
+   "resource_id": "7474611627338239282",
+   "effect_id": "7474611627338239282",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "高清修复III",
+   "enum_name": "高清修复III",
+   "resource_id": "7402847660165713190",
+   "effect_id": "7402847660165713190",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "高清增强",
+   "enum_name": "高清增强",
+   "resource_id": "7426668776491453707",
+   "effect_id": "7426668776491453707",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "高清感",
+   "enum_name": "高清感",
+   "resource_id": "7414810241453280549",
+   "effect_id": "7414810241453280549",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "高清感II",
+   "enum_name": "高清感II",
+   "resource_id": "7414810073731435785",
+   "effect_id": "7414810073731435785",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "高清感III",
+   "enum_name": "高清感III",
+   "resource_id": "7414810202706447625",
+   "effect_id": "7414810202706447625",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "高清暖调",
+   "enum_name": "高清暖调",
+   "resource_id": "7431187754379136266",
+   "effect_id": "7431187754379136266",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "高清润颜",
+   "enum_name": "高清润颜",
+   "resource_id": "7428629277110848768",
+   "effect_id": "7428629277110848768",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "高清画质",
+   "enum_name": "高清画质",
+   "resource_id": "7465342226118266162",
+   "effect_id": "7465342226118266162",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "高清自然",
+   "enum_name": "高清自然",
+   "resource_id": "7469688503262039334",
+   "effect_id": "7469688503262039334",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "高清质感",
+   "enum_name": "高清质感",
+   "resource_id": "7433451928773807397",
+   "effect_id": "7433451928773807397",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "高级影视",
+   "enum_name": "高级影视",
+   "resource_id": "7513959933310749991",
+   "effect_id": "7513959933310749991",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "鲜亮",
+   "enum_name": "鲜亮",
+   "resource_id": "7127615338035858702",
+   "effect_id": "7127615338035858702",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "鲜明",
+   "enum_name": "鲜明",
+   "resource_id": "7320434750018047251",
+   "effect_id": "7320434750018047251",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "鲜明II",
+   "enum_name": "鲜明II",
+   "resource_id": "7361400073533820196",
+   "effect_id": "7361400073533820196",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "鲜美",
+   "enum_name": "鲜美",
+   "resource_id": "7330581892510649636",
+   "effect_id": "7330581892510649636",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "鲜花增色",
+   "enum_name": "鲜花增色",
+   "resource_id": "7493083101426453796",
+   "effect_id": "7493083101426453796",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "黄昏",
+   "enum_name": "黄昏",
+   "resource_id": "7272330168717430075",
+   "effect_id": "7272330168717430075",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "ABG",
+   "enum_name": "ABG",
+   "resource_id": "7127679308897832206",
+   "effect_id": "7127679308897832206",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "City Walk",
+   "enum_name": "City_Walk",
+   "resource_id": "7263360572404550931",
+   "effect_id": "7263360572404550931",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "Ditto",
+   "enum_name": "Ditto",
+   "resource_id": "7195816046077496635",
+   "effect_id": "7195816046077496635",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "EOS3",
+   "enum_name": "EOS3",
+   "resource_id": "7200697197002886404",
+   "effect_id": "7200697197002886404",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "FXN",
+   "enum_name": "FXN",
+   "resource_id": "7332480052392774975",
+   "effect_id": "7332480052392774975",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "GR正片",
+   "enum_name": "GR正片",
+   "resource_id": "7168098796860148995",
+   "effect_id": "7168098796860148995",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "GR绿",
+   "enum_name": "GR绿",
+   "resource_id": "7168121440141708576",
+   "effect_id": "7168121440141708576",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "GR蓝",
+   "enum_name": "GR蓝",
+   "resource_id": "7168097661160131879",
+   "effect_id": "7168097661160131879",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "IG白",
+   "enum_name": "IG白",
+   "resource_id": "7221479156318489893",
+   "effect_id": "7221479156318489893",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "INS暗",
+   "enum_name": "INS暗",
+   "resource_id": "7223645151820877093",
+   "effect_id": "7223645151820877093",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "INS暗调",
+   "enum_name": "INS暗调",
+   "resource_id": "7473409650746985779",
+   "effect_id": "7473409650746985779",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "KE1",
+   "enum_name": "KE1",
+   "resource_id": "7127819154018536741",
+   "effect_id": "7127819154018536741",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "KONICA",
+   "enum_name": "KONICA",
+   "resource_id": "7200712753324035339",
+   "effect_id": "7200712753324035339",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "KU4",
+   "enum_name": "KU4",
+   "resource_id": "7127669605199318280",
+   "effect_id": "7127669605199318280",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "KV5D",
+   "enum_name": "KV5D",
+   "resource_id": "7127578859217620254",
+   "effect_id": "7127578859217620254",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "Lofi II",
+   "enum_name": "Lofi_II",
+   "resource_id": "7232216810031025468",
+   "effect_id": "7232216810031025468",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "PENTAX",
+   "enum_name": "PENTAX",
+   "resource_id": "7200999937960627459",
+   "effect_id": "7200999937960627459",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "VHS III",
+   "enum_name": "VHS_III",
+   "resource_id": "7127669764905782542",
+   "effect_id": "7127669764905782542",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "Y3K",
+   "enum_name": "Y3K",
+   "resource_id": "7398034408139230490",
+   "effect_id": "7398034408139230490",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "iPhone6s",
+   "enum_name": "iPhone6s",
+   "resource_id": "7393943544089627930",
+   "effect_id": "7393943544089627930",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "miu系II",
+   "enum_name": "miu系II",
+   "resource_id": "7395097767388990756",
+   "effect_id": "7395097767388990756",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "万圣",
+   "enum_name": "万圣",
+   "resource_id": "7426749131344841995",
+   "effect_id": "7426749131344841995",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "三洋VPC",
+   "enum_name": "三洋VPC",
+   "resource_id": "7127669338089311495",
+   "effect_id": "7127669338089311495",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "不要抬头",
+   "enum_name": "不要抬头",
+   "resource_id": "7202480720843984131",
+   "effect_id": "7202480720843984131",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "中性",
+   "enum_name": "中性",
+   "resource_id": "7127621445806525704",
+   "effect_id": "7127621445806525704",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "中性II",
+   "enum_name": "中性II",
+   "resource_id": "7312646907908607244",
+   "effect_id": "7312646907908607244",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "乐游",
+   "enum_name": "乐游",
+   "resource_id": "7193982146363673856",
+   "effect_id": "7193982146363673856",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "书意",
+   "enum_name": "书意",
+   "resource_id": "7368493100127292723",
+   "effect_id": "7368493100127292723",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "云暖",
+   "enum_name": "云暖",
+   "resource_id": "7314883649999015231",
+   "effect_id": "7314883649999015231",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "亢奋",
+   "enum_name": "亢奋",
+   "resource_id": "7166472327801097476",
+   "effect_id": "7166472327801097476",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "京都",
+   "enum_name": "京都",
+   "resource_id": "7127679758581697822",
+   "effect_id": "7127679758581697822",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "亭竹",
+   "enum_name": "亭竹",
+   "resource_id": "7302325291634920755",
+   "effect_id": "7302325291634920755",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "亮夏",
+   "enum_name": "亮夏",
+   "resource_id": "7505804389395877120",
+   "effect_id": "7505804389395877120",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "人生之事",
+   "enum_name": "人生之事",
+   "resource_id": "7148844086869396743",
+   "effect_id": "7148844086869396743",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "仲夏夜",
+   "enum_name": "仲夏夜",
+   "resource_id": "7281166048273943867",
+   "effect_id": "7281166048273943867",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "仲夏绿光",
+   "enum_name": "仲夏绿光",
+   "resource_id": "7127675970252754189",
+   "effect_id": "7127675970252754189",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "仿撕拉片",
+   "enum_name": "仿撕拉片",
+   "resource_id": "7503844955467648283",
+   "effect_id": "7503844955467648283",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "伊豆",
+   "enum_name": "伊豆",
+   "resource_id": "7195781682492984636",
+   "effect_id": "7195781682492984636",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "伤感故事电影",
+   "enum_name": "伤感故事电影",
+   "resource_id": "7516859499404119296",
+   "effect_id": "7516859499404119296",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "伤感电影",
+   "enum_name": "伤感电影",
+   "resource_id": "7498948996816194843",
+   "effect_id": "7498948996816194843",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "似锦",
+   "enum_name": "似锦",
+   "resource_id": "7188014191834418493",
+   "effect_id": "7188014191834418493",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "低保真",
+   "enum_name": "低保真",
+   "resource_id": "7304170509661506843",
+   "effect_id": "7304170509661506843",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "佳能G7X II",
+   "enum_name": "佳能G7X_II",
+   "resource_id": "7291597100389862707",
+   "effect_id": "7291597100389862707",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "佳能G7X III",
+   "enum_name": "佳能G7X_III",
+   "resource_id": "7291595038688136474",
+   "effect_id": "7291595038688136474",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "侘寂灰",
+   "enum_name": "侘寂灰",
+   "resource_id": "7127609569416711455",
+   "effect_id": "7127609569416711455",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "俏皮萌宠",
+   "enum_name": "俏皮萌宠",
+   "resource_id": "7394713676789353737",
+   "effect_id": "7394713676789353737",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "俱乐部",
+   "enum_name": "俱乐部",
+   "resource_id": "7239235794744003851",
+   "effect_id": "7239235794744003851",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "倾森",
+   "enum_name": "倾森",
+   "resource_id": "7332714336315526409",
+   "effect_id": "7332714336315526409",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "假日海滩",
+   "enum_name": "假日海滩",
+   "resource_id": "7405115979107274020",
+   "effect_id": "7405115979107274020",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "假日电影感",
+   "enum_name": "假日电影感",
+   "resource_id": "7517179906292190501",
+   "effect_id": "7517179906292190501",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "偏振镜",
+   "enum_name": "偏振镜",
+   "resource_id": "7551730483399314751",
+   "effect_id": "7551730483399314751",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "傍晚",
+   "enum_name": "傍晚",
+   "resource_id": "7226990270053649725",
+   "effect_id": "7226990270053649725",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "元宵祈福",
+   "enum_name": "元宵祈福",
+   "resource_id": "7467923122545544499",
+   "effect_id": "7467923122545544499",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "元气新年",
+   "enum_name": "元气新年",
+   "resource_id": "7457859598221987110",
+   "effect_id": "7457859598221987110",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "元气春颜",
+   "enum_name": "元气春颜",
+   "resource_id": "7480473626207145254",
+   "effect_id": "7480473626207145254",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "元气粉肌",
+   "enum_name": "元气粉肌",
+   "resource_id": "7472748943953169727",
+   "effect_id": "7472748943953169727",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "光流",
+   "enum_name": "光流",
+   "resource_id": "7233732009070300473",
+   "effect_id": "7233732009070300473",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "克洛伊",
+   "enum_name": "克洛伊",
+   "resource_id": "7366640728493002018",
+   "effect_id": "7366640728493002018",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "冬日亮肤",
+   "enum_name": "冬日亮肤",
+   "resource_id": "7446310234596904246",
+   "effect_id": "7446310234596904246",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冬日清寒",
+   "enum_name": "冬日清寒",
+   "resource_id": "7594740512435801380",
+   "effect_id": "7594740512435801380",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冬日烧烤",
+   "enum_name": "冬日烧烤",
+   "resource_id": "7449704838763466035",
+   "effect_id": "7449704838763466035",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "冬日物语",
+   "enum_name": "冬日物语",
+   "resource_id": "7444960658178821414",
+   "effect_id": "7444960658178821414",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冬日胶卷",
+   "enum_name": "冬日胶卷",
+   "resource_id": "7447359984167406863",
+   "effect_id": "7447359984167406863",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冬漫",
+   "enum_name": "冬漫",
+   "resource_id": "7302324323270872346",
+   "effect_id": "7302324323270872346",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "冬禧",
+   "enum_name": "冬禧",
+   "resource_id": "7190250133672578316",
+   "effect_id": "7190250133672578316",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冬离",
+   "enum_name": "冬离",
+   "resource_id": "7300786822068571418",
+   "effect_id": "7300786822068571418",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "冬雪电影感",
+   "enum_name": "冬雪电影感",
+   "resource_id": "7566134950601297167",
+   "effect_id": "7566134950601297167",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冰夏",
+   "enum_name": "冰夏",
+   "resource_id": "7258221827485486393",
+   "effect_id": "7258221827485486393",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冰清玉洁",
+   "enum_name": "冰清玉洁",
+   "resource_id": "7433451697764158747",
+   "effect_id": "7433451697764158747",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冰瀑",
+   "enum_name": "冰瀑",
+   "resource_id": "7196927862056701240",
+   "effect_id": "7196927862056701240",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冰火",
+   "enum_name": "冰火",
+   "resource_id": "7303812389177265447",
+   "effect_id": "7303812389177265447",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "冰茶",
+   "enum_name": "冰茶",
+   "resource_id": "7131399016771800357",
+   "effect_id": "7131399016771800357",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冰蓝印染",
+   "enum_name": "冰蓝印染",
+   "resource_id": "7585168530518134067",
+   "effect_id": "7585168530518134067",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冰雪白",
+   "enum_name": "冰雪白",
+   "resource_id": "7462637393783360809",
+   "effect_id": "7462637393783360809",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冷叙",
+   "enum_name": "冷叙",
+   "resource_id": "7159132840179895590",
+   "effect_id": "7159132840179895590",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冷墨",
+   "enum_name": "冷墨",
+   "resource_id": "7300751893813366053",
+   "effect_id": "7300751893813366053",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冷气机",
+   "enum_name": "冷气机",
+   "resource_id": "7263359186883366155",
+   "effect_id": "7263359186883366155",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "冷萃",
+   "enum_name": "冷萃",
+   "resource_id": "7177729481300364548",
+   "effect_id": "7177729481300364548",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冷蓝",
+   "enum_name": "冷蓝",
+   "resource_id": "7127618237117877518",
+   "effect_id": "7127618237117877518",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "冷调CCD",
+   "enum_name": "冷调CCD",
+   "resource_id": "7434467628422270220",
+   "effect_id": "7434467628422270220",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冷调微曝",
+   "enum_name": "冷调微曝",
+   "resource_id": "7528075579602554150",
+   "effect_id": "7528075579602554150",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "冷透",
+   "enum_name": "冷透",
+   "resource_id": "7127824802819116302",
+   "effect_id": "7127824802819116302",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "净白",
+   "enum_name": "净白",
+   "resource_id": "7127667352782572807",
+   "effect_id": "7127667352782572807",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "净白肤",
+   "enum_name": "净白肤",
+   "resource_id": "7411580367452376361",
+   "effect_id": "7411580367452376361",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "净透",
+   "enum_name": "净透",
+   "resource_id": "7127666004477414687",
+   "effect_id": "7127666004477414687",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "凛冬",
+   "enum_name": "凛冬",
+   "resource_id": "7449996162343390473",
+   "effect_id": "7449996162343390473",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "凛冬电影感",
+   "enum_name": "凛冬电影感",
+   "resource_id": "7569645361694870818",
+   "effect_id": "7569645361694870818",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "凝黛",
+   "enum_name": "凝黛",
+   "resource_id": "7298279202350976282",
+   "effect_id": "7298279202350976282",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "初恋",
+   "enum_name": "初恋",
+   "resource_id": "7195812984306814267",
+   "effect_id": "7195812984306814267",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "初雪电影感",
+   "enum_name": "初雪电影感",
+   "resource_id": "7564852301807078694",
+   "effect_id": "7564852301807078694",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "加州落日",
+   "enum_name": "加州落日",
+   "resource_id": "7498004563954322726",
+   "effect_id": "7498004563954322726",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "动漫小镇",
+   "enum_name": "动漫小镇",
+   "resource_id": "7604510820105522468",
+   "effect_id": "7604510820105522468",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "劲闯",
+   "enum_name": "劲闯",
+   "resource_id": "7248568097660013864",
+   "effect_id": "7248568097660013864",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "北海道II",
+   "enum_name": "北海道II",
+   "resource_id": "7563691938076003622",
+   "effect_id": "7563691938076003622",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "千玺IXU",
+   "enum_name": "千玺IXU",
+   "resource_id": "7127824119294364959",
+   "effect_id": "7127824119294364959",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "千禧潮酷",
+   "enum_name": "千禧潮酷",
+   "resource_id": "7513608221735554330",
+   "effect_id": "7513608221735554330",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "千里江山",
+   "enum_name": "千里江山",
+   "resource_id": "7208495854938901793",
+   "effect_id": "7208495854938901793",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "千金妝",
+   "enum_name": "千金妝",
+   "resource_id": "7370585884078443802",
+   "effect_id": "7370585884078443802",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "半衫",
+   "enum_name": "半衫",
+   "resource_id": "7145391402661334280",
+   "effect_id": "7145391402661334280",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "南法午后",
+   "enum_name": "南法午后",
+   "resource_id": "7436724426416131347",
+   "effect_id": "7436724426416131347",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "卡露尔",
+   "enum_name": "卡露尔",
+   "resource_id": "7301224597033192716",
+   "effect_id": "7301224597033192716",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "即刻春光",
+   "enum_name": "即刻春光",
+   "resource_id": "7127675868641594654",
+   "effect_id": "7127675868641594654",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "原木",
+   "enum_name": "原木",
+   "resource_id": "7127675195812351239",
+   "effect_id": "7127675195812351239",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "原野",
+   "enum_name": "原野",
+   "resource_id": "7271281225115897140",
+   "effect_id": "7271281225115897140",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "去灰",
+   "enum_name": "去灰",
+   "resource_id": "7453118140151647538",
+   "effect_id": "7453118140151647538",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "去灰II",
+   "enum_name": "去灰II",
+   "resource_id": "7226991425160858937",
+   "effect_id": "7226991425160858937",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "去灰高清",
+   "enum_name": "去灰高清",
+   "resource_id": "7436400247540141348",
+   "effect_id": "7436400247540141348",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "去雾",
+   "enum_name": "去雾",
+   "resource_id": "7564322465548274968",
+   "effect_id": "7564322465548274968",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "去黄增质",
+   "enum_name": "去黄增质",
+   "resource_id": "7438854064458239258",
+   "effect_id": "7438854064458239258",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "去黄提亮",
+   "enum_name": "去黄提亮",
+   "resource_id": "7438853477616340250",
+   "effect_id": "7438853477616340250",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "反差富士",
+   "enum_name": "反差富士",
+   "resource_id": "7403222365217295667",
+   "effect_id": "7403222365217295667",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "反差色",
+   "enum_name": "反差色",
+   "resource_id": "7542896143949106472",
+   "effect_id": "7542896143949106472",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "发光CCD",
+   "enum_name": "发光CCD",
+   "resource_id": "7434468515576319295",
+   "effect_id": "7434468515576319295",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "叠阳",
+   "enum_name": "叠阳",
+   "resource_id": "7148961858320354573",
+   "effect_id": "7148961858320354573",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "古早像素",
+   "enum_name": "古早像素",
+   "resource_id": "7470614335644077375",
+   "effect_id": "7470614335644077375",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "古早回忆",
+   "enum_name": "古早回忆",
+   "resource_id": "7449798505385790746",
+   "effect_id": "7449798505385790746",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "古早回忆录",
+   "enum_name": "古早回忆录",
+   "resource_id": "7594878732377099556",
+   "effect_id": "7594878732377099556",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "古早复古",
+   "enum_name": "古早复古",
+   "resource_id": "7457910812439596339",
+   "effect_id": "7457910812439596339",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "古早宝丽来",
+   "enum_name": "古早宝丽来",
+   "resource_id": "7586692127833328896",
+   "effect_id": "7586692127833328896",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "古早时光",
+   "enum_name": "古早时光",
+   "resource_id": "7560702007405792552",
+   "effect_id": "7560702007405792552",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "古早画质",
+   "enum_name": "古早画质",
+   "resource_id": "7557963448068361510",
+   "effect_id": "7557963448068361510",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "古早韩系",
+   "enum_name": "古早韩系",
+   "resource_id": "7462953965160893723",
+   "effect_id": "7462953965160893723",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "古早韩风",
+   "enum_name": "古早韩风",
+   "resource_id": "7473168869222370571",
+   "effect_id": "7473168869222370571",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "古早高曝",
+   "enum_name": "古早高曝",
+   "resource_id": "7596354290730552622",
+   "effect_id": "7596354290730552622",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "古罗马",
+   "enum_name": "古罗马",
+   "resource_id": "7242212640498568503",
+   "effect_id": "7242212640498568503",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "古罗马电影",
+   "enum_name": "古罗马电影",
+   "resource_id": "7596692097164479807",
+   "effect_id": "7596692097164479807",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "古都",
+   "enum_name": "古都",
+   "resource_id": "7127615616525126949",
+   "effect_id": "7127615616525126949",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "古风影视",
+   "enum_name": "古风影视",
+   "resource_id": "7404104823563472137",
+   "effect_id": "7404104823563472137",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "史诗电影",
+   "enum_name": "史诗电影",
+   "resource_id": "7591041766158109952",
+   "effect_id": "7591041766158109952",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "吉宵",
+   "enum_name": "吉宵",
+   "resource_id": "7190241639070174503",
+   "effect_id": "7190241639070174503",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "向晚",
+   "enum_name": "向晚",
+   "resource_id": "7226254370084490554",
+   "effect_id": "7226254370084490554",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "告白",
+   "enum_name": "告白",
+   "resource_id": "7437136821512949007",
+   "effect_id": "7437136821512949007",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "和歌山",
+   "enum_name": "和歌山",
+   "resource_id": "7210651068324285754",
+   "effect_id": "7210651068324285754",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "哈苏II",
+   "enum_name": "哈苏II",
+   "resource_id": "7291560741885480250",
+   "effect_id": "7291560741885480250",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "哈苏蓝",
+   "enum_name": "哈苏蓝",
+   "resource_id": "7361792059109313811",
+   "effect_id": "7361792059109313811",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "哥谭",
+   "enum_name": "哥谭",
+   "resource_id": "7337928347118275890",
+   "effect_id": "7337928347118275890",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "喜市",
+   "enum_name": "喜市",
+   "resource_id": "7185440129442417931",
+   "effect_id": "7185440129442417931",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "喜庆胶片",
+   "enum_name": "喜庆胶片",
+   "resource_id": "7451265649273261363",
+   "effect_id": "7451265649273261363",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "喜气新春",
+   "enum_name": "喜气新春",
+   "resource_id": "7593257815104359706",
+   "effect_id": "7593257815104359706",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "四喜",
+   "enum_name": "四喜",
+   "resource_id": "7312102522733268251",
+   "effect_id": "7312102522733268251",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "围炉暖食",
+   "enum_name": "围炉暖食",
+   "resource_id": "7586719222160543017",
+   "effect_id": "7586719222160543017",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "国民旧照",
+   "enum_name": "国民旧照",
+   "resource_id": "7511971221785922826",
+   "effect_id": "7511971221785922826",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "国风电影",
+   "enum_name": "国风电影",
+   "resource_id": "7409572381775138067",
+   "effect_id": "7409572381775138067",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣善夜",
+   "enum_name": "圣善夜",
+   "resource_id": "7175100386007584060",
+   "effect_id": "7175100386007584060",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞回忆录",
+   "enum_name": "圣诞回忆录",
+   "resource_id": "7447162094572686592",
+   "effect_id": "7447162094572686592",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞愿景",
+   "enum_name": "圣诞愿景",
+   "resource_id": "7428162298436537627",
+   "effect_id": "7428162298436537627",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞拍立得",
+   "enum_name": "圣诞拍立得",
+   "resource_id": "7438160882837835018",
+   "effect_id": "7438160882837835018",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞灯光",
+   "enum_name": "圣诞灯光",
+   "resource_id": "7429295645669756195",
+   "effect_id": "7429295645669756195",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞灯光II",
+   "enum_name": "圣诞灯光II",
+   "resource_id": "7429295455953046818",
+   "effect_id": "7429295455953046818",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞灯光III",
+   "enum_name": "圣诞灯光III",
+   "resource_id": "7429296137275755810",
+   "effect_id": "7429296137275755810",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞胶片",
+   "enum_name": "圣诞胶片",
+   "resource_id": "7446290147697528076",
+   "effect_id": "7446290147697528076",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞萌宠",
+   "enum_name": "圣诞萌宠",
+   "resource_id": "7582150382516718894",
+   "effect_id": "7582150382516718894",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞闪胶II",
+   "enum_name": "圣诞闪胶II",
+   "resource_id": "7446329592119332108",
+   "effect_id": "7446329592119332108",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞闪胶III",
+   "enum_name": "圣诞闪胶III",
+   "resource_id": "7446329549283020068",
+   "effect_id": "7446329549283020068",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "城市赏月II",
+   "enum_name": "城市赏月II",
+   "resource_id": "7405206230550973731",
+   "effect_id": "7405206230550973731",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "增色",
+   "enum_name": "增色",
+   "resource_id": "7283013745788357925",
+   "effect_id": "7283013745788357925",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "增质去雾",
+   "enum_name": "增质去雾",
+   "resource_id": "7565956901322706226",
+   "effect_id": "7565956901322706226",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "墨林",
+   "enum_name": "墨林",
+   "resource_id": "7271284653816843554",
+   "effect_id": "7271284653816843554",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "墨色胶卷",
+   "enum_name": "墨色胶卷",
+   "resource_id": "7580008561884040473",
+   "effect_id": "7580008561884040473",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古工业",
+   "enum_name": "复古工业",
+   "resource_id": "7127608212483820837",
+   "effect_id": "7127608212483820837",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古电影感",
+   "enum_name": "复古电影感",
+   "resource_id": "7479800436778732863",
+   "effect_id": "7479800436778732863",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古蓝调",
+   "enum_name": "复古蓝调",
+   "resource_id": "7449048492665834779",
+   "effect_id": "7449048492665834779",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "夏威夷",
+   "enum_name": "夏威夷",
+   "resource_id": "7159140854601469223",
+   "effect_id": "7159140854601469223",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "夏日小美好",
+   "enum_name": "夏日小美好",
+   "resource_id": "7494125821032975642",
+   "effect_id": "7494125821032975642",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "夏日清凉",
+   "enum_name": "夏日清凉",
+   "resource_id": "7505632228659973416",
+   "effect_id": "7505632228659973416",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "夏日粉",
+   "enum_name": "夏日粉",
+   "resource_id": "7261469707138518283",
+   "effect_id": "7261469707138518283",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "夏日紫霞",
+   "enum_name": "夏日紫霞",
+   "resource_id": "7508030199255026970",
+   "effect_id": "7508030199255026970",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "夏日辣妹",
+   "enum_name": "夏日辣妹",
+   "resource_id": "7502729392179776779",
+   "effect_id": "7502729392179776779",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "夏日风吟",
+   "enum_name": "夏日风吟",
+   "resource_id": "7127684611802418445",
+   "effect_id": "7127684611802418445",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "多巴胺",
+   "enum_name": "多巴胺",
+   "resource_id": "7237441824611224889",
+   "effect_id": "7237441824611224889",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "夜拍闪曝",
+   "enum_name": "夜拍闪曝",
+   "resource_id": "7494135245709610275",
+   "effect_id": "7494135245709610275",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "夜拍高光",
+   "enum_name": "夜拍高光",
+   "resource_id": "7462637606052941095",
+   "effect_id": "7462637606052941095",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "夜景人像增强",
+   "enum_name": "夜景人像增强",
+   "resource_id": "7493208490832317705",
+   "effect_id": "7493208490832317705",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "夜景去雾",
+   "enum_name": "夜景去雾",
+   "resource_id": "7525110001959030042",
+   "effect_id": "7525110001959030042",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "夜焰",
+   "enum_name": "夜焰",
+   "resource_id": "7185289606600953092",
+   "effect_id": "7185289606600953092",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "夜雾",
+   "enum_name": "夜雾",
+   "resource_id": "7168110568673479948",
+   "effect_id": "7168110568673479948",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "大吉岭",
+   "enum_name": "大吉岭",
+   "resource_id": "7175076362997288230",
+   "effect_id": "7175076362997288230",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "大唐盛世",
+   "enum_name": "大唐盛世",
+   "resource_id": "7493423027670109449",
+   "effect_id": "7493423027670109449",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "大疆4Pro",
+   "enum_name": "大疆4Pro",
+   "resource_id": "7534412681785183540",
+   "effect_id": "7534412681785183540",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "大疆电影感",
+   "enum_name": "大疆电影感",
+   "resource_id": "7512706064693988645",
+   "effect_id": "7512706064693988645",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "大雪纷飞",
+   "enum_name": "大雪纷飞",
+   "resource_id": "7569682767080901897",
+   "effect_id": "7569682767080901897",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "奈良",
+   "enum_name": "奈良",
+   "resource_id": "7351684015906147621",
+   "effect_id": "7351684015906147621",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "奥本海默",
+   "enum_name": "奥本海默",
+   "resource_id": "7271142654505766183",
+   "effect_id": "7271142654505766183",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "奥林巴斯",
+   "enum_name": "奥林巴斯",
+   "resource_id": "7361792068475325735",
+   "effect_id": "7361792068475325735",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "奥罗拉",
+   "enum_name": "奥罗拉",
+   "resource_id": "7269236283019463972",
+   "effect_id": "7269236283019463972",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "奶呼萌宠",
+   "enum_name": "奶呼萌宠",
+   "resource_id": "7395972887133441307",
+   "effect_id": "7395972887133441307",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "奶杏",
+   "enum_name": "奶杏",
+   "resource_id": "7297134192100379938",
+   "effect_id": "7297134192100379938",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "奶油",
+   "enum_name": "奶油",
+   "resource_id": "7127618513048571173",
+   "effect_id": "7127618513048571173",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "奶油II",
+   "enum_name": "奶油II",
+   "resource_id": "7474592762331942184",
+   "effect_id": "7474592762331942184",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "奶油柔肤",
+   "enum_name": "奶油柔肤",
+   "resource_id": "7482412177760996646",
+   "effect_id": "7482412177760996646",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "奶油美食",
+   "enum_name": "奶油美食",
+   "resource_id": "7480210942026927423",
+   "effect_id": "7480210942026927423",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "奶油肤",
+   "enum_name": "奶油肤",
+   "resource_id": "7463296170950020403",
+   "effect_id": "7463296170950020403",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "奶油风萌宠",
+   "enum_name": "奶油风萌宠",
+   "resource_id": "7510488117430734118",
+   "effect_id": "7510488117430734118",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "奶绿",
+   "enum_name": "奶绿",
+   "resource_id": "7127684319300029733",
+   "effect_id": "7127684319300029733",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "好莱坞I",
+   "enum_name": "好莱坞I",
+   "resource_id": "7226994281414692155",
+   "effect_id": "7226994281414692155",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "好莱坞II",
+   "enum_name": "好莱坞II",
+   "resource_id": "7226995248814165308",
+   "effect_id": "7226995248814165308",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "好莱坞III",
+   "enum_name": "好莱坞III",
+   "resource_id": "7312617341710372107",
+   "effect_id": "7312617341710372107",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "好莱坞IV",
+   "enum_name": "好莱坞IV",
+   "resource_id": "7312647197462367524",
+   "effect_id": "7312647197462367524",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "姜饼红",
+   "enum_name": "姜饼红",
+   "resource_id": "7127624030135389471",
+   "effect_id": "7127624030135389471",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "嬉皮士",
+   "enum_name": "嬉皮士",
+   "resource_id": "7131431284403981605",
+   "effect_id": "7131431284403981605",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "子弹列车",
+   "enum_name": "子弹列车",
+   "resource_id": "7202480777387445507",
+   "effect_id": "7202480777387445507",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "安塞尔灰调",
+   "enum_name": "安塞尔灰调",
+   "resource_id": "7581301466128780569",
+   "effect_id": "7581301466128780569",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "安愉",
+   "enum_name": "安愉",
+   "resource_id": "7190242827543022880",
+   "effect_id": "7190242827543022880",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "安藤调",
+   "enum_name": "安藤调",
+   "resource_id": "7607806312822443289",
+   "effect_id": "7607806312822443289",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "安西娅",
+   "enum_name": "安西娅",
+   "resource_id": "7270142995712773415",
+   "effect_id": "7270142995712773415",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "宝丽来SX70",
+   "enum_name": "宝丽来SX70",
+   "resource_id": "7600301036787600667",
+   "effect_id": "7600301036787600667",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "宫崎漫夏",
+   "enum_name": "宫崎漫夏",
+   "resource_id": "7500223670678228262",
+   "effect_id": "7500223670678228262",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "宿营",
+   "enum_name": "宿营",
+   "resource_id": "7127822311708691726",
+   "effect_id": "7127822311708691726",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "富士CC I",
+   "enum_name": "富士CC_I",
+   "resource_id": "7268561936344780086",
+   "effect_id": "7268561936344780086",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "富士CC II",
+   "enum_name": "富士CC_II",
+   "resource_id": "7268561903721401641",
+   "effect_id": "7268561903721401641",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "富士NC I",
+   "enum_name": "富士NC_I",
+   "resource_id": "7159156535640296737",
+   "effect_id": "7159156535640296737",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "富士NC II",
+   "enum_name": "富士NC_II",
+   "resource_id": "7159408376378559747",
+   "effect_id": "7159408376378559747",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "富士NC III",
+   "enum_name": "富士NC_III",
+   "resource_id": "7159134459088899339",
+   "effect_id": "7159134459088899339",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "富士NN",
+   "enum_name": "富士NN",
+   "resource_id": "7447157317457513743",
+   "effect_id": "7447157317457513743",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "富士XT5",
+   "enum_name": "富士XT5",
+   "resource_id": "7535108076081335606",
+   "effect_id": "7535108076081335606",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "富士x100",
+   "enum_name": "富士x100",
+   "resource_id": "7394357532912782629",
+   "effect_id": "7394357532912782629",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "富士电影",
+   "enum_name": "富士电影",
+   "resource_id": "7497919307628825866",
+   "effect_id": "7497919307628825866",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "富士蓝",
+   "enum_name": "富士蓝",
+   "resource_id": "7246720031118101816",
+   "effect_id": "7246720031118101816",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "富士蓝II",
+   "enum_name": "富士蓝II",
+   "resource_id": "7226994246471945530",
+   "effect_id": "7226994246471945530",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "富士青",
+   "enum_name": "富士青",
+   "resource_id": "7226994214029184313",
+   "effect_id": "7226994214029184313",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "富春山居",
+   "enum_name": "富春山居",
+   "resource_id": "7208496124779302177",
+   "effect_id": "7208496124779302177",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "寻荷",
+   "enum_name": "寻荷",
+   "resource_id": "7295362817874480425",
+   "effect_id": "7295362817874480425",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "小美好",
+   "enum_name": "小美好",
+   "resource_id": "7468493795479276835",
+   "effect_id": "7468493795479276835",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "小镇",
+   "enum_name": "小镇",
+   "resource_id": "7127654151688965384",
+   "effect_id": "7127654151688965384",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "小麦色",
+   "enum_name": "小麦色",
+   "resource_id": "7362076973981584691",
+   "effect_id": "7362076973981584691",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "尘杏",
+   "enum_name": "尘杏",
+   "resource_id": "7131630640646081822",
+   "effect_id": "7131630640646081822",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "尘烟",
+   "enum_name": "尘烟",
+   "resource_id": "7148958479326153991",
+   "effect_id": "7148958479326153991",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "山本",
+   "enum_name": "山本",
+   "resource_id": "7156638423191784735",
+   "effect_id": "7156638423191784735",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "山海诗篇",
+   "enum_name": "山海诗篇",
+   "resource_id": "7603667447308389657",
+   "effect_id": "7603667447308389657",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "山系",
+   "enum_name": "山系",
+   "resource_id": "7127662738884545806",
+   "effect_id": "7127662738884545806",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "岚夏",
+   "enum_name": "岚夏",
+   "resource_id": "7260771472107441471",
+   "effect_id": "7260771472107441471",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "岩灰",
+   "enum_name": "岩灰",
+   "resource_id": "7221472488079904060",
+   "effect_id": "7221472488079904060",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "川野",
+   "enum_name": "川野",
+   "resource_id": "7361032844484857142",
+   "effect_id": "7361032844484857142",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "巧克力",
+   "enum_name": "巧克力",
+   "resource_id": "7363220647767592243",
+   "effect_id": "7363220647767592243",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "市井",
+   "enum_name": "市井",
+   "resource_id": "7145394707156323591",
+   "effect_id": "7145394707156323591",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "布兰卡",
+   "enum_name": "布兰卡",
+   "resource_id": "7242208887883992381",
+   "effect_id": "7242208887883992381",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "布朗",
+   "enum_name": "布朗",
+   "resource_id": "7273777590102527290",
+   "effect_id": "7273777590102527290",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "希望",
+   "enum_name": "希望",
+   "resource_id": "7271141541521968396",
+   "effect_id": "7271141541521968396",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "幽海",
+   "enum_name": "幽海",
+   "resource_id": "7262350396566342975",
+   "effect_id": "7262350396566342975",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "幽蓝",
+   "enum_name": "幽蓝",
+   "resource_id": "7330441280016715062",
+   "effect_id": "7330441280016715062",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "底特律",
+   "enum_name": "底特律",
+   "resource_id": "7336763348492553499",
+   "effect_id": "7336763348492553499",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "庙会",
+   "enum_name": "庙会",
+   "resource_id": "7185309693131148555",
+   "effect_id": "7185309693131148555",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "弥晖",
+   "enum_name": "弥晖",
+   "resource_id": "7148812815246134541",
+   "effect_id": "7148812815246134541",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "强曝光",
+   "enum_name": "强曝光",
+   "resource_id": "7568386153783512335",
+   "effect_id": "7568386153783512335",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩光",
+   "enum_name": "彩光",
+   "resource_id": "7127824109093866760",
+   "effect_id": "7127824109093866760",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩果",
+   "enum_name": "彩果",
+   "resource_id": "7175101541198679353",
+   "effect_id": "7175101541198679353",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩檐",
+   "enum_name": "彩檐",
+   "resource_id": "7226234868059917628",
+   "effect_id": "7226234868059917628",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "影叙",
+   "enum_name": "影叙",
+   "resource_id": "7349953761059638555",
+   "effect_id": "7349953761059638555",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "影忆",
+   "enum_name": "影忆",
+   "resource_id": "7379137689599167779",
+   "effect_id": "7379137689599167779",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "影石4k",
+   "enum_name": "影石4k",
+   "resource_id": "7604153795639135497",
+   "effect_id": "7604153795639135497",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "影部",
+   "enum_name": "影部",
+   "resource_id": "7168136171673963787",
+   "effect_id": "7168136171673963787",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "往事",
+   "enum_name": "往事",
+   "resource_id": "7530879877180919049",
+   "effect_id": "7530879877180919049",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "徕卡Q2",
+   "enum_name": "徕卡Q2",
+   "resource_id": "7500447762404724018",
+   "effect_id": "7500447762404724018",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "徕卡银盐",
+   "enum_name": "徕卡银盐",
+   "resource_id": "7601116367005175067",
+   "effect_id": "7601116367005175067",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "微澜",
+   "enum_name": "微澜",
+   "resource_id": "7338406163848940840",
+   "effect_id": "7338406163848940840",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "德古拉",
+   "enum_name": "德古拉",
+   "resource_id": "7127678346472819982",
+   "effect_id": "7127678346472819982",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "心动夏",
+   "enum_name": "心动夏",
+   "resource_id": "7261461692096220428",
+   "effect_id": "7261461692096220428",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "忆山",
+   "enum_name": "忆山",
+   "resource_id": "7271278427309755688",
+   "effect_id": "7271278427309755688",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "忆时",
+   "enum_name": "忆时",
+   "resource_id": "7266325161433910591",
+   "effect_id": "7266325161433910591",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "快照I",
+   "enum_name": "快照I",
+   "resource_id": "7143537677655100709",
+   "effect_id": "7143537677655100709",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "快照II",
+   "enum_name": "快照II",
+   "resource_id": "7143760738765655310",
+   "effect_id": "7143760738765655310",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "忽风",
+   "enum_name": "忽风",
+   "resource_id": "7330123964305378586",
+   "effect_id": "7330123964305378586",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "怀旧",
+   "enum_name": "怀旧",
+   "resource_id": "7494564488704806198",
+   "effect_id": "7494564488704806198",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "怦然心动",
+   "enum_name": "怦然心动",
+   "resource_id": "7195889899738909990",
+   "effect_id": "7195889899738909990",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "恍光",
+   "enum_name": "恍光",
+   "resource_id": "7237446176629345593",
+   "effect_id": "7237446176629345593",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "情感故事电影",
+   "enum_name": "情感故事电影",
+   "resource_id": "7509005376835079439",
+   "effect_id": "7509005376835079439",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "情感电影",
+   "enum_name": "情感电影",
+   "resource_id": "7505461557237730598",
+   "effect_id": "7505461557237730598",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "情绪电影",
+   "enum_name": "情绪电影",
+   "resource_id": "7420000959759224118",
+   "effect_id": "7420000959759224118",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "情辉",
+   "enum_name": "情辉",
+   "resource_id": "7329826553477565705",
+   "effect_id": "7329826553477565705",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "慕斯",
+   "enum_name": "慕斯",
+   "resource_id": "7261185427703418169",
+   "effect_id": "7261185427703418169",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "扫街",
+   "enum_name": "扫街",
+   "resource_id": "7376146305736822028",
+   "effect_id": "7376146305736822028",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "扬帆远航",
+   "enum_name": "扬帆远航",
+   "resource_id": "7487297020743404810",
+   "effect_id": "7487297020743404810",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "拐杖糖",
+   "enum_name": "拐杖糖",
+   "resource_id": "7175093825659079991",
+   "effect_id": "7175093825659079991",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "捕风",
+   "enum_name": "捕风",
+   "resource_id": "7248566556593098024",
+   "effect_id": "7248566556593098024",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "探店博主III",
+   "enum_name": "探店博主III",
+   "resource_id": "7411911267859860746",
+   "effect_id": "7411911267859860746",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "摩卡灰",
+   "enum_name": "摩卡灰",
+   "resource_id": "7437011056653847808",
+   "effect_id": "7437011056653847808",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "摩登",
+   "enum_name": "摩登",
+   "resource_id": "7131219052021779719",
+   "effect_id": "7131219052021779719",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "撕拉拍立得",
+   "enum_name": "撕拉拍立得",
+   "resource_id": "7502647335218941220",
+   "effect_id": "7502647335218941220",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "攀岩",
+   "enum_name": "攀岩",
+   "resource_id": "7195930274918567180",
+   "effect_id": "7195930274918567180",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "敦刻尔克",
+   "enum_name": "敦刻尔克",
+   "resource_id": "7127568601921408293",
+   "effect_id": "7127568601921408293",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "料理",
+   "enum_name": "料理",
+   "resource_id": "7127656350833806622",
+   "effect_id": "7127656350833806622",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "新中式电影感",
+   "enum_name": "新中式电影感",
+   "resource_id": "7493945636518104360",
+   "effect_id": "7493945636518104360",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新宿",
+   "enum_name": "新宿",
+   "resource_id": "7210646550974876984",
+   "effect_id": "7210646550974876984",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新年喜市",
+   "enum_name": "新年喜市",
+   "resource_id": "7449639936292031781",
+   "effect_id": "7449639936292031781",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新年欢愉",
+   "enum_name": "新年欢愉",
+   "resource_id": "7452802706139352370",
+   "effect_id": "7452802706139352370",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新年电影",
+   "enum_name": "新年电影",
+   "resource_id": "7445550576210873663",
+   "effect_id": "7445550576210873663",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "新年电影感",
+   "enum_name": "新年电影感",
+   "resource_id": "7582425874620747008",
+   "effect_id": "7582425874620747008",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新年红",
+   "enum_name": "新年红",
+   "resource_id": "7449639891694112010",
+   "effect_id": "7449639891694112010",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新年红气",
+   "enum_name": "新年红气",
+   "resource_id": "7586522353278962984",
+   "effect_id": "7586522353278962984",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新年顺意",
+   "enum_name": "新年顺意",
+   "resource_id": "7603025037431541027",
+   "effect_id": "7603025037431541027",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新闪",
+   "enum_name": "新闪",
+   "resource_id": "7342395072199019803",
+   "effect_id": "7342395072199019803",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "新颜",
+   "enum_name": "新颜",
+   "resource_id": "7188018091496951077",
+   "effect_id": "7188018091496951077",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "日光吻",
+   "enum_name": "日光吻",
+   "resource_id": "7226985203540053305",
+   "effect_id": "7226985203540053305",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "日出增色",
+   "enum_name": "日出增色",
+   "resource_id": "7526422478206356787",
+   "effect_id": "7526422478206356787",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "日出时刻",
+   "enum_name": "日出时刻",
+   "resource_id": "7551097988878273826",
+   "effect_id": "7551097988878273826",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "日料寿司",
+   "enum_name": "日料寿司",
+   "resource_id": "7507632191380229402",
+   "effect_id": "7507632191380229402",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "日漫增色",
+   "enum_name": "日漫增色",
+   "resource_id": "7493804773515316491",
+   "effect_id": "7493804773515316491",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "日漫清新",
+   "enum_name": "日漫清新",
+   "resource_id": "7439037715825413413",
+   "effect_id": "7439037715825413413",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "日系增色",
+   "enum_name": "日系增色",
+   "resource_id": "7472373777469328667",
+   "effect_id": "7472373777469328667",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "日系奶油",
+   "enum_name": "日系奶油",
+   "resource_id": "7127664177870671135",
+   "effect_id": "7127664177870671135",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "日系春和",
+   "enum_name": "日系春和",
+   "resource_id": "7473805992308837659",
+   "effect_id": "7473805992308837659",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "日落增色",
+   "enum_name": "日落增色",
+   "resource_id": "7468875753661173004",
+   "effect_id": "7468875753661173004",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "日落时刻",
+   "enum_name": "日落时刻",
+   "resource_id": "7496524092779105551",
+   "effect_id": "7496524092779105551",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "日落晚霞",
+   "enum_name": "日落晚霞",
+   "resource_id": "7528332870654414142",
+   "effect_id": "7528332870654414142",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "日落橘",
+   "enum_name": "日落橘",
+   "resource_id": "7127669630667066655",
+   "effect_id": "7127669630667066655",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "旧乐园",
+   "enum_name": "旧乐园",
+   "resource_id": "7239977329668263227",
+   "effect_id": "7239977329668263227",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "旧时代I",
+   "enum_name": "旧时代I",
+   "resource_id": "7232218563270954300",
+   "effect_id": "7232218563270954300",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "旧时代II",
+   "enum_name": "旧时代II",
+   "resource_id": "7232217903536409893",
+   "effect_id": "7232217903536409893",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "旧曲",
+   "enum_name": "旧曲",
+   "resource_id": "7266320092386938124",
+   "effect_id": "7266320092386938124",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "旧金山",
+   "enum_name": "旧金山",
+   "resource_id": "7159161900389977382",
+   "effect_id": "7159161900389977382",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "时尚极简",
+   "enum_name": "时尚极简",
+   "resource_id": "7549604752934325556",
+   "effect_id": "7549604752934325556",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "旷野自然",
+   "enum_name": "旷野自然",
+   "resource_id": "7501717343156981046",
+   "effect_id": "7501717343156981046",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "旷野蓝",
+   "enum_name": "旷野蓝",
+   "resource_id": "7131513310733765918",
+   "effect_id": "7131513310733765918",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "明亮春味",
+   "enum_name": "明亮春味",
+   "resource_id": "7485240505257807138",
+   "effect_id": "7485240505257807138",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "明亮焕晴",
+   "enum_name": "明亮焕晴",
+   "resource_id": "7470840671763565864",
+   "effect_id": "7470840671763565864",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "明媚春景",
+   "enum_name": "明媚春景",
+   "resource_id": "7482055184554806566",
+   "effect_id": "7482055184554806566",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "明媚春色",
+   "enum_name": "明媚春色",
+   "resource_id": "7611007721336311046",
+   "effect_id": "7611007721336311046",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "明晰",
+   "enum_name": "明晰",
+   "resource_id": "7367715162964446516",
+   "effect_id": "7367715162964446516",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星云",
+   "enum_name": "星云",
+   "resource_id": "7127672042069036319",
+   "effect_id": "7127672042069036319",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "春和",
+   "enum_name": "春和",
+   "resource_id": "7327596304173944127",
+   "effect_id": "7327596304173944127",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "春喜",
+   "enum_name": "春喜",
+   "resource_id": "7325335963318750515",
+   "effect_id": "7325335963318750515",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "春天淡彩",
+   "enum_name": "春天淡彩",
+   "resource_id": "7479295356488977679",
+   "effect_id": "7479295356488977679",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "春忆胶卷",
+   "enum_name": "春忆胶卷",
+   "resource_id": "7483069698981104947",
+   "effect_id": "7483069698981104947",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "春日樱",
+   "enum_name": "春日樱",
+   "resource_id": "7493076668009958668",
+   "effect_id": "7493076668009958668",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "春日清晰",
+   "enum_name": "春日清晰",
+   "resource_id": "7477594530104085770",
+   "effect_id": "7477594530104085770",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "春日清透",
+   "enum_name": "春日清透",
+   "resource_id": "7485293187616066831",
+   "effect_id": "7485293187616066831",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "春日绿妍",
+   "enum_name": "春日绿妍",
+   "resource_id": "7463345622440037658",
+   "effect_id": "7463345622440037658",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "春日美食III",
+   "enum_name": "春日美食III",
+   "resource_id": "7486868815364492554",
+   "effect_id": "7486868815364492554",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "春日花间",
+   "enum_name": "春日花间",
+   "resource_id": "7472064159065132325",
+   "effect_id": "7472064159065132325",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "春日韩胶",
+   "enum_name": "春日韩胶",
+   "resource_id": "7481494936836197641",
+   "effect_id": "7481494936836197641",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "春桃肤",
+   "enum_name": "春桃肤",
+   "resource_id": "7483917188638772517",
+   "effect_id": "7483917188638772517",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "春橙肤",
+   "enum_name": "春橙肤",
+   "resource_id": "7481693425218194725",
+   "effect_id": "7481693425218194725",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "春禧电影感",
+   "enum_name": "春禧电影感",
+   "resource_id": "7594482003286838564",
+   "effect_id": "7594482003286838564",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "春风",
+   "enum_name": "春风",
+   "resource_id": "7148963827239963918",
+   "effect_id": "7148963827239963918",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "昭和",
+   "enum_name": "昭和",
+   "resource_id": "7195780237790154042",
+   "effect_id": "7195780237790154042",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "昭和夏",
+   "enum_name": "昭和夏",
+   "resource_id": "7505660075252485376",
+   "effect_id": "7505660075252485376",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "晚宴",
+   "enum_name": "晚宴",
+   "resource_id": "7302041028205333786",
+   "effect_id": "7302041028205333786",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晚柠",
+   "enum_name": "晚柠",
+   "resource_id": "7262634564428778752",
+   "effect_id": "7262634564428778752",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晚樱",
+   "enum_name": "晚樱",
+   "resource_id": "7127609541839129886",
+   "effect_id": "7127609541839129886",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晨旭",
+   "enum_name": "晨旭",
+   "resource_id": "7279062968501832972",
+   "effect_id": "7279062968501832972",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "普林斯顿",
+   "enum_name": "普林斯顿",
+   "resource_id": "7127615578705104135",
+   "effect_id": "7127615578705104135",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "景明",
+   "enum_name": "景明",
+   "resource_id": "7329530921755888915",
+   "effect_id": "7329530921755888915",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴冬暖阳",
+   "enum_name": "晴冬暖阳",
+   "resource_id": "7571508644982902059",
+   "effect_id": "7571508644982902059",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴天",
+   "enum_name": "晴天",
+   "resource_id": "7420253131079961868",
+   "effect_id": "7420253131079961868",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴天亮丽",
+   "enum_name": "晴天亮丽",
+   "resource_id": "7454234032570764581",
+   "effect_id": "7454234032570764581",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴天增色",
+   "enum_name": "晴天增色",
+   "resource_id": "7454234028141497610",
+   "effect_id": "7454234028141497610",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴天灿烂 ",
+   "enum_name": "晴天灿烂",
+   "resource_id": "7486890449207151891",
+   "effect_id": "7486890449207151891",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴好春日",
+   "enum_name": "晴好春日",
+   "resource_id": "7468552996008299791",
+   "effect_id": "7468552996008299791",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴好风光",
+   "enum_name": "晴好风光",
+   "resource_id": "7475397942715632922",
+   "effect_id": "7475397942715632922",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴山质感",
+   "enum_name": "晴山质感",
+   "resource_id": "7542495542429879562",
+   "effect_id": "7542495542429879562",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴春",
+   "enum_name": "晴春",
+   "resource_id": "7346542846863887635",
+   "effect_id": "7346542846863887635",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴春奶蓝",
+   "enum_name": "晴春奶蓝",
+   "resource_id": "7485769123176254770",
+   "effect_id": "7485769123176254770",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴朗",
+   "enum_name": "晴朗",
+   "resource_id": "7434746357233028390",
+   "effect_id": "7434746357233028390",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴沐",
+   "enum_name": "晴沐",
+   "resource_id": "7342503492311076137",
+   "effect_id": "7342503492311076137",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴海",
+   "enum_name": "晴海",
+   "resource_id": "7363996374083407140",
+   "effect_id": "7363996374083407140",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴研",
+   "enum_name": "晴研",
+   "resource_id": "7472763263684578572",
+   "effect_id": "7472763263684578572",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴空",
+   "enum_name": "晴空",
+   "resource_id": "7127558139058179342",
+   "effect_id": "7127558139058179342",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴空漫游",
+   "enum_name": "晴空漫游",
+   "resource_id": "7477810373060611338",
+   "effect_id": "7477810373060611338",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴肤",
+   "enum_name": "晴肤",
+   "resource_id": "7365842976691604763",
+   "effect_id": "7365842976691604763",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴谷",
+   "enum_name": "晴谷",
+   "resource_id": "7307191907514420491",
+   "effect_id": "7307191907514420491",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴颜",
+   "enum_name": "晴颜",
+   "resource_id": "7297968738131873035",
+   "effect_id": "7297968738131873035",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "晶莹雪肤",
+   "enum_name": "晶莹雪肤",
+   "resource_id": "7592615852252335394",
+   "effect_id": "7592615852252335394",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "智能光线",
+   "enum_name": "智能光线",
+   "resource_id": "7451897248885099795",
+   "effect_id": "7451897248885099795",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暖晨",
+   "enum_name": "暖晨",
+   "resource_id": "7312646382395936010",
+   "effect_id": "7312646382395936010",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暖阳冬日",
+   "enum_name": "暖阳冬日",
+   "resource_id": "7572802123021290787",
+   "effect_id": "7572802123021290787",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暖雾晨光",
+   "enum_name": "暖雾晨光",
+   "resource_id": "7595404603575782707",
+   "effect_id": "7595404603575782707",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暖食",
+   "enum_name": "暖食",
+   "resource_id": "7127653100269210916",
+   "effect_id": "7127653100269210916",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暖黄",
+   "enum_name": "暖黄",
+   "resource_id": "7127830631601458440",
+   "effect_id": "7127830631601458440",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗匣",
+   "enum_name": "暗匣",
+   "resource_id": "7159163878822153483",
+   "effect_id": "7159163878822153483",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗夜",
+   "enum_name": "暗夜",
+   "resource_id": "7127823728070659358",
+   "effect_id": "7127823728070659358",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗夜明肤",
+   "enum_name": "暗夜明肤",
+   "resource_id": "7328364126449765671",
+   "effect_id": "7328364126449765671",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗影",
+   "enum_name": "暗影",
+   "resource_id": "7291203298630159676",
+   "effect_id": "7291203298630159676",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗曛",
+   "enum_name": "暗曛",
+   "resource_id": "7281163501047991608",
+   "effect_id": "7281163501047991608",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗蓝电影",
+   "enum_name": "暗蓝电影",
+   "resource_id": "7596691154008132915",
+   "effect_id": "7596691154008132915",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗蓝电影感",
+   "enum_name": "暗蓝电影感",
+   "resource_id": "7596940217177705779",
+   "effect_id": "7596940217177705779",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗调古风",
+   "enum_name": "暗调古风",
+   "resource_id": "7505272278574206219",
+   "effect_id": "7505272278574206219",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗调复古电影",
+   "enum_name": "暗调复古电影",
+   "resource_id": "7494530599202327846",
+   "effect_id": "7494530599202327846",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗调氛围",
+   "enum_name": "暗调氛围",
+   "resource_id": "7463118934061993242",
+   "effect_id": "7463118934061993242",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗调纪实电影",
+   "enum_name": "暗调纪实电影",
+   "resource_id": "7493536391431785752",
+   "effect_id": "7493536391431785752",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗调阴郁",
+   "enum_name": "暗调阴郁",
+   "resource_id": "7596555533230902579",
+   "effect_id": "7596555533230902579",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗部漫游",
+   "enum_name": "暗部漫游",
+   "resource_id": "7595398794410347826",
+   "effect_id": "7595398794410347826",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗金",
+   "enum_name": "暗金",
+   "resource_id": "7511619145864187136",
+   "effect_id": "7511619145864187136",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗银",
+   "enum_name": "暗银",
+   "resource_id": "7177725752513793284",
+   "effect_id": "7177725752513793284",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗银II",
+   "enum_name": "暗银II",
+   "resource_id": "7223630575888780602",
+   "effect_id": "7223630575888780602",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗雅",
+   "enum_name": "暗雅",
+   "resource_id": "7127656352410848548",
+   "effect_id": "7127656352410848548",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗黑玫瑰",
+   "enum_name": "暗黑玫瑰",
+   "resource_id": "7562034253412715811",
+   "effect_id": "7562034253412715811",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暮信",
+   "enum_name": "暮信",
+   "resource_id": "7279061785922080055",
+   "effect_id": "7279061785922080055",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暮光",
+   "enum_name": "暮光",
+   "resource_id": "7242211155131862332",
+   "effect_id": "7242211155131862332",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暮川",
+   "enum_name": "暮川",
+   "resource_id": "7262351934785408267",
+   "effect_id": "7262351934785408267",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暮樱",
+   "enum_name": "暮樱",
+   "resource_id": "7341257736983760182",
+   "effect_id": "7341257736983760182",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暮涛",
+   "enum_name": "暮涛",
+   "resource_id": "7145394582933572878",
+   "effect_id": "7145394582933572878",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "暮色",
+   "enum_name": "暮色",
+   "resource_id": "7127594686541237535",
+   "effect_id": "7127594686541237535",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暮色约会",
+   "enum_name": "暮色约会",
+   "resource_id": "7332396398157090089",
+   "effect_id": "7332396398157090089",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "曼波",
+   "enum_name": "曼波",
+   "resource_id": "7233734975839898940",
+   "effect_id": "7233734975839898940",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "月升之国",
+   "enum_name": "月升之国",
+   "resource_id": "7127819487419567373",
+   "effect_id": "7127819487419567373",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "月吟",
+   "enum_name": "月吟",
+   "resource_id": "7168108694285159719",
+   "effect_id": "7168108694285159719",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "月夜",
+   "enum_name": "月夜",
+   "resource_id": "7143532202112912670",
+   "effect_id": "7143532202112912670",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "月辉",
+   "enum_name": "月辉",
+   "resource_id": "7476109983688576290",
+   "effect_id": "7476109983688576290",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "朦胧气质棕",
+   "enum_name": "朦胧气质棕",
+   "resource_id": "7493920442613288219",
+   "effect_id": "7493920442613288219",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "木葵",
+   "enum_name": "木葵",
+   "resource_id": "7233731121610100020",
+   "effect_id": "7233731121610100020",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "未央",
+   "enum_name": "未央",
+   "resource_id": "7340282260312182050",
+   "effect_id": "7340282260312182050",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "末世天使",
+   "enum_name": "末世天使",
+   "resource_id": "7506099780947430668",
+   "effect_id": "7506099780947430668",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "朱栗",
+   "enum_name": "朱栗",
+   "resource_id": "7299055174880988479",
+   "effect_id": "7299055174880988479",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "杏铃",
+   "enum_name": "杏铃",
+   "resource_id": "7295630593063193865",
+   "effect_id": "7295630593063193865",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "松果棕",
+   "enum_name": "松果棕",
+   "resource_id": "7127669342325443854",
+   "effect_id": "7127669342325443854",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "松绿",
+   "enum_name": "松绿",
+   "resource_id": "7246723559047941433",
+   "effect_id": "7246723559047941433",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "林间",
+   "enum_name": "林间",
+   "resource_id": "7127663793827564808",
+   "effect_id": "7127663793827564808",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "果酥",
+   "enum_name": "果酥",
+   "resource_id": "7160594387594972446",
+   "effect_id": "7160594387594972446",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "柏林",
+   "enum_name": "柏林",
+   "resource_id": "7530690874699713842",
+   "effect_id": "7530690874699713842",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "柔焦",
+   "enum_name": "柔焦",
+   "resource_id": "7345412316621442354",
+   "effect_id": "7345412316621442354",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "柔雾感",
+   "enum_name": "柔雾感",
+   "resource_id": "7480785731015691539",
+   "effect_id": "7480785731015691539",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "柠檬青",
+   "enum_name": "柠檬青",
+   "resource_id": "7127676358766923016",
+   "effect_id": "7127676358766923016",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "柠青",
+   "enum_name": "柠青",
+   "resource_id": "7127653798272683278",
+   "effect_id": "7127653798272683278",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "柯达金200",
+   "enum_name": "柯达金200",
+   "resource_id": "7517685395102977334",
+   "effect_id": "7517685395102977334",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "栖海",
+   "enum_name": "栖海",
+   "resource_id": "7349928965869538570",
+   "effect_id": "7349928965869538570",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "栩栩",
+   "enum_name": "栩栩",
+   "resource_id": "7177259623819316519",
+   "effect_id": "7177259623819316519",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "格金",
+   "enum_name": "格金",
+   "resource_id": "7348301778909252879",
+   "effect_id": "7348301778909252879",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "桃木",
+   "enum_name": "桃木",
+   "resource_id": "7252673818035064124",
+   "effect_id": "7252673818035064124",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "桃粉",
+   "enum_name": "桃粉",
+   "resource_id": "7297131749346135331",
+   "effect_id": "7297131749346135331",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "桐影",
+   "enum_name": "桐影",
+   "resource_id": "7275699191253339455",
+   "effect_id": "7275699191253339455",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "梦境",
+   "enum_name": "梦境",
+   "resource_id": "7127675251604917517",
+   "effect_id": "7127675251604917517",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "梦幻夏",
+   "enum_name": "梦幻夏",
+   "resource_id": "7377370067798985993",
+   "effect_id": "7377370067798985993",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "梦核紫",
+   "enum_name": "梦核紫",
+   "resource_id": "7261463763344248103",
+   "effect_id": "7261463763344248103",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "梨花白",
+   "enum_name": "梨花白",
+   "resource_id": "7470438095998029066",
+   "effect_id": "7470438095998029066",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "梨花白皙",
+   "enum_name": "梨花白皙",
+   "resource_id": "7611013816964500788",
+   "effect_id": "7611013816964500788",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "梵时",
+   "enum_name": "梵时",
+   "resource_id": "7341767383259942155",
+   "effect_id": "7341767383259942155",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "棕咖",
+   "enum_name": "棕咖",
+   "resource_id": "7273779209934245179",
+   "effect_id": "7273779209934245179",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "棕榈",
+   "enum_name": "棕榈",
+   "resource_id": "7252676190073392444",
+   "effect_id": "7252676190073392444",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "棠梨",
+   "enum_name": "棠梨",
+   "resource_id": "7329819965920398604",
+   "effect_id": "7329819965920398604",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "森山",
+   "enum_name": "森山",
+   "resource_id": "7242215081663008056",
+   "effect_id": "7242215081663008056",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "森林徒步",
+   "enum_name": "森林徒步",
+   "resource_id": "7524262165273005321",
+   "effect_id": "7524262165273005321",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "森绿",
+   "enum_name": "森绿",
+   "resource_id": "7510128089511349555",
+   "effect_id": "7510128089511349555",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "椰林",
+   "enum_name": "椰林",
+   "resource_id": "7252674515287788856",
+   "effect_id": "7252674515287788856",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "椿和",
+   "enum_name": "椿和",
+   "resource_id": "7341032461234654475",
+   "effect_id": "7341032461234654475",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "椿来",
+   "enum_name": "椿来",
+   "resource_id": "7347729407181704498",
+   "effect_id": "7347729407181704498",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "樱晴",
+   "enum_name": "樱晴",
+   "resource_id": "7274246029824806155",
+   "effect_id": "7274246029824806155",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "樱粉",
+   "enum_name": "樱粉",
+   "resource_id": "7127632545272925470",
+   "effect_id": "7127632545272925470",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "樱花粉肤",
+   "enum_name": "樱花粉肤",
+   "resource_id": "7467985496988241204",
+   "effect_id": "7467985496988241204",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "橘光",
+   "enum_name": "橘光",
+   "resource_id": "7127675251961384205",
+   "effect_id": "7127675251961384205",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "橙蓝",
+   "enum_name": "橙蓝",
+   "resource_id": "7127561047048850718",
+   "effect_id": "7127561047048850718",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "欧若淡彩",
+   "enum_name": "欧若淡彩",
+   "resource_id": "7479295334930205952",
+   "effect_id": "7479295334930205952",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "比佛利",
+   "enum_name": "比佛利",
+   "resource_id": "7127657040348040479",
+   "effect_id": "7127657040348040479",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "毕业胶片",
+   "enum_name": "毕业胶片",
+   "resource_id": "7510863205011393844",
+   "effect_id": "7510863205011393844",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "气泡水",
+   "enum_name": "气泡水",
+   "resource_id": "7127619120761212168",
+   "effect_id": "7127619120761212168",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "氧气春日",
+   "enum_name": "氧气春日",
+   "resource_id": "7471717864001506587",
+   "effect_id": "7471717864001506587",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "水墨意境",
+   "enum_name": "水墨意境",
+   "resource_id": "7592199246766542104",
+   "effect_id": "7592199246766542104",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "江浙沪",
+   "enum_name": "江浙沪",
+   "resource_id": "7127838224344435981",
+   "effect_id": "7127838224344435981",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "沙漫",
+   "enum_name": "沙漫",
+   "resource_id": "7148776798715776292",
+   "effect_id": "7148776798715776292",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "沙砾",
+   "enum_name": "沙砾",
+   "resource_id": "7160580722774920461",
+   "effect_id": "7160580722774920461",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "沙龙暖调",
+   "enum_name": "沙龙暖调",
+   "resource_id": "7604669372958788900",
+   "effect_id": "7604669372958788900",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "治愈奶萌",
+   "enum_name": "治愈奶萌",
+   "resource_id": "7535396553368948018",
+   "effect_id": "7535396553368948018",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "治愈萌宠",
+   "enum_name": "治愈萌宠",
+   "resource_id": "7454497262480231718",
+   "effect_id": "7454497262480231718",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "法式少女",
+   "enum_name": "法式少女",
+   "resource_id": "7480196177611230514",
+   "effect_id": "7480196177611230514",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "法式甜粉",
+   "enum_name": "法式甜粉",
+   "resource_id": "7480196167372999973",
+   "effect_id": "7480196167372999973",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "法餐",
+   "enum_name": "法餐",
+   "resource_id": "7127655700532186398",
+   "effect_id": "7127655700532186398",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "泥金",
+   "enum_name": "泥金",
+   "resource_id": "7208495760520842529",
+   "effect_id": "7208495760520842529",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "洋气新年",
+   "enum_name": "洋气新年",
+   "resource_id": "7452802627991129380",
+   "effect_id": "7452802627991129380",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "洛丽塔粉",
+   "enum_name": "洛丽塔粉",
+   "resource_id": "7476109684169133362",
+   "effect_id": "7476109684169133362",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "活力夏",
+   "enum_name": "活力夏",
+   "resource_id": "7493764749054709001",
+   "effect_id": "7493764749054709001",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "流光金属",
+   "enum_name": "流光金属",
+   "resource_id": "7127675565779307789",
+   "effect_id": "7127675565779307789",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "浅岛",
+   "enum_name": "浅岛",
+   "resource_id": "7281163331245821239",
+   "effect_id": "7281163331245821239",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "浅空",
+   "enum_name": "浅空",
+   "resource_id": "7297910428703657227",
+   "effect_id": "7297910428703657227",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "浅绿微曝",
+   "enum_name": "浅绿微曝",
+   "resource_id": "7589518503460310296",
+   "effect_id": "7589518503460310296",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "浅茶",
+   "enum_name": "浅茶",
+   "resource_id": "7221481120083283257",
+   "effect_id": "7221481120083283257",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "浅草",
+   "enum_name": "浅草",
+   "resource_id": "7195783041376111932",
+   "effect_id": "7195783041376111932",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "浓咖",
+   "enum_name": "浓咖",
+   "resource_id": "7526564908188568866",
+   "effect_id": "7526564908188568866",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "浓调电影",
+   "enum_name": "浓调电影",
+   "resource_id": "7608956042701065487",
+   "effect_id": "7608956042701065487",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "浓郁增色",
+   "enum_name": "浓郁增色",
+   "resource_id": "7578511090758192384",
+   "effect_id": "7578511090758192384",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "浓郁日落",
+   "enum_name": "浓郁日落",
+   "resource_id": "7591499629557075251",
+   "effect_id": "7591499629557075251",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "浓郁电影感",
+   "enum_name": "浓郁电影感",
+   "resource_id": "7602322655651400970",
+   "effect_id": "7602322655651400970",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "浓郁胶卷",
+   "enum_name": "浓郁胶卷",
+   "resource_id": "7499121362351574282",
+   "effect_id": "7499121362351574282",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "浪漫烟火",
+   "enum_name": "浪漫烟火",
+   "resource_id": "7446098658942078258",
+   "effect_id": "7446098658942078258",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "浪漫质感",
+   "enum_name": "浪漫质感",
+   "resource_id": "7537336415810489619",
+   "effect_id": "7537336415810489619",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "浪语",
+   "enum_name": "浪语",
+   "resource_id": "7376495406487801139",
+   "effect_id": "7376495406487801139",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "浮生",
+   "enum_name": "浮生",
+   "resource_id": "7340687187194678569",
+   "effect_id": "7340687187194678569",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "海上冲浪",
+   "enum_name": "海上冲浪",
+   "resource_id": "7527721135824211243",
+   "effect_id": "7527721135824211243",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "海山",
+   "enum_name": "海山",
+   "resource_id": "7281162426219859255",
+   "effect_id": "7281162426219859255",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "海松",
+   "enum_name": "海松",
+   "resource_id": "7145394304377163045",
+   "effect_id": "7145394304377163045",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "海水正蓝",
+   "enum_name": "海水正蓝",
+   "resource_id": "7361398032753020201",
+   "effect_id": "7361398032753020201",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "海浪梦境",
+   "enum_name": "海浪梦境",
+   "resource_id": "7401018435674688787",
+   "effect_id": "7401018435674688787",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "海盐蓝",
+   "enum_name": "海盐蓝",
+   "resource_id": "7495702685765651775",
+   "effect_id": "7495702685765651775",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "海街日记",
+   "enum_name": "海街日记",
+   "resource_id": "7127615915004366116",
+   "effect_id": "7127615915004366116",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "海边胶片",
+   "enum_name": "海边胶片",
+   "resource_id": "7497887075627257114",
+   "effect_id": "7497887075627257114",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "海雾",
+   "enum_name": "海雾",
+   "resource_id": "7189595107610447163",
+   "effect_id": "7189595107610447163",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "海鸥DC",
+   "enum_name": "海鸥DC",
+   "resource_id": "7127830050786823437",
+   "effect_id": "7127830050786823437",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "涩谷",
+   "enum_name": "涩谷",
+   "resource_id": "7210645355136961852",
+   "effect_id": "7210645355136961852",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "淡奶油",
+   "enum_name": "淡奶油",
+   "resource_id": "7127668617101020423",
+   "effect_id": "7127668617101020423",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "深沉",
+   "enum_name": "深沉",
+   "resource_id": "7414897963752770828",
+   "effect_id": "7414897963752770828",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "深蓝电影感",
+   "enum_name": "深蓝电影感",
+   "resource_id": "7607867444048317706",
+   "effect_id": "7607867444048317706",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "深褐",
+   "enum_name": "深褐",
+   "resource_id": "7127615347703811336",
+   "effect_id": "7127615347703811336",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "清冷",
+   "enum_name": "清冷",
+   "resource_id": "7405602958748028186",
+   "effect_id": "7405602958748028186",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "清冷冬日",
+   "enum_name": "清冷冬日",
+   "resource_id": "7449939213430082867",
+   "effect_id": "7449939213430082867",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "清冷国风",
+   "enum_name": "清冷国风",
+   "resource_id": "7493171130753174835",
+   "effect_id": "7493171130753174835",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清冷情绪感",
+   "enum_name": "清冷情绪感",
+   "resource_id": "7602661089280560394",
+   "effect_id": "7602661089280560394",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清冷破碎III",
+   "enum_name": "清冷破碎III",
+   "resource_id": "7415242837555416330",
+   "effect_id": "7415242837555416330",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清新",
+   "enum_name": "清新",
+   "resource_id": "7469310117079420211",
+   "effect_id": "7469310117079420211",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "清新春日",
+   "enum_name": "清新春日",
+   "resource_id": "7463798716542111030",
+   "effect_id": "7463798716542111030",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清新晴空",
+   "enum_name": "清新晴空",
+   "resource_id": "7456482453444726026",
+   "effect_id": "7456482453444726026",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清新暖食",
+   "enum_name": "清新暖食",
+   "resource_id": "7481862972801879346",
+   "effect_id": "7481862972801879346",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清新氧晴",
+   "enum_name": "清新氧晴",
+   "resource_id": "7459675263652220171",
+   "effect_id": "7459675263652220171",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清新漫和",
+   "enum_name": "清新漫和",
+   "resource_id": "7480517561486953779",
+   "effect_id": "7480517561486953779",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "清新绿妍",
+   "enum_name": "清新绿妍",
+   "resource_id": "7436078162217274687",
+   "effect_id": "7436078162217274687",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清新质感",
+   "enum_name": "清新质感",
+   "resource_id": "7456482275618835763",
+   "effect_id": "7456482275618835763",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清新透亮",
+   "enum_name": "清新透亮",
+   "resource_id": "7439995840799722815",
+   "effect_id": "7439995840799722815",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清新雪肤",
+   "enum_name": "清新雪肤",
+   "resource_id": "7441124539016219943",
+   "effect_id": "7441124539016219943",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清明上河",
+   "enum_name": "清明上河",
+   "resource_id": "7208495962887621899",
+   "effect_id": "7208495962887621899",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "清晰",
+   "enum_name": "清晰",
+   "resource_id": "7447719105563610404",
+   "effect_id": "7447719105563610404",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清晰严冬",
+   "enum_name": "清晰严冬",
+   "resource_id": "7449939197223243058",
+   "effect_id": "7449939197223243058",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清晰增强",
+   "enum_name": "清晰增强",
+   "resource_id": "7436068361622129929",
+   "effect_id": "7436068361622129929",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清晰增质",
+   "enum_name": "清晰增质",
+   "resource_id": "7441960726274559282",
+   "effect_id": "7441960726274559282",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清晰提升",
+   "enum_name": "清晰提升",
+   "resource_id": "7443101069539953931",
+   "effect_id": "7443101069539953931",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清晰明亮",
+   "enum_name": "清晰明亮",
+   "resource_id": "7433813603758722342",
+   "effect_id": "7433813603758722342",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "清晰烟花",
+   "enum_name": "清晰烟花",
+   "resource_id": "7448652759869525287",
+   "effect_id": "7448652759869525287",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "清晰电影",
+   "enum_name": "清晰电影",
+   "resource_id": "7435151579029769511",
+   "effect_id": "7435151579029769511",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清晰画质",
+   "enum_name": "清晰画质",
+   "resource_id": "7441541255760284939",
+   "effect_id": "7441541255760284939",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清晰花朵",
+   "enum_name": "清晰花朵",
+   "resource_id": "7493197626645531928",
+   "effect_id": "7493197626645531928",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清晰萌宠",
+   "enum_name": "清晰萌宠",
+   "resource_id": "7503810545670311206",
+   "effect_id": "7503810545670311206",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清晰质感",
+   "enum_name": "清晰质感",
+   "resource_id": "7442390492307836186",
+   "effect_id": "7442390492307836186",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清晰透亮",
+   "enum_name": "清晰透亮",
+   "resource_id": "7440517981374893327",
+   "effect_id": "7440517981374893327",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清澈",
+   "enum_name": "清澈",
+   "resource_id": "7359419156619332902",
+   "effect_id": "7359419156619332902",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "清透光感",
+   "enum_name": "清透光感",
+   "resource_id": "7493540929874218281",
+   "effect_id": "7493540929874218281",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清透感",
+   "enum_name": "清透感",
+   "resource_id": "7496156231392873767",
+   "effect_id": "7496156231392873767",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清透春日",
+   "enum_name": "清透春日",
+   "resource_id": "7614215952338636058",
+   "effect_id": "7614215952338636058",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "清透自然",
+   "enum_name": "清透自然",
+   "resource_id": "7482047649831570726",
+   "effect_id": "7482047649831570726",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "清透萌宠",
+   "enum_name": "清透萌宠",
+   "resource_id": "7473126624322391308",
+   "effect_id": "7473126624322391308",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "温述",
+   "enum_name": "温述",
+   "resource_id": "7351580023742090535",
+   "effect_id": "7351580023742090535",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "港风",
+   "enum_name": "港风",
+   "resource_id": "7127830945243090184",
+   "effect_id": "7127830945243090184",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "港风夜景",
+   "enum_name": "港风夜景",
+   "resource_id": "7408952560549104923",
+   "effect_id": "7408952560549104923",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "港风电影",
+   "enum_name": "港风电影",
+   "resource_id": "7493845947546455307",
+   "effect_id": "7493845947546455307",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "湖畔",
+   "enum_name": "湖畔",
+   "resource_id": "7210609383804390711",
+   "effect_id": "7210609383804390711",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "演唱会",
+   "enum_name": "演唱会",
+   "resource_id": "7396701250764426546",
+   "effect_id": "7396701250764426546",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "漫夏",
+   "enum_name": "漫夏",
+   "resource_id": "7366616947703991571",
+   "effect_id": "7366616947703991571",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "漫彩",
+   "enum_name": "漫彩",
+   "resource_id": "7177269429972045089",
+   "effect_id": "7177269429972045089",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "漫春",
+   "enum_name": "漫春",
+   "resource_id": "7332866997128105228",
+   "effect_id": "7332866997128105228",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "漫樱",
+   "enum_name": "漫樱",
+   "resource_id": "7356883843376221475",
+   "effect_id": "7356883843376221475",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "漫步",
+   "enum_name": "漫步",
+   "resource_id": "7263357613050563852",
+   "effect_id": "7263357613050563852",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "漫空",
+   "enum_name": "漫空",
+   "resource_id": "7210749292888280359",
+   "effect_id": "7210749292888280359",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "漫荫",
+   "enum_name": "漫荫",
+   "resource_id": "7210758351595048195",
+   "effect_id": "7210758351595048195",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "漫谷",
+   "enum_name": "漫谷",
+   "resource_id": "7312002825054211378",
+   "effect_id": "7312002825054211378",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "漫银纪元",
+   "enum_name": "漫银纪元",
+   "resource_id": "7571383496334150937",
+   "effect_id": "7571383496334150937",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "漱石",
+   "enum_name": "漱石",
+   "resource_id": "7145394477249678606",
+   "effect_id": "7145394477249678606",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "潘多拉",
+   "enum_name": "潘多拉",
+   "resource_id": "7127620215290039566",
+   "effect_id": "7127620215290039566",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "灯会",
+   "enum_name": "灯会",
+   "resource_id": "7145394908608662814",
+   "effect_id": "7145394908608662814",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "灯塔",
+   "enum_name": "灯塔",
+   "resource_id": "7262351970193640715",
+   "effect_id": "7262351970193640715",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "灰调中性",
+   "enum_name": "灰调中性",
+   "resource_id": "7476126948708617482",
+   "effect_id": "7476126948708617482",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "灰调日常",
+   "enum_name": "灰调日常",
+   "resource_id": "7484662695443090715",
+   "effect_id": "7484662695443090715",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "灰麻",
+   "enum_name": "灰麻",
+   "resource_id": "7312645421271158070",
+   "effect_id": "7312645421271158070",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "灿金彩带",
+   "enum_name": "灿金彩带",
+   "resource_id": "7467879231914118412",
+   "effect_id": "7467879231914118412",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "炊烟",
+   "enum_name": "炊烟",
+   "resource_id": "7194083900333755704",
+   "effect_id": "7194083900333755704",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "烈日",
+   "enum_name": "烈日",
+   "resource_id": "7145395383475113230",
+   "effect_id": "7145395383475113230",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "烈焰红",
+   "enum_name": "烈焰红",
+   "resource_id": "7409669784155000090",
+   "effect_id": "7409669784155000090",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "烘培",
+   "enum_name": "烘培",
+   "resource_id": "7127675183246200072",
+   "effect_id": "7127675183246200072",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "烘挞",
+   "enum_name": "烘挞",
+   "resource_id": "7160598329817091364",
+   "effect_id": "7160598329817091364",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "烛光晚餐",
+   "enum_name": "烛光晚餐",
+   "resource_id": "7575953878076673323",
+   "effect_id": "7575953878076673323",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟岚",
+   "enum_name": "烟岚",
+   "resource_id": "7341204799590763788",
+   "effect_id": "7341204799590763788",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟橙",
+   "enum_name": "烟橙",
+   "resource_id": "7131582482608164132",
+   "effect_id": "7131582482608164132",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟火增色",
+   "enum_name": "烟火增色",
+   "resource_id": "7446098755905965338",
+   "effect_id": "7446098755905965338",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟火年年",
+   "enum_name": "烟火年年",
+   "resource_id": "7582992418941717823",
+   "effect_id": "7582992418941717823",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟火迎春",
+   "enum_name": "烟火迎春",
+   "resource_id": "7595505308848360750",
+   "effect_id": "7595505308848360750",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟花去雾",
+   "enum_name": "烟花去雾",
+   "resource_id": "7595588267978837282",
+   "effect_id": "7595588267978837282",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟花增强",
+   "enum_name": "烟花增强",
+   "resource_id": "7444905127871270181",
+   "effect_id": "7444905127871270181",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟花灿烂",
+   "enum_name": "烟花灿烂",
+   "resource_id": "7604545611471408390",
+   "effect_id": "7604545611471408390",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟花璀璨 II",
+   "enum_name": "烟花璀璨_II",
+   "resource_id": "7462635722969730323",
+   "effect_id": "7462635722969730323",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟霞",
+   "enum_name": "烟霞",
+   "resource_id": "7143533042978524424",
+   "effect_id": "7143533042978524424",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "热带季风",
+   "enum_name": "热带季风",
+   "resource_id": "7377368986276646171",
+   "effect_id": "7377368986276646171",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "热显宝丽来",
+   "enum_name": "热显宝丽来",
+   "resource_id": "7542376153407950095",
+   "effect_id": "7542376153407950095",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "热气腾腾",
+   "enum_name": "热气腾腾",
+   "resource_id": "7463372376038755603",
+   "effect_id": "7463372376038755603",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "焰色",
+   "enum_name": "焰色",
+   "resource_id": "7131539023817936158",
+   "effect_id": "7131539023817936158",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "熏柏",
+   "enum_name": "熏柏",
+   "resource_id": "7145395127089909028",
+   "effect_id": "7145395127089909028",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "熔金",
+   "enum_name": "熔金",
+   "resource_id": "7143575737881120037",
+   "effect_id": "7143575737881120037",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "燃力",
+   "enum_name": "燃力",
+   "resource_id": "7248571956860079395",
+   "effect_id": "7248571956860079395",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "燃空",
+   "enum_name": "燃空",
+   "resource_id": "7226265591760358713",
+   "effect_id": "7226265591760358713",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱丽丝",
+   "enum_name": "爱丽丝",
+   "resource_id": "7328694736565439807",
+   "effect_id": "7328694736565439807",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱之城",
+   "enum_name": "爱之城",
+   "resource_id": "7131656881805741325",
+   "effect_id": "7131656881805741325",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱之城II",
+   "enum_name": "爱之城II",
+   "resource_id": "7337929076042222899",
+   "effect_id": "7337929076042222899",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "牛奶肌",
+   "enum_name": "牛奶肌",
+   "resource_id": "7473369111490317595",
+   "effect_id": "7473369111490317595",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "牛皮纸",
+   "enum_name": "牛皮纸",
+   "resource_id": "7127822013074263310",
+   "effect_id": "7127822013074263310",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "独行侠",
+   "enum_name": "独行侠",
+   "resource_id": "7202485617026977056",
+   "effect_id": "7202485617026977056",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "猎梦",
+   "enum_name": "猎梦",
+   "resource_id": "7148806074601164062",
+   "effect_id": "7148806074601164062",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "玄影灵",
+   "enum_name": "玄影灵",
+   "resource_id": "7405509975939894567",
+   "effect_id": "7405509975939894567",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "玩趣",
+   "enum_name": "玩趣",
+   "resource_id": "7177267248753610023",
+   "effect_id": "7177267248753610023",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "珠光蓝",
+   "enum_name": "珠光蓝",
+   "resource_id": "7127657509501914399",
+   "effect_id": "7127657509501914399",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "珠落",
+   "enum_name": "珠落",
+   "resource_id": "7213575938615872823",
+   "effect_id": "7213575938615872823",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "璀璨",
+   "enum_name": "璀璨",
+   "resource_id": "7468943213143821587",
+   "effect_id": "7468943213143821587",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "甜心芭比",
+   "enum_name": "甜心芭比",
+   "resource_id": "7505303260148878630",
+   "effect_id": "7505303260148878630",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "田园野餐",
+   "enum_name": "田园野餐",
+   "resource_id": "7374709634088668452",
+   "effect_id": "7374709634088668452",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影光感",
+   "enum_name": "电影光感",
+   "resource_id": "7575372908076338457",
+   "effect_id": "7575372908076338457",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影叙事感",
+   "enum_name": "电影叙事感",
+   "resource_id": "7539542018494663975",
+   "effect_id": "7539542018494663975",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影境遇",
+   "enum_name": "电影境遇",
+   "resource_id": "7611777721500306723",
+   "effect_id": "7611777721500306723",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影增强",
+   "enum_name": "电影增强",
+   "resource_id": "7439365849703550247",
+   "effect_id": "7439365849703550247",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影增质",
+   "enum_name": "电影增质",
+   "resource_id": "7435151398783765799",
+   "effect_id": "7435151398783765799",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影大师",
+   "enum_name": "电影大师",
+   "resource_id": "7569903362355891518",
+   "effect_id": "7569903362355891518",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影往事",
+   "enum_name": "电影往事",
+   "resource_id": "7604153456365948169",
+   "effect_id": "7604153456365948169",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影感增强",
+   "enum_name": "电影感增强",
+   "resource_id": "7486832436819578151",
+   "effect_id": "7486832436819578151",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影感大片",
+   "enum_name": "电影感大片",
+   "resource_id": "7575521370369428742",
+   "effect_id": "7575521370369428742",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影慢镜",
+   "enum_name": "电影慢镜",
+   "resource_id": "7591523217345449279",
+   "effect_id": "7591523217345449279",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影慢镜II",
+   "enum_name": "电影慢镜II",
+   "resource_id": "7592642498489503026",
+   "effect_id": "7592642498489503026",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影校正",
+   "enum_name": "电影校正",
+   "resource_id": "7494169971136711977",
+   "effect_id": "7494169971136711977",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影独白",
+   "enum_name": "电影独白",
+   "resource_id": "7595136957605252390",
+   "effect_id": "7595136957605252390",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影画质",
+   "enum_name": "电影画质",
+   "resource_id": "7472770427245448474",
+   "effect_id": "7472770427245448474",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影葡街",
+   "enum_name": "电影葡街",
+   "resource_id": "7589559390106062132",
+   "effect_id": "7589559390106062132",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影镜头",
+   "enum_name": "电影镜头",
+   "resource_id": "7591844323558165800",
+   "effect_id": "7591844323558165800",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "画报",
+   "enum_name": "画报",
+   "resource_id": "7239979137404833083",
+   "effect_id": "7239979137404833083",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "画质增蓝",
+   "enum_name": "画质增蓝",
+   "resource_id": "7525722154726329650",
+   "effect_id": "7525722154726329650",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "画质高清",
+   "enum_name": "画质高清",
+   "resource_id": "7439560136630471963",
+   "effect_id": "7439560136630471963",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "疼痛文学",
+   "enum_name": "疼痛文学",
+   "resource_id": "7453868314482298122",
+   "effect_id": "7453868314482298122",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "病娇",
+   "enum_name": "病娇",
+   "resource_id": "7291179909718740259",
+   "effect_id": "7291179909718740259",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "登高",
+   "enum_name": "登高",
+   "resource_id": "7195925533031435558",
+   "effect_id": "7195925533031435558",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "白皙",
+   "enum_name": "白皙",
+   "resource_id": "7127668617147141413",
+   "effect_id": "7127668617147141413",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "白皙丝绸",
+   "enum_name": "白皙丝绸",
+   "resource_id": "7600637764823993650",
+   "effect_id": "7600637764823993650",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "百川",
+   "enum_name": "百川",
+   "resource_id": "7210616269597314362",
+   "effect_id": "7210616269597314362",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "盐岚",
+   "enum_name": "盐岚",
+   "resource_id": "7359223280714239268",
+   "effect_id": "7359223280714239268",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "盐系",
+   "enum_name": "盐系",
+   "resource_id": "7127823742830398757",
+   "effect_id": "7127823742830398757",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "石山",
+   "enum_name": "石山",
+   "resource_id": "7194091413728922941",
+   "effect_id": "7194091413728922941",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "矿野",
+   "enum_name": "矿野",
+   "resource_id": "7281162649314889015",
+   "effect_id": "7281162649314889015",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "砂红",
+   "enum_name": "砂红",
+   "resource_id": "7300758676732677427",
+   "effect_id": "7300758676732677427",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "砂金",
+   "enum_name": "砂金",
+   "resource_id": "7131655685321821477",
+   "effect_id": "7131655685321821477",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "破晓",
+   "enum_name": "破晓",
+   "resource_id": "7348707347419712794",
+   "effect_id": "7348707347419712794",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "砾绀",
+   "enum_name": "砾绀",
+   "resource_id": "7340915058542759219",
+   "effect_id": "7340915058542759219",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "硬朗",
+   "enum_name": "硬朗",
+   "resource_id": "7127663097162075399",
+   "effect_id": "7127663097162075399",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "硬朗男孩",
+   "enum_name": "硬朗男孩",
+   "resource_id": "7524592387742567689",
+   "effect_id": "7524592387742567689",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "碎芒",
+   "enum_name": "碎芒",
+   "resource_id": "7148945136280440101",
+   "effect_id": "7148945136280440101",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "碳烤",
+   "enum_name": "碳烤",
+   "resource_id": "7363537225620983067",
+   "effect_id": "7363537225620983067",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "福桔",
+   "enum_name": "福桔",
+   "resource_id": "7323020458050260262",
+   "effect_id": "7323020458050260262",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "福气新年",
+   "enum_name": "福气新年",
+   "resource_id": "7582612168625982739",
+   "effect_id": "7582612168625982739",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "福气新春",
+   "enum_name": "福气新春",
+   "resource_id": "7595423045704027442",
+   "effect_id": "7595423045704027442",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "福漫",
+   "enum_name": "福漫",
+   "resource_id": "7602179574549761305",
+   "effect_id": "7602179574549761305",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "福运",
+   "enum_name": "福运",
+   "resource_id": "7453122471810714930",
+   "effect_id": "7453122471810714930",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "禾美",
+   "enum_name": "禾美",
+   "resource_id": "7260770496055168310",
+   "effect_id": "7260770496055168310",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "私语",
+   "enum_name": "私语",
+   "resource_id": "7127674303306419464",
+   "effect_id": "7127674303306419464",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "秋池",
+   "enum_name": "秋池",
+   "resource_id": "7145391965717253406",
+   "effect_id": "7145391965717253406",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "秋波",
+   "enum_name": "秋波",
+   "resource_id": "7196920471043050812",
+   "effect_id": "7196920471043050812",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "秋田胶片",
+   "enum_name": "秋田胶片",
+   "resource_id": "7493760868576988443",
+   "effect_id": "7493760868576988443",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "科切拉",
+   "enum_name": "科切拉",
+   "resource_id": "7502329862581996854",
+   "effect_id": "7502329862581996854",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "科幻星球",
+   "enum_name": "科幻星球",
+   "resource_id": "7501988309900528935",
+   "effect_id": "7501988309900528935",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "空谷",
+   "enum_name": "空谷",
+   "resource_id": "7143532176313699620",
+   "effect_id": "7143532176313699620",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "竹绢",
+   "enum_name": "竹绢",
+   "resource_id": "7208496463293320480",
+   "effect_id": "7208496463293320480",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "简餐",
+   "enum_name": "简餐",
+   "resource_id": "7127561998556073247",
+   "effect_id": "7127561998556073247",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "米棕",
+   "enum_name": "米棕",
+   "resource_id": "7221477781043973413",
+   "effect_id": "7221477781043973413",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "粉瓷",
+   "enum_name": "粉瓷",
+   "resource_id": "7127667757998411044",
+   "effect_id": "7127667757998411044",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "粉白微曝光",
+   "enum_name": "粉白微曝光",
+   "resource_id": "7481194247610174757",
+   "effect_id": "7481194247610174757",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "粉肤",
+   "enum_name": "粉肤",
+   "resource_id": "7296493947625557286",
+   "effect_id": "7296493947625557286",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "粉蓝烟花",
+   "enum_name": "粉蓝烟花",
+   "resource_id": "7462636960557927699",
+   "effect_id": "7462636960557927699",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "粉霞",
+   "enum_name": "粉霞",
+   "resource_id": "7525754134151105833",
+   "effect_id": "7525754134151105833",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "粹光",
+   "enum_name": "粹光",
+   "resource_id": "7373693828328475941",
+   "effect_id": "7373693828328475941",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "素净",
+   "enum_name": "素净",
+   "resource_id": "7351018816215764233",
+   "effect_id": "7351018816215764233",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "素简",
+   "enum_name": "素简",
+   "resource_id": "7300968790391606567",
+   "effect_id": "7300968790391606567",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "素肌",
+   "enum_name": "素肌",
+   "resource_id": "7127671162758270245",
+   "effect_id": "7127671162758270245",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "紫霞时分",
+   "enum_name": "紫霞时分",
+   "resource_id": "7507920355613248803",
+   "effect_id": "7507920355613248803",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "繁花如梦",
+   "enum_name": "繁花如梦",
+   "resource_id": "7322665314980859177",
+   "effect_id": "7322665314980859177",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "繁花璀璨",
+   "enum_name": "繁花璀璨",
+   "resource_id": "7322665617373351231",
+   "effect_id": "7322665617373351231",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "红绿",
+   "enum_name": "红绿",
+   "resource_id": "7127622617699290399",
+   "effect_id": "7127622617699290399",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "红运",
+   "enum_name": "红运",
+   "resource_id": "7325421708809096467",
+   "effect_id": "7325421708809096467",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "纪实电影",
+   "enum_name": "纪实电影",
+   "resource_id": "7493535052098358590",
+   "effect_id": "7493535052098358590",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "纪实电影胶片",
+   "enum_name": "纪实电影胶片",
+   "resource_id": "7501954865518677267",
+   "effect_id": "7501954865518677267",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "纱雾",
+   "enum_name": "纱雾",
+   "resource_id": "7260772961462799627",
+   "effect_id": "7260772961462799627",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "织乐",
+   "enum_name": "织乐",
+   "resource_id": "7148965677376736542",
+   "effect_id": "7148965677376736542",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "经典港风",
+   "enum_name": "经典港风",
+   "resource_id": "7449048410004507914",
+   "effect_id": "7449048410004507914",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "绝对红",
+   "enum_name": "绝对红",
+   "resource_id": "7127667361456426248",
+   "effect_id": "7127667361456426248",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "绿妍",
+   "enum_name": "绿妍",
+   "resource_id": "7127675252410223909",
+   "effect_id": "7127675252410223909",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "绿野",
+   "enum_name": "绿野",
+   "resource_id": "7148817459095670029",
+   "effect_id": "7148817459095670029",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "缎光肌",
+   "enum_name": "缎光肌",
+   "resource_id": "7551730848282742070",
+   "effect_id": "7551730848282742070",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "美味",
+   "enum_name": "美味",
+   "resource_id": "7414142998075690279",
+   "effect_id": "7414142998075690279",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "美味brunch",
+   "enum_name": "美味brunch",
+   "resource_id": "7494869214751182121",
+   "effect_id": "7494869214751182121",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "美好春日",
+   "enum_name": "美好春日",
+   "resource_id": "7480550244233809189",
+   "effect_id": "7480550244233809189",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "美好瞬间",
+   "enum_name": "美好瞬间",
+   "resource_id": "7332345211621887251",
+   "effect_id": "7332345211621887251",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "美高",
+   "enum_name": "美高",
+   "resource_id": "7239236880858877217",
+   "effect_id": "7239236880858877217",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "羽梦",
+   "enum_name": "羽梦",
+   "resource_id": "7213573482850880827",
+   "effect_id": "7213573482850880827",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "老友记",
+   "enum_name": "老友记",
+   "resource_id": "7127669912050420999",
+   "effect_id": "7127669912050420999",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "聆时",
+   "enum_name": "聆时",
+   "resource_id": "7279063581092531510",
+   "effect_id": "7279063581092531510",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "聚焦",
+   "enum_name": "聚焦",
+   "resource_id": "7320428711487098153",
+   "effect_id": "7320428711487098153",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "背景增色",
+   "enum_name": "背景增色",
+   "resource_id": "7538027894447131967",
+   "effect_id": "7538027894447131967",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "胡桃木",
+   "enum_name": "胡桃木",
+   "resource_id": "7127830961621847310",
+   "effect_id": "7127830961621847310",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片微曝",
+   "enum_name": "胶片微曝",
+   "resource_id": "7578191333169417523",
+   "effect_id": "7578191333169417523",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "自然",
+   "enum_name": "自然",
+   "resource_id": "7127821314198342943",
+   "effect_id": "7127821314198342943",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "自然增色",
+   "enum_name": "自然增色",
+   "resource_id": "7477552975246937380",
+   "effect_id": "7477552975246937380",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "自然明亮",
+   "enum_name": "自然明亮",
+   "resource_id": "7439995841366035724",
+   "effect_id": "7439995841366035724",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "自然春色",
+   "enum_name": "自然春色",
+   "resource_id": "7478210864818965779",
+   "effect_id": "7478210864818965779",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "自然清晰",
+   "enum_name": "自然清晰",
+   "resource_id": "7412691247992671497",
+   "effect_id": "7412691247992671497",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "自由",
+   "enum_name": "自由",
+   "resource_id": "7271143155544739108",
+   "effect_id": "7271143155544739108",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "臻金",
+   "enum_name": "臻金",
+   "resource_id": "7306726303594564904",
+   "effect_id": "7306726303594564904",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "艾丽莎",
+   "enum_name": "艾丽莎",
+   "resource_id": "7269240546810400011",
+   "effect_id": "7269240546810400011",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "芭比",
+   "enum_name": "芭比",
+   "resource_id": "7259718549634157882",
+   "effect_id": "7259718549634157882",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "花园",
+   "enum_name": "花园",
+   "resource_id": "7226990672190950713",
+   "effect_id": "7226990672190950713",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "花容",
+   "enum_name": "花容",
+   "resource_id": "7340950375127649577",
+   "effect_id": "7340950375127649577",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "花椿",
+   "enum_name": "花椿",
+   "resource_id": "7127539889553427719",
+   "effect_id": "7127539889553427719",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "花火",
+   "enum_name": "花火",
+   "resource_id": "7175071186185964812",
+   "effect_id": "7175071186185964812",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "花火增色",
+   "enum_name": "花火增色",
+   "resource_id": "7446691478761508108",
+   "effect_id": "7446691478761508108",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "花火夜焰",
+   "enum_name": "花火夜焰",
+   "resource_id": "7460022261144177957",
+   "effect_id": "7460022261144177957",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "花花世界",
+   "enum_name": "花花世界",
+   "resource_id": "7505429510930730275",
+   "effect_id": "7505429510930730275",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "花间",
+   "enum_name": "花间",
+   "resource_id": "7211008985187487036",
+   "effect_id": "7211008985187487036",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "花食",
+   "enum_name": "花食",
+   "resource_id": "7261180740283403578",
+   "effect_id": "7261180740283403578",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "苍橘",
+   "enum_name": "苍橘",
+   "resource_id": "7131605817958075685",
+   "effect_id": "7131605817958075685",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "苏打气泡",
+   "enum_name": "苏打气泡",
+   "resource_id": "7535720421677731098",
+   "effect_id": "7535720421677731098",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "苦尽柑来",
+   "enum_name": "苦尽柑来",
+   "resource_id": "7493339669950729481",
+   "effect_id": "7493339669950729481",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "苦檀",
+   "enum_name": "苦檀",
+   "resource_id": "7145391965847162142",
+   "effect_id": "7145391965847162142",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "英伦复古",
+   "enum_name": "英伦复古",
+   "resource_id": "7481337713443048755",
+   "effect_id": "7481337713443048755",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "茶卡盐湖",
+   "enum_name": "茶卡盐湖",
+   "resource_id": "7526507478738013476",
+   "effect_id": "7526507478738013476",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "茶墨",
+   "enum_name": "茶墨",
+   "resource_id": "7177728466354326822",
+   "effect_id": "7177728466354326822",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "茶酪",
+   "enum_name": "茶酪",
+   "resource_id": "7160603159486827783",
+   "effect_id": "7160603159486827783",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "荒原风光",
+   "enum_name": "荒原风光",
+   "resource_id": "7531037440736349491",
+   "effect_id": "7531037440736349491",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "莫吉托",
+   "enum_name": "莫吉托",
+   "resource_id": "7131419324622982408",
+   "effect_id": "7131419324622982408",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "莫奈睡莲",
+   "enum_name": "莫奈睡莲",
+   "resource_id": "7584815680642551102",
+   "effect_id": "7584815680642551102",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "莫奈花园",
+   "enum_name": "莫奈花园",
+   "resource_id": "7500930664041172278",
+   "effect_id": "7500930664041172278",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "萌宠",
+   "enum_name": "萌宠",
+   "resource_id": "7394022809317526834",
+   "effect_id": "7394022809317526834",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "落日",
+   "enum_name": "落日",
+   "resource_id": "7166494058305670432",
+   "effect_id": "7166494058305670432",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "落日派对",
+   "enum_name": "落日派对",
+   "resource_id": "7374708995501739305",
+   "effect_id": "7374708995501739305",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "落日海岛",
+   "enum_name": "落日海岛",
+   "resource_id": "7369501986401570099",
+   "effect_id": "7369501986401570099",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "落日粉",
+   "enum_name": "落日粉",
+   "resource_id": "7368141858603666698",
+   "effect_id": "7368141858603666698",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "落日鎏金",
+   "enum_name": "落日鎏金",
+   "resource_id": "7374251948058447158",
+   "effect_id": "7374251948058447158",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "落日飞车",
+   "enum_name": "落日飞车",
+   "resource_id": "7350133636890463498",
+   "effect_id": "7350133636890463498",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蒸汽机",
+   "enum_name": "蒸汽机",
+   "resource_id": "7232220370667883837",
+   "effect_id": "7232220370667883837",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "蒸汽波",
+   "enum_name": "蒸汽波",
+   "resource_id": "7127671519450320159",
+   "effect_id": "7127671519450320159",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蓝梦核",
+   "enum_name": "蓝梦核",
+   "resource_id": "7237440664139484473",
+   "effect_id": "7237440664139484473",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "蓝橙II",
+   "enum_name": "蓝橙II",
+   "resource_id": "7337929426493132058",
+   "effect_id": "7337929426493132058",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "蓝灰",
+   "enum_name": "蓝灰",
+   "resource_id": "7127667757839076645",
+   "effect_id": "7127667757839076645",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "蓝调",
+   "enum_name": "蓝调",
+   "resource_id": "7127664822921022734",
+   "effect_id": "7127664822921022734",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "蓝调烟火",
+   "enum_name": "蓝调烟火",
+   "resource_id": "7328363887542209828",
+   "effect_id": "7328363887542209828",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "蓝调舞曲",
+   "enum_name": "蓝调舞曲",
+   "resource_id": "7366562845120646463",
+   "effect_id": "7366562845120646463",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "蓝都",
+   "enum_name": "蓝都",
+   "resource_id": "7166470141494955297",
+   "effect_id": "7166470141494955297",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "蓝金",
+   "enum_name": "蓝金",
+   "resource_id": "7341300292148907327",
+   "effect_id": "7341300292148907327",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "蔚蓝海域",
+   "enum_name": "蔚蓝海域",
+   "resource_id": "7487297018998607131",
+   "effect_id": "7487297018998607131",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "薄绿",
+   "enum_name": "薄绿",
+   "resource_id": "7344374695053102371",
+   "effect_id": "7344374695053102371",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "薄荷",
+   "enum_name": "薄荷",
+   "resource_id": "7343782317820857641",
+   "effect_id": "7343782317820857641",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "薰草",
+   "enum_name": "薰草",
+   "resource_id": "7199455696017018151",
+   "effect_id": "7199455696017018151",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "藤宅",
+   "enum_name": "藤宅",
+   "resource_id": "7159133894975999244",
+   "effect_id": "7159133894975999244",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "街头",
+   "enum_name": "街头",
+   "resource_id": "7263357855678467364",
+   "effect_id": "7263357855678467364",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "褪色",
+   "enum_name": "褪色",
+   "resource_id": "7127668404764380447",
+   "effect_id": "7127668404764380447",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "褪色胶卷",
+   "enum_name": "褪色胶卷",
+   "resource_id": "7502716416567545099",
+   "effect_id": "7502716416567545099",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "西冷",
+   "enum_name": "西冷",
+   "resource_id": "7131899038625975559",
+   "effect_id": "7131899038625975559",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "西西里",
+   "enum_name": "西西里",
+   "resource_id": "7131488780451663140",
+   "effect_id": "7131488780451663140",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "西部峡谷",
+   "enum_name": "西部峡谷",
+   "resource_id": "7595798301719694654",
+   "effect_id": "7595798301719694654",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "西野",
+   "enum_name": "西野",
+   "resource_id": "7331590962696834313",
+   "effect_id": "7331590962696834313",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "西雅图",
+   "enum_name": "西雅图",
+   "resource_id": "7159175960414194982",
+   "effect_id": "7159175960414194982",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "西餐",
+   "enum_name": "西餐",
+   "resource_id": "7127668806398315806",
+   "effect_id": "7127668806398315806",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "诗诺",
+   "enum_name": "诗诺",
+   "resource_id": "7330543523042708790",
+   "effect_id": "7330543523042708790",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "诗野",
+   "enum_name": "诗野",
+   "resource_id": "7385930407901990153",
+   "effect_id": "7385930407901990153",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "谧歌",
+   "enum_name": "谧歌",
+   "resource_id": "7301212776532380966",
+   "effect_id": "7301212776532380966",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "贝松绿",
+   "enum_name": "贝松绿",
+   "resource_id": "7127668616991952158",
+   "effect_id": "7127668616991952158",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "贝果",
+   "enum_name": "贝果",
+   "resource_id": "7131656881805856013",
+   "effect_id": "7131656881805856013",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "质感增蓝",
+   "enum_name": "质感增蓝",
+   "resource_id": "7493589321014906162",
+   "effect_id": "7493589321014906162",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "质感新中式",
+   "enum_name": "质感新中式",
+   "resource_id": "7493945660903787803",
+   "effect_id": "7493945660903787803",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "质感暗调",
+   "enum_name": "质感暗调",
+   "resource_id": "7127653798155209997",
+   "effect_id": "7127653798155209997",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "赏味",
+   "enum_name": "赏味",
+   "resource_id": "7127608379056459015",
+   "effect_id": "7127608379056459015",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "赛博朋克",
+   "enum_name": "赛博朋克",
+   "resource_id": "7127657979838516494",
+   "effect_id": "7127657979838516494",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "赤陀",
+   "enum_name": "赤陀",
+   "resource_id": "7226251886360300837",
+   "effect_id": "7226251886360300837",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "赫本",
+   "enum_name": "赫本",
+   "resource_id": "7127663117508660517",
+   "effect_id": "7127663117508660517",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "赫石",
+   "enum_name": "赫石",
+   "resource_id": "7302823953406446899",
+   "effect_id": "7302823953406446899",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "超清4K",
+   "enum_name": "超清4K",
+   "resource_id": "7452918022752275762",
+   "effect_id": "7452918022752275762",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "超清电影",
+   "enum_name": "超清电影",
+   "resource_id": "7437195358075145484",
+   "effect_id": "7437195358075145484",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "超清电影卷",
+   "enum_name": "超清电影卷",
+   "resource_id": "7475289663381540150",
+   "effect_id": "7475289663381540150",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "超高清",
+   "enum_name": "超高清",
+   "resource_id": "7471501720732863753",
+   "effect_id": "7471501720732863753",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "越岭",
+   "enum_name": "越岭",
+   "resource_id": "7193989203930123554",
+   "effect_id": "7193989203930123554",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "越野",
+   "enum_name": "越野",
+   "resource_id": "7195931118166609190",
+   "effect_id": "7195931118166609190",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "轻古早",
+   "enum_name": "轻古早",
+   "resource_id": "7592592527794998580",
+   "effect_id": "7592592527794998580",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "轻氧夏",
+   "enum_name": "轻氧夏",
+   "resource_id": "7522455016272121124",
+   "effect_id": "7522455016272121124",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "轻胶少女",
+   "enum_name": "轻胶少女",
+   "resource_id": "7368463117287804197",
+   "effect_id": "7368463117287804197",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "轻食",
+   "enum_name": "轻食",
+   "resource_id": "7127621137705618724",
+   "effect_id": "7127621137705618724",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "达芬妮",
+   "enum_name": "达芬妮",
+   "resource_id": "7300602459356040484",
+   "effect_id": "7300602459356040484",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "过期电影卷",
+   "enum_name": "过期电影卷",
+   "resource_id": "7361791960652238143",
+   "effect_id": "7361791960652238143",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "迈阿密",
+   "enum_name": "迈阿密",
+   "resource_id": "7127684611450178823",
+   "effect_id": "7127684611450178823",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "运动质感",
+   "enum_name": "运动质感",
+   "resource_id": "7515060642705952011",
+   "effect_id": "7515060642705952011",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "迷幻",
+   "enum_name": "迷幻",
+   "resource_id": "7233731748545203493",
+   "effect_id": "7233731748545203493",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "迷雾",
+   "enum_name": "迷雾",
+   "resource_id": "7160594413847203085",
+   "effect_id": "7160594413847203085",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "逆光提亮",
+   "enum_name": "逆光提亮",
+   "resource_id": "7524288987129810214",
+   "effect_id": "7524288987129810214",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "通透",
+   "enum_name": "通透",
+   "resource_id": "7530582568769522980",
+   "effect_id": "7530582568769522980",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "邂逅",
+   "enum_name": "邂逅",
+   "resource_id": "7271145889119440147",
+   "effect_id": "7271145889119440147",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "郁金香",
+   "enum_name": "郁金香",
+   "resource_id": "7343831195924303123",
+   "effect_id": "7343831195924303123",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "都卡",
+   "enum_name": "都卡",
+   "resource_id": "7341296364598480178",
+   "effect_id": "7341296364598480178",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "都城",
+   "enum_name": "都城",
+   "resource_id": "7148817291583474980",
+   "effect_id": "7148817291583474980",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "都市",
+   "enum_name": "都市",
+   "resource_id": "7312646683672825100",
+   "effect_id": "7312646683672825100",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "都市电影II",
+   "enum_name": "都市电影II",
+   "resource_id": "7406976302122618123",
+   "effect_id": "7406976302122618123",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "酚蓝",
+   "enum_name": "酚蓝",
+   "resource_id": "7131322091839753502",
+   "effect_id": "7131322091839753502",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "酷感辣妹",
+   "enum_name": "酷感辣妹",
+   "resource_id": "7506178551725542696",
+   "effect_id": "7506178551725542696",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "酷白",
+   "enum_name": "酷白",
+   "resource_id": "7127676762514885919",
+   "effect_id": "7127676762514885919",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "酷绿",
+   "enum_name": "酷绿",
+   "resource_id": "7281165120980454713",
+   "effect_id": "7281165120980454713",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "醒春",
+   "enum_name": "醒春",
+   "resource_id": "7211006465358843196",
+   "effect_id": "7211006465358843196",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "里昂",
+   "enum_name": "里昂",
+   "resource_id": "7131643870714006821",
+   "effect_id": "7131643870714006821",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "野趣",
+   "enum_name": "野趣",
+   "resource_id": "7193983160231742772",
+   "effect_id": "7193983160231742772",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "金姜",
+   "enum_name": "金姜",
+   "resource_id": "7233733326517832995",
+   "effect_id": "7233733326517832995",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "金属",
+   "enum_name": "金属",
+   "resource_id": "7127654151688949000",
+   "effect_id": "7127654151688949000",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "金粉飘落",
+   "enum_name": "金粉飘落",
+   "resource_id": "7456773992901397787",
+   "effect_id": "7456773992901397787",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "铅绿",
+   "enum_name": "铅绿",
+   "resource_id": "7131509679246675208",
+   "effect_id": "7131509679246675208",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "银蓝",
+   "enum_name": "银蓝",
+   "resource_id": "7145394266209127694",
+   "effect_id": "7145394266209127694",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "镜粉",
+   "enum_name": "镜粉",
+   "resource_id": "7145390299370638600",
+   "effect_id": "7145390299370638600",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪光灯",
+   "enum_name": "闪光灯",
+   "resource_id": "7364705637931994405",
+   "effect_id": "7364705637931994405",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪星",
+   "enum_name": "闪星",
+   "resource_id": "7346450662185569555",
+   "effect_id": "7346450662185569555",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪耀派对",
+   "enum_name": "闪耀派对",
+   "resource_id": "7471169568484953363",
+   "effect_id": "7471169568484953363",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪胶回忆",
+   "enum_name": "闪胶回忆",
+   "resource_id": "7452726092126833959",
+   "effect_id": "7452726092126833959",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闻香识人",
+   "enum_name": "闻香识人",
+   "resource_id": "7127823728267775263",
+   "effect_id": "7127823728267775263",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "阴天拯救",
+   "enum_name": "阴天拯救",
+   "resource_id": "7361399516454604071",
+   "effect_id": "7361399516454604071",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "阿尔菲",
+   "enum_name": "阿尔菲",
+   "resource_id": "7299130097632627979",
+   "effect_id": "7299130097632627979",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "随性",
+   "enum_name": "随性",
+   "resource_id": "7271140658071588132",
+   "effect_id": "7271140658071588132",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雀染",
+   "enum_name": "雀染",
+   "resource_id": "7145394848361729288",
+   "effect_id": "7145394848361729288",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雅西卡",
+   "enum_name": "雅西卡",
+   "resource_id": "7569903893891714329",
+   "effect_id": "7569903893891714329",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雨皂",
+   "enum_name": "雨皂",
+   "resource_id": "7145678373530946824",
+   "effect_id": "7145678373530946824",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雨空",
+   "enum_name": "雨空",
+   "resource_id": "7196917591909109052",
+   "effect_id": "7196917591909109052",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雪地胶片",
+   "enum_name": "雪地胶片",
+   "resource_id": "7431914829876694324",
+   "effect_id": "7431914829876694324",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雪地胶片II",
+   "enum_name": "雪地胶片II",
+   "resource_id": "7431914902177991970",
+   "effect_id": "7431914902177991970",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雪地胶片III",
+   "enum_name": "雪地胶片III",
+   "resource_id": "7431914955747691810",
+   "effect_id": "7431914955747691810",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雪挞",
+   "enum_name": "雪挞",
+   "resource_id": "7262376135202327871",
+   "effect_id": "7262376135202327871",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雪白肤III",
+   "enum_name": "雪白肤III",
+   "resource_id": "7426223181205146890",
+   "effect_id": "7426223181205146890",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雪白透亮",
+   "enum_name": "雪白透亮",
+   "resource_id": "7564026160212987190",
+   "effect_id": "7564026160212987190",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雪鹿",
+   "enum_name": "雪鹿",
+   "resource_id": "7302796570947243264",
+   "effect_id": "7302796570947243264",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "雾瓷",
+   "enum_name": "雾瓷",
+   "resource_id": "7169239634076060960",
+   "effect_id": "7169239634076060960",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "雾都",
+   "enum_name": "雾都",
+   "resource_id": "7312646650202262820",
+   "effect_id": "7312646650202262820",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雾野",
+   "enum_name": "雾野",
+   "resource_id": "7127823362356727077",
+   "effect_id": "7127823362356727077",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "青提",
+   "enum_name": "青提",
+   "resource_id": "7131290518838938887",
+   "effect_id": "7131290518838938887",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "青春古早",
+   "enum_name": "青春古早",
+   "resource_id": "7505676110412254527",
+   "effect_id": "7505676110412254527",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "青春照",
+   "enum_name": "青春照",
+   "resource_id": "7513077194952936767",
+   "effect_id": "7513077194952936767",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "青春胶片",
+   "enum_name": "青春胶片",
+   "resource_id": "7510888042761096459",
+   "effect_id": "7510888042761096459",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "青森",
+   "enum_name": "青森",
+   "resource_id": "7145390299106381086",
+   "effect_id": "7145390299106381086",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "青橙",
+   "enum_name": "青橙",
+   "resource_id": "7127615575865478430",
+   "effect_id": "7127615575865478430",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "青橙电影",
+   "enum_name": "青橙电影",
+   "resource_id": "7401896022214970650",
+   "effect_id": "7401896022214970650",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "青橙电影感",
+   "enum_name": "青橙电影感",
+   "resource_id": "7478335987777572137",
+   "effect_id": "7478335987777572137",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "青灰",
+   "enum_name": "青灰",
+   "resource_id": "7127671508264078599",
+   "effect_id": "7127671508264078599",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "青红夜",
+   "enum_name": "青红夜",
+   "resource_id": "7281575818621455628",
+   "effect_id": "7281575818621455628",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "青蒲",
+   "enum_name": "青蒲",
+   "resource_id": "7145393992673414407",
+   "effect_id": "7145393992673414407",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "青黄",
+   "enum_name": "青黄",
+   "resource_id": "7127541821332409630",
+   "effect_id": "7127541821332409630",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "青黄II",
+   "enum_name": "青黄II",
+   "resource_id": "7337932621046910262",
+   "effect_id": "7337932621046910262",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "韦斯",
+   "enum_name": "韦斯",
+   "resource_id": "7226989951911562553",
+   "effect_id": "7226989951911562553",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "韩女古早",
+   "enum_name": "韩女古早",
+   "resource_id": "7538333322636741903",
+   "effect_id": "7538333322636741903",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "韩式古早",
+   "enum_name": "韩式古早",
+   "resource_id": "7592591080688864546",
+   "effect_id": "7592591080688864546",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "音乐节",
+   "enum_name": "音乐节",
+   "resource_id": "7405834787132280079",
+   "effect_id": "7405834787132280079",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "风味",
+   "enum_name": "风味",
+   "resource_id": "7330579916272012580",
+   "effect_id": "7330579916272012580",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "风铃",
+   "enum_name": "风铃",
+   "resource_id": "7211001257996127547",
+   "effect_id": "7211001257996127547",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "风铃II",
+   "enum_name": "风铃II",
+   "resource_id": "7356885346841349410",
+   "effect_id": "7356885346841349410",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "风铃蓝",
+   "enum_name": "风铃蓝",
+   "resource_id": "7261466919688015140",
+   "effect_id": "7261466919688015140",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "飒意",
+   "enum_name": "飒意",
+   "resource_id": "7248568718265978112",
+   "effect_id": "7248568718265978112",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "食光II",
+   "enum_name": "食光II",
+   "resource_id": "7478181967532543259",
+   "effect_id": "7478181967532543259",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "食色",
+   "enum_name": "食色",
+   "resource_id": "7131644140340776205",
+   "effect_id": "7131644140340776205",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "香松",
+   "enum_name": "香松",
+   "resource_id": "7175094003493309757",
+   "effect_id": "7175094003493309757",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "香浓",
+   "enum_name": "香浓",
+   "resource_id": "7330588808666156307",
+   "effect_id": "7330588808666156307",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "驮月",
+   "enum_name": "驮月",
+   "resource_id": "7145394213339860261",
+   "effect_id": "7145394213339860261",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高晴画质",
+   "enum_name": "高晴画质",
+   "resource_id": "7486890470149246219",
+   "effect_id": "7486890470149246219",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清",
+   "enum_name": "高清",
+   "resource_id": "7447039744229428534",
+   "effect_id": "7447039744229428534",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清4K电影",
+   "enum_name": "高清4K电影",
+   "resource_id": "7452548610971012379",
+   "effect_id": "7452548610971012379",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清4k电影",
+   "enum_name": "高清4k电影",
+   "resource_id": "7454130417562553651",
+   "effect_id": "7454130417562553651",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清中性灰",
+   "enum_name": "高清中性灰",
+   "resource_id": "7476126917280730378",
+   "effect_id": "7476126917280730378",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清修复",
+   "enum_name": "高清修复",
+   "resource_id": "7471501728546966835",
+   "effect_id": "7471501728546966835",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清冬日",
+   "enum_name": "高清冬日",
+   "resource_id": "7450317804554685708",
+   "effect_id": "7450317804554685708",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清冷冬",
+   "enum_name": "高清冷冬",
+   "resource_id": "7446737538967932186",
+   "effect_id": "7446737538967932186",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清圣诞",
+   "enum_name": "高清圣诞",
+   "resource_id": "7446290162922818870",
+   "effect_id": "7446290162922818870",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清增色",
+   "enum_name": "高清增色",
+   "resource_id": "7440518219409968384",
+   "effect_id": "7440518219409968384",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清增质",
+   "enum_name": "高清增质",
+   "resource_id": "7436815358410886435",
+   "effect_id": "7436815358410886435",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清寒冬",
+   "enum_name": "高清寒冬",
+   "resource_id": "7449684693982743817",
+   "effect_id": "7449684693982743817",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清影视",
+   "enum_name": "高清影视",
+   "resource_id": "7437098009827036455",
+   "effect_id": "7437098009827036455",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清提亮",
+   "enum_name": "高清提亮",
+   "resource_id": "7439995842477428004",
+   "effect_id": "7439995842477428004",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清提升",
+   "enum_name": "高清提升",
+   "resource_id": "7443710725773675803",
+   "effect_id": "7443710725773675803",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清明亮",
+   "enum_name": "高清明亮",
+   "resource_id": "7434564801990266162",
+   "effect_id": "7434564801990266162",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清春日",
+   "enum_name": "高清春日",
+   "resource_id": "7476104906924100915",
+   "effect_id": "7476104906924100915",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清晴天",
+   "enum_name": "高清晴天",
+   "resource_id": "7442389591140748570",
+   "effect_id": "7442389591140748570",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清晴日",
+   "enum_name": "高清晴日",
+   "resource_id": "7448290256476065035",
+   "effect_id": "7448290256476065035",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清润白",
+   "enum_name": "高清润白",
+   "resource_id": "7404503340576410906",
+   "effect_id": "7404503340576410906",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清漫晴",
+   "enum_name": "高清漫晴",
+   "resource_id": "7442344329114422565",
+   "effect_id": "7442344329114422565",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清烟火",
+   "enum_name": "高清烟火",
+   "resource_id": "7446098482013768970",
+   "effect_id": "7446098482013768970",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清焕晴",
+   "enum_name": "高清焕晴",
+   "resource_id": "7471955373340101927",
+   "effect_id": "7471955373340101927",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清电影",
+   "enum_name": "高清电影",
+   "resource_id": "7413062310580800831",
+   "effect_id": "7413062310580800831",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清电影卷",
+   "enum_name": "高清电影卷",
+   "resource_id": "7452946862581058853",
+   "effect_id": "7452946862581058853",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清福气",
+   "enum_name": "高清福气",
+   "resource_id": "7460008665286855973",
+   "effect_id": "7460008665286855973",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清绿妍",
+   "enum_name": "高清绿妍",
+   "resource_id": "7451808659320900891",
+   "effect_id": "7451808659320900891",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清美食",
+   "enum_name": "高清美食",
+   "resource_id": "7435865312907676978",
+   "effect_id": "7435865312907676978",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清雪景",
+   "enum_name": "高清雪景",
+   "resource_id": "7444960692853148955",
+   "effect_id": "7444960692853148955",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清雪肤",
+   "enum_name": "高清雪肤",
+   "resource_id": "7447397442603076899",
+   "effect_id": "7447397442603076899",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清鲜明",
+   "enum_name": "高清鲜明",
+   "resource_id": "7435675065498275081",
+   "effect_id": "7435675065498275081",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清黑白",
+   "enum_name": "高清黑白",
+   "resource_id": "7429744855724641545",
+   "effect_id": "7429744855724641545",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高清默冬",
+   "enum_name": "高清默冬",
+   "resource_id": "7450134286071631141",
+   "effect_id": "7450134286071631141",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高级质感",
+   "enum_name": "高级质感",
+   "resource_id": "7525074000846802227",
+   "effect_id": "7525074000846802227",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高街",
+   "enum_name": "高街",
+   "resource_id": "7145394469666376991",
+   "effect_id": "7145394469666376991",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高质感电影",
+   "enum_name": "高质感电影",
+   "resource_id": "7528823226357665050",
+   "effect_id": "7528823226357665050",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高饱和",
+   "enum_name": "高饱和",
+   "resource_id": "7127653121966230814",
+   "effect_id": "7127653121966230814",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "鬼魅",
+   "enum_name": "鬼魅",
+   "resource_id": "7291201164027252024",
+   "effect_id": "7291201164027252024",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "魅影",
+   "enum_name": "魅影",
+   "resource_id": "7175076304058895619",
+   "effect_id": "7175076304058895619",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "魔都",
+   "enum_name": "魔都",
+   "resource_id": "7166480345666260263",
+   "effect_id": "7166480345666260263",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "鲜亮食光",
+   "enum_name": "鲜亮食光",
+   "resource_id": "7441227246326582537",
+   "effect_id": "7441227246326582537",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "鲜明增色",
+   "enum_name": "鲜明增色",
+   "resource_id": "7463798839258909963",
+   "effect_id": "7463798839258909963",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "鲜美年味",
+   "enum_name": "鲜美年味",
+   "resource_id": "7460115630973340940",
+   "effect_id": "7460115630973340940",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "鲜艳增色",
+   "enum_name": "鲜艳增色",
+   "resource_id": "7497157143502654732",
+   "effect_id": "7497157143502654732",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "鲜花增彩",
+   "enum_name": "鲜花增彩",
+   "resource_id": "7494505446158503179",
+   "effect_id": "7494505446158503179",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "鲜花增艳",
+   "enum_name": "鲜花增艳",
+   "resource_id": "7493457725431631142",
+   "effect_id": "7493457725431631142",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "鲜花自然",
+   "enum_name": "鲜花自然",
+   "resource_id": "7610447734406941994",
+   "effect_id": "7610447734406941994",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "鲜萃食光",
+   "enum_name": "鲜萃食光",
+   "resource_id": "7580047192463969560",
+   "effect_id": "7580047192463969560",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "鸿运新春",
+   "enum_name": "鸿运新春",
+   "resource_id": "7595835595054730542",
+   "effect_id": "7595835595054730542",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "鹅冠",
+   "enum_name": "鹅冠",
+   "resource_id": "7308714123913612607",
+   "effect_id": "7308714123913612607",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "麋鹿",
+   "enum_name": "麋鹿",
+   "resource_id": "7430673747708792075",
+   "effect_id": "7430673747708792075",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑冰",
+   "enum_name": "黑冰",
+   "resource_id": "7131522303082466597",
+   "effect_id": "7131522303082466597",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑暗神话",
+   "enum_name": "黑暗神话",
+   "resource_id": "7408496787398446362",
+   "effect_id": "7408496787398446362",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑曜",
+   "enum_name": "黑曜",
+   "resource_id": "7223712396769119545",
+   "effect_id": "7223712396769119545",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑白记忆",
+   "enum_name": "黑白记忆",
+   "resource_id": "7533265997478808841",
+   "effect_id": "7533265997478808841",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑胶唱片",
+   "enum_name": "黑胶唱片",
+   "resource_id": "7221805176410180921",
+   "effect_id": "7221805176410180921",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑莓",
+   "enum_name": "黑莓",
+   "resource_id": "7175100298610871610",
+   "effect_id": "7175100298610871610",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑豹",
+   "enum_name": "黑豹",
+   "resource_id": "7202475126485503236",
+   "effect_id": "7202475126485503236",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑金",
+   "enum_name": "黑金",
+   "resource_id": "7414902721733479699",
+   "effect_id": "7414902721733479699",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑金红",
+   "enum_name": "黑金红",
+   "resource_id": "7341266486536768831",
+   "effect_id": "7341266486536768831",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "默片",
+   "enum_name": "默片",
+   "resource_id": "7127655037026848031",
+   "effect_id": "7127655037026848031",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "黛瓦",
+   "enum_name": "黛瓦",
+   "resource_id": "7226247580018019644",
+   "effect_id": "7226247580018019644",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "龙舌兰",
+   "enum_name": "龙舌兰",
+   "resource_id": "7252674245396942139",
+   "effect_id": "7252674245396942139",
+   "is_vip": true,
+   "in_panel_library": false
+  }
+ ]
+}

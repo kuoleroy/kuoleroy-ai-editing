@@ -1,0 +1,8708 @@
+{
+ "version": "JY_STATIC_TABLE_V1",
+ "kind": "effect",
+ "panel": "特效",
+ "captured_at": "2026-11-12 17:21:09",
+ "source": "pyJianYingDraft.VideoSceneEffectType（剪映 11.7 静态表，含写草稿必需的短 effect_id）",
+ "note": "这些名字可直接写进任务单；in_panel_library=true 表示剪映面板缓存里也有同 id，好看封面/看分类时去 assets/素材库.json 查",
+ "count": 1087,
+ "in_panel_library": 44,
+ "items": [
+  {
+   "name": "PASSION",
+   "enum_name": "PASSION",
+   "resource_id": "7431776147530060314",
+   "effect_id": "88353245",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "万向镜像",
+   "enum_name": "万向镜像",
+   "resource_id": "7414043485189181978",
+   "effect_id": "82495223",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "信号干扰",
+   "enum_name": "信号干扰",
+   "resource_id": "7447351621220045338",
+   "effect_id": "96240755",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "倒计时 III",
+   "enum_name": "倒计时_III",
+   "resource_id": "7454157863196299802",
+   "effect_id": "99131598",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "倒计时II",
+   "enum_name": "倒计时II",
+   "resource_id": "7449262940080837129",
+   "effect_id": "97150131",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "原相机滤镜",
+   "enum_name": "原相机滤镜",
+   "resource_id": "7436273714724868646",
+   "effect_id": "90036897",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "原相机缩放",
+   "enum_name": "原相机缩放",
+   "resource_id": "7436273714724868634",
+   "effect_id": "90036894",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "圣诞Kira",
+   "enum_name": "圣诞Kira",
+   "resource_id": "7445177785401741850",
+   "effect_id": "95320466",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "复古电视机",
+   "enum_name": "复古电视机",
+   "resource_id": "7447044440859873802",
+   "effect_id": "96135789",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "复古边框",
+   "enum_name": "复古边框",
+   "resource_id": "7436273714729062938",
+   "effect_id": "90036896",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "夸张信号",
+   "enum_name": "夸张信号",
+   "resource_id": "7447351620645425691",
+   "effect_id": "96240758",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "广告运镜",
+   "enum_name": "广告运镜",
+   "resource_id": "7435897594078827034",
+   "effect_id": "89895356",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "彩色碎闪",
+   "enum_name": "彩色碎闪",
+   "resource_id": "7446672733347254796",
+   "effect_id": "95964975",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "心花怒放III",
+   "enum_name": "心花怒放III",
+   "resource_id": "7447067834632376869",
+   "effect_id": "96154625",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "手持运镜",
+   "enum_name": "手持运镜",
+   "resource_id": "7434412782293881382",
+   "effect_id": "89308029",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "拍立得成像",
+   "enum_name": "拍立得成像",
+   "resource_id": "7450356960953635354",
+   "effect_id": "97589170",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "推近推远",
+   "enum_name": "推近推远",
+   "resource_id": "7434055685572137523",
+   "effect_id": "89190636",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "放大镜视角",
+   "enum_name": "放大镜视角",
+   "resource_id": "7447417965676335667",
+   "effect_id": "96299420",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "新年投影",
+   "enum_name": "新年投影",
+   "resource_id": "7448898555617481267",
+   "effect_id": "97032431",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "新年烟花 II",
+   "enum_name": "新年烟花_II",
+   "resource_id": "7448907790933824010",
+   "effect_id": "97041325",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "水波负片",
+   "enum_name": "水波负片",
+   "resource_id": "7436273714733257267",
+   "effect_id": "90036895",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "水雾消散",
+   "enum_name": "水雾消散",
+   "resource_id": "7447371185806905865",
+   "effect_id": "96257972",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "浪漫烟火",
+   "enum_name": "浪漫烟火",
+   "resource_id": "7446622476928324146",
+   "effect_id": "95912238",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "涂鸦vlog",
+   "enum_name": "涂鸦vlog",
+   "resource_id": "7418860485258252826",
+   "effect_id": "84197797",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "涂鸦切开",
+   "enum_name": "涂鸦切开",
+   "resource_id": "7447351620649619994",
+   "effect_id": "96240757",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "烟火星河",
+   "enum_name": "烟火星河",
+   "resource_id": "7449596462645645874",
+   "effect_id": "97260687",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "烟花光晕",
+   "enum_name": "烟花光晕",
+   "resource_id": "7445177785410130469",
+   "effect_id": "95320465",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "电子复古粉",
+   "enum_name": "电子复古粉",
+   "resource_id": "7434001622113456678",
+   "effect_id": "89153641",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "相机框抖动",
+   "enum_name": "相机框抖动",
+   "resource_id": "7447351621207462426",
+   "effect_id": "96240754",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "缤纷彩带",
+   "enum_name": "缤纷彩带",
+   "resource_id": "7445177785405936138",
+   "effect_id": "95320463",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "缩放运镜",
+   "enum_name": "缩放运镜",
+   "resource_id": "7436273714733257253",
+   "effect_id": "90036898",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "胶片翻转",
+   "enum_name": "胶片翻转",
+   "resource_id": "7429592751961805348",
+   "effect_id": "87654332",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "胶片边框",
+   "enum_name": "胶片边框",
+   "resource_id": "7448898555617481243",
+   "effect_id": "97032432",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "荧光星河",
+   "enum_name": "荧光星河",
+   "resource_id": "7448898556410204681",
+   "effect_id": "97032428",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "贴身粒子",
+   "enum_name": "贴身粒子",
+   "resource_id": "7444407996911718949",
+   "effect_id": "94976472",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "跳色四宫格",
+   "enum_name": "跳色四宫格",
+   "resource_id": "7447351620641247754",
+   "effect_id": "96240759",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "金粉飘落",
+   "enum_name": "金粉飘落",
+   "resource_id": "7456695082293400115",
+   "effect_id": "100068434",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "金色辉光",
+   "enum_name": "金色辉光",
+   "resource_id": "7444470107004211763",
+   "effect_id": "95041384",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "金色雪花",
+   "enum_name": "金色雪花",
+   "resource_id": "7444470107000017435",
+   "effect_id": "95041381",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "闪粉胶片",
+   "enum_name": "闪粉胶片",
+   "resource_id": "7449596462658228762",
+   "effect_id": "97260690",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "雪花变色",
+   "enum_name": "雪花变色",
+   "resource_id": "7444470107000017417",
+   "effect_id": "95041385",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "雪花散落",
+   "enum_name": "雪花散落",
+   "resource_id": "7448898556401816115",
+   "effect_id": "97032426",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "零帧起手",
+   "enum_name": "零帧起手",
+   "resource_id": "7435897594070438426",
+   "effect_id": "89895357",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "鱼眼涂鸦",
+   "enum_name": "鱼眼涂鸦",
+   "resource_id": "7453001309596160522",
+   "effect_id": "98675391",
+   "is_vip": true,
+   "in_panel_library": true
+  },
+  {
+   "name": "Bling飘落",
+   "enum_name": "Bling飘落",
+   "resource_id": "7306819369571455515",
+   "effect_id": "31620429",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "C300",
+   "enum_name": "C300",
+   "resource_id": "7226241938649780793",
+   "effect_id": "12744891",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "CCD闪光",
+   "enum_name": "CCD闪光",
+   "resource_id": "7130585796020539941",
+   "effect_id": "4007303",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "DV录制框",
+   "enum_name": "DV录制框",
+   "resource_id": "6878115805498708493",
+   "effect_id": "934600",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "DV界面",
+   "enum_name": "DV界面",
+   "resource_id": "6974600764027048462",
+   "effect_id": "1164160",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "I Lose You",
+   "enum_name": "I_Lose_You",
+   "resource_id": "6899746903735407117",
+   "effect_id": "972753",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "I Love You",
+   "enum_name": "I_Love_You",
+   "resource_id": "6899746786294895112",
+   "effect_id": "972754",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "IXUS",
+   "enum_name": "IXUS",
+   "resource_id": "7213660933942415930",
+   "effect_id": "11068675",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "Ins描边",
+   "enum_name": "Ins描边",
+   "resource_id": "7265936765175730744",
+   "effect_id": "20434943",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "JVC",
+   "enum_name": "JVC",
+   "resource_id": "7102302420310430215",
+   "effect_id": "2254788",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "List边框",
+   "enum_name": "List边框",
+   "resource_id": "6981463637676266020",
+   "effect_id": "1181892",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "MV封面",
+   "enum_name": "MV封面",
+   "resource_id": "6925314612204147214",
+   "effect_id": "1033288",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "New Year",
+   "enum_name": "New_Year",
+   "resource_id": "7041771617315197453",
+   "effect_id": "1483460",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "PS边框",
+   "enum_name": "PS边框",
+   "resource_id": "6860306184595837448",
+   "effect_id": "884226",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "RGB描边",
+   "enum_name": "RGB描边",
+   "resource_id": "6922698007653650957",
+   "effect_id": "1025970",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "S形运镜",
+   "enum_name": "S形运镜",
+   "resource_id": "7291263159023702584",
+   "effect_id": "26271784",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "VCR",
+   "enum_name": "VCR",
+   "resource_id": "6876012864679711245",
+   "effect_id": "931458",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "W830",
+   "enum_name": "W830",
+   "resource_id": "7226197862529372731",
+   "effect_id": "12732403",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "X-Signal",
+   "enum_name": "X_Signal",
+   "resource_id": "6709706971638927875",
+   "effect_id": "634719",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "X开幕",
+   "enum_name": "X开幕",
+   "resource_id": "6974024838000153096",
+   "effect_id": "1162978",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "betamax",
+   "enum_name": "betamax",
+   "resource_id": "7239937281937642041",
+   "effect_id": "14578173",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "emoji钻石",
+   "enum_name": "emoji钻石",
+   "resource_id": "7078694071245476366",
+   "effect_id": "1647776",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "ins界面",
+   "enum_name": "ins界面",
+   "resource_id": "6761646727142314509",
+   "effect_id": "635133",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "ins风放大镜",
+   "enum_name": "ins风放大镜",
+   "resource_id": "6992465511455920676",
+   "effect_id": "1380488",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "kirakira",
+   "enum_name": "kirakira",
+   "resource_id": "6706773500142555656",
+   "effect_id": "693883",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "ktv灯光",
+   "enum_name": "ktv灯光",
+   "resource_id": "6771299914891661832",
+   "effect_id": "634197",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "ktv灯光 II",
+   "enum_name": "ktv灯光_II",
+   "resource_id": "6934938159763427876",
+   "effect_id": "1054906",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "windows弹窗关闭",
+   "enum_name": "windows弹窗关闭",
+   "resource_id": "6976562270071427598",
+   "effect_id": "1169934",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "windows弹窗打开",
+   "enum_name": "windows弹窗打开",
+   "resource_id": "6976538396290191880",
+   "effect_id": "1169728",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "一刀两断",
+   "enum_name": "一刀两断",
+   "resource_id": "7290460914174661177",
+   "effect_id": "26002592",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "丁达尔光线",
+   "enum_name": "丁达尔光线",
+   "resource_id": "6834008866137575950",
+   "effect_id": "768190",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "丁达尔旋焦",
+   "enum_name": "丁达尔旋焦",
+   "resource_id": "7361697260960223759",
+   "effect_id": "59474165",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "万圣emoji",
+   "enum_name": "万圣emoji",
+   "resource_id": "7021363005052948999",
+   "effect_id": "1405514",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "万圣夜",
+   "enum_name": "万圣夜",
+   "resource_id": "6888280327949652493",
+   "effect_id": "951616",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "三屏",
+   "enum_name": "三屏",
+   "resource_id": "6706773500209664515",
+   "effect_id": "635029",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "三格漫画",
+   "enum_name": "三格漫画",
+   "resource_id": "6795825532668744206",
+   "effect_id": "635007",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "三段式黑白",
+   "enum_name": "三段式黑白",
+   "resource_id": "7447351620641231369",
+   "effect_id": "96240756",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "上上签",
+   "enum_name": "上上签",
+   "resource_id": "7460731920393966118",
+   "effect_id": "101569718",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "下雨",
+   "enum_name": "下雨",
+   "resource_id": "6734619419890160131",
+   "effect_id": "635039",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "下雨涟漪",
+   "enum_name": "下雨涟漪",
+   "resource_id": "7434055685576331786",
+   "effect_id": "89190637",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "不对劲",
+   "enum_name": "不对劲",
+   "resource_id": "6940134524642660895",
+   "effect_id": "1068128",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "不规则黑框",
+   "enum_name": "不规则黑框",
+   "resource_id": "6865921530488951309",
+   "effect_id": "898673",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "丝印涂鸦",
+   "enum_name": "丝印涂鸦",
+   "resource_id": "7270068054040515131",
+   "effect_id": "21210786",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "丝滑运镜",
+   "enum_name": "丝滑运镜",
+   "resource_id": "7382145257607008809",
+   "effect_id": "71888371",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "两屏",
+   "enum_name": "两屏",
+   "resource_id": "6706773500796867075",
+   "effect_id": "635025",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "两屏分割",
+   "enum_name": "两屏分割",
+   "resource_id": "7069602912057430558",
+   "effect_id": "1594946",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "中枪了",
+   "enum_name": "中枪了",
+   "resource_id": "6950894972291781127",
+   "effect_id": "1100950",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "中轴旋转",
+   "enum_name": "中轴旋转",
+   "resource_id": "7224407224460775994",
+   "effect_id": "12495253",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "乌鸦飞过",
+   "enum_name": "乌鸦飞过",
+   "resource_id": "6955028776094798366",
+   "effect_id": "1113160",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "九屏",
+   "enum_name": "九屏",
+   "resource_id": "6719657094741496333",
+   "effect_id": "635011",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "九屏跑马灯",
+   "enum_name": "九屏跑马灯",
+   "resource_id": "6726773973683540491",
+   "effect_id": "635031",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "二次元运镜",
+   "enum_name": "二次元运镜",
+   "resource_id": "7450031573962887731",
+   "effect_id": "97484026",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "云朵绵绵",
+   "enum_name": "云朵绵绵",
+   "resource_id": "7287143540033851964",
+   "effect_id": "24962948",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "五彩纸屑",
+   "enum_name": "五彩纸屑",
+   "resource_id": "7055567263029531143",
+   "effect_id": "1535868",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "五彩缤纷",
+   "enum_name": "五彩缤纷",
+   "resource_id": "7055594981683106312",
+   "effect_id": "1543542",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "五星好评",
+   "enum_name": "五星好评",
+   "resource_id": "7176947440350663223",
+   "effect_id": "7318779",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "交叉震闪",
+   "enum_name": "交叉震闪",
+   "resource_id": "7291135461697786423",
+   "effect_id": "26216294",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "亮片",
+   "enum_name": "亮片",
+   "resource_id": "6715209448521994755",
+   "effect_id": "634129",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "人鱼滤镜",
+   "enum_name": "人鱼滤镜",
+   "resource_id": "6766876614862049795",
+   "effect_id": "634199",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "仙女变身",
+   "enum_name": "仙女变身",
+   "resource_id": "6746483363567112707",
+   "effect_id": "634173",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "仙女变身 II",
+   "enum_name": "仙女变身_II",
+   "resource_id": "6747515070114173447",
+   "effect_id": "634171",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "仙女棒",
+   "enum_name": "仙女棒",
+   "resource_id": "7314565034586149403",
+   "effect_id": "35504704",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "仙女棒II",
+   "enum_name": "仙女棒II",
+   "resource_id": "7447044441463853594",
+   "effect_id": "96135790",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "仙尘闪闪",
+   "enum_name": "仙尘闪闪",
+   "resource_id": "6963476143370408485",
+   "effect_id": "1133662",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "低保真",
+   "enum_name": "低保真",
+   "resource_id": "7300933146923504178",
+   "effect_id": "29478846",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "低像素",
+   "enum_name": "低像素",
+   "resource_id": "6810945511005098509",
+   "effect_id": "703237",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "低像素 II",
+   "enum_name": "低像素_II",
+   "resource_id": "6811399125544735245",
+   "effect_id": "703239",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "侧移模糊",
+   "enum_name": "侧移模糊",
+   "resource_id": "7291553469180154423",
+   "effect_id": "26353150",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "倒带",
+   "enum_name": "倒带",
+   "resource_id": "7358381380687893027",
+   "effect_id": "57670397",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "倒计时",
+   "enum_name": "倒计时",
+   "resource_id": "7042501782014005773",
+   "effect_id": "1485906",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "倒计时 II",
+   "enum_name": "倒计时_II",
+   "resource_id": "7051887173276013093",
+   "effect_id": "1521390",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "假日闪闪 Ⅱ",
+   "enum_name": "假日闪闪_II",
+   "resource_id": "7173558602580365838",
+   "effect_id": "6940703",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "像素屏闪",
+   "enum_name": "像素屏闪",
+   "resource_id": "7242581780866273850",
+   "effect_id": "14975389",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "像素扫描",
+   "enum_name": "像素扫描",
+   "resource_id": "7345080472545792521",
+   "effect_id": "50297398",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "像素拉伸 II",
+   "enum_name": "像素拉伸_II",
+   "resource_id": "7355396055397044790",
+   "effect_id": "56071748",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "像素排序",
+   "enum_name": "像素排序",
+   "resource_id": "7223659432419267132",
+   "effect_id": "12385973",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "像素故障",
+   "enum_name": "像素故障",
+   "resource_id": "7239557281942082107",
+   "effect_id": "14523597",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "像素爱心",
+   "enum_name": "像素爱心",
+   "resource_id": "7058961362550002212",
+   "effect_id": "1552218",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "像素画",
+   "enum_name": "像素画",
+   "resource_id": "7081557169539125791",
+   "effect_id": "1663132",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "像素纹理",
+   "enum_name": "像素纹理",
+   "resource_id": "6763903685983474189",
+   "effect_id": "634785",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "像素震闪",
+   "enum_name": "像素震闪",
+   "resource_id": "7349147660290363944",
+   "effect_id": "52648474",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "光斑虚化",
+   "enum_name": "光斑虚化",
+   "resource_id": "7297154514262430259",
+   "effect_id": "28151372",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "光斑飘落",
+   "enum_name": "光斑飘落",
+   "resource_id": "6899747276718084622",
+   "effect_id": "972749",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "光晕",
+   "enum_name": "光晕",
+   "resource_id": "6714239617916211716",
+   "effect_id": "634095",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "光晕 II",
+   "enum_name": "光晕_II",
+   "resource_id": "6709701759398318604",
+   "effect_id": "634093",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "光线扫描",
+   "enum_name": "光线扫描",
+   "resource_id": "7047492648587760142",
+   "effect_id": "1500914",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "光线拖影",
+   "enum_name": "光线拖影",
+   "resource_id": "7254547939194835515",
+   "effect_id": "17852396",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "光谱扫描",
+   "enum_name": "光谱扫描",
+   "resource_id": "7257452387160298021",
+   "effect_id": "18636946",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "兔个好彩头",
+   "enum_name": "兔个好彩头",
+   "resource_id": "7187795247936574013",
+   "effect_id": "8571129",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "兔兔碎闪",
+   "enum_name": "兔兔碎闪",
+   "resource_id": "7184326422612152887",
+   "effect_id": "8343041",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "兔年红包",
+   "enum_name": "兔年红包",
+   "resource_id": "7189544276651414073",
+   "effect_id": "8617039",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "全剧终",
+   "enum_name": "全剧终",
+   "resource_id": "6710109932122804750",
+   "effect_id": "634079",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "全屏烟花",
+   "enum_name": "全屏烟花",
+   "resource_id": "7447044440864068105",
+   "effect_id": "96135791",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "全屏祝福语",
+   "enum_name": "全屏祝福语",
+   "resource_id": "7460729732548530698",
+   "effect_id": "101570129",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "全息扫描",
+   "enum_name": "全息扫描",
+   "resource_id": "7246746366108504636",
+   "effect_id": "15772481",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "六屏",
+   "enum_name": "六屏",
+   "resource_id": "6719657243039502851",
+   "effect_id": "635013",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "关月亮",
+   "enum_name": "关月亮",
+   "resource_id": "6774656266833760780",
+   "effect_id": "634277",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "冰冷实验室",
+   "enum_name": "冰冷实验室",
+   "resource_id": "7019265849047388680",
+   "effect_id": "1398372",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "冰霜",
+   "enum_name": "冰霜",
+   "resource_id": "6896417042090430989",
+   "effect_id": "966514",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "冰霜 II",
+   "enum_name": "冰霜_II",
+   "resource_id": "7047048873897890334",
+   "effect_id": "1499080",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "冲击波",
+   "enum_name": "冲击波",
+   "resource_id": "6967180577875169799",
+   "effect_id": "1146394",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "冲刺",
+   "enum_name": "冲刺",
+   "resource_id": "6790536507905020430",
+   "effect_id": "635003",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "冲刺 II",
+   "enum_name": "冲刺_II",
+   "resource_id": "6781392637216690700",
+   "effect_id": "635001",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "冲刺 III",
+   "enum_name": "冲刺_III",
+   "resource_id": "6774324121783243271",
+   "effect_id": "634981",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "冲屏闪粉",
+   "enum_name": "冲屏闪粉",
+   "resource_id": "6858138911487562248",
+   "effect_id": "875969",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "凄凉",
+   "enum_name": "凄凉",
+   "resource_id": "6955021464684728846",
+   "effect_id": "1113134",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "几何图形",
+   "enum_name": "几何图形",
+   "resource_id": "6871054818241155592",
+   "effect_id": "920550",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "刀光剑影",
+   "enum_name": "刀光剑影",
+   "resource_id": "6740539604509659662",
+   "effect_id": "634741",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "分区显色",
+   "enum_name": "分区显色",
+   "resource_id": "7447351620641231397",
+   "effect_id": "96240753",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "分屏开幕",
+   "enum_name": "分屏开幕",
+   "resource_id": "7232198317671715385",
+   "effect_id": "13525811",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "分屏漏光",
+   "enum_name": "分屏漏光",
+   "resource_id": "7276332732051886649",
+   "effect_id": "22335555",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "初雪 I",
+   "enum_name": "初雪_I",
+   "resource_id": "7173558688605540901",
+   "effect_id": "6940749",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "剪纸窗花",
+   "enum_name": "剪纸窗花",
+   "resource_id": "7458222774511735305",
+   "effect_id": "100675645",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "剪纸边框",
+   "enum_name": "剪纸边框",
+   "resource_id": "6926456664228893191",
+   "effect_id": "1038710",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "加载甜蜜",
+   "enum_name": "加载甜蜜",
+   "resource_id": "6924873263994638856",
+   "effect_id": "1031291",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "动态侦测",
+   "enum_name": "动态侦测",
+   "resource_id": "7348407437877056009",
+   "effect_id": "52247519",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "动态格",
+   "enum_name": "动态格",
+   "resource_id": "7065593660921877028",
+   "effect_id": "1570398",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "动感光束",
+   "enum_name": "动感光束",
+   "resource_id": "7162091309375689223",
+   "effect_id": "5779099",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "动感变焦",
+   "enum_name": "动感变焦",
+   "resource_id": "7338707315987583488",
+   "effect_id": "47239575",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "动感扫光",
+   "enum_name": "动感扫光",
+   "resource_id": "7345724656642429452",
+   "effect_id": "50636467",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "动感推镜",
+   "enum_name": "动感推镜",
+   "resource_id": "7330964667252085248",
+   "effect_id": "43472640",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "动感模糊",
+   "enum_name": "动感模糊",
+   "resource_id": "7009120603055591943",
+   "effect_id": "1368758",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "动感竖线",
+   "enum_name": "动感竖线",
+   "resource_id": "7339899789795922468",
+   "effect_id": "47905484",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "动感色卡",
+   "enum_name": "动感色卡",
+   "resource_id": "7052644171240182280",
+   "effect_id": "1524680",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "动感荧光",
+   "enum_name": "动感荧光",
+   "resource_id": "6755761739242934798",
+   "effect_id": "635125",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "动感蓝带",
+   "enum_name": "动感蓝带",
+   "resource_id": "6970598283378954765",
+   "effect_id": "1155430",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "动感运镜",
+   "enum_name": "动感运镜",
+   "resource_id": "7340866533943415308",
+   "effect_id": "48296868",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "十字模糊",
+   "enum_name": "十字模糊",
+   "resource_id": "7156060838334304775",
+   "effect_id": "5508159",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "十字爆闪",
+   "enum_name": "十字爆闪",
+   "resource_id": "7291868496558821915",
+   "effect_id": "26443872",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "单向移动",
+   "enum_name": "单向移动",
+   "resource_id": "7221408305871065661",
+   "effect_id": "12087461",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "单彩渐变",
+   "enum_name": "单彩渐变",
+   "resource_id": "7296751848508101158",
+   "effect_id": "28007443",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "单色填充",
+   "enum_name": "单色填充",
+   "resource_id": "7128329164314120717",
+   "effect_id": "3956309",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "单色涂鸦",
+   "enum_name": "单色涂鸦",
+   "resource_id": "7265798651019006521",
+   "effect_id": "20412423",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "南瓜光斑",
+   "enum_name": "南瓜光斑",
+   "resource_id": "6992844454453318157",
+   "effect_id": "1403930",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "南瓜笑脸",
+   "enum_name": "南瓜笑脸",
+   "resource_id": "6888208083202347534",
+   "effect_id": "951196",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "卡机",
+   "enum_name": "卡机",
+   "resource_id": "7046676785693463071",
+   "effect_id": "1498082",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "卡通渲染",
+   "enum_name": "卡通渲染",
+   "resource_id": "7358012370125328937",
+   "effect_id": "57459941",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "卷动",
+   "enum_name": "卷动",
+   "resource_id": "6719657168292811278",
+   "effect_id": "634735",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "卷轴打开",
+   "enum_name": "卷轴打开",
+   "resource_id": "7460778048531468809",
+   "effect_id": "101601751",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "厚卡纸",
+   "enum_name": "厚卡纸",
+   "resource_id": "7460821872972665381",
+   "effect_id": "101633890",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "原相机",
+   "enum_name": "原相机",
+   "resource_id": "6753416178909057549",
+   "effect_id": "635137",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "原相机拉近",
+   "enum_name": "原相机拉近",
+   "resource_id": "7400658188275552804",
+   "effect_id": "78211648",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "友友商店",
+   "enum_name": "友友商店",
+   "resource_id": "6977709836993565220",
+   "effect_id": "1173234",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "双重辉光",
+   "enum_name": "双重辉光",
+   "resource_id": "7408494348532191807",
+   "effect_id": "80799118",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "反转片 I",
+   "enum_name": "反转片_I",
+   "resource_id": "7153084450593575454",
+   "effect_id": "5114825",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "发光",
+   "enum_name": "发光",
+   "resource_id": "6961701455262650916",
+   "effect_id": "1126104",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "发光 II",
+   "enum_name": "发光_II",
+   "resource_id": "7347959501246435850",
+   "effect_id": "51997290",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "发光HDR",
+   "enum_name": "发光HDR",
+   "resource_id": "7265989852099777061",
+   "effect_id": "20444395",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "取景器",
+   "enum_name": "取景器",
+   "resource_id": "7145432172021682725",
+   "effect_id": "4694121",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "取景框",
+   "enum_name": "取景框",
+   "resource_id": "6712739398984667651",
+   "effect_id": "635089",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "取景框 II",
+   "enum_name": "取景框_II",
+   "resource_id": "6871187132195541517",
+   "effect_id": "920935",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "变形了",
+   "enum_name": "变形了",
+   "resource_id": "6940134629282157064",
+   "effect_id": "1068127",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "变彩色",
+   "enum_name": "变彩色",
+   "resource_id": "6720492336788279815",
+   "effect_id": "634053",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "变清晰",
+   "enum_name": "变清晰",
+   "resource_id": "6719658716750156291",
+   "effect_id": "634019",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "变清晰 II",
+   "enum_name": "变清晰_II",
+   "resource_id": "6948352810895282724",
+   "effect_id": "1146596",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "变焦推镜",
+   "enum_name": "变焦推镜",
+   "resource_id": "7296418835429593651",
+   "effect_id": "27896191",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "变焦烟花",
+   "enum_name": "变焦烟花",
+   "resource_id": "7445177785401741874",
+   "effect_id": "95320464",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "变秋天",
+   "enum_name": "变秋天",
+   "resource_id": "7012941093520020004",
+   "effect_id": "1381700",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "变色狙击",
+   "enum_name": "变色狙击",
+   "resource_id": "7146096867544142367",
+   "effect_id": "5418579",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "变色闪光",
+   "enum_name": "变色闪光",
+   "resource_id": "7257436414965453368",
+   "effect_id": "18628864",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "变速推镜",
+   "enum_name": "变速推镜",
+   "resource_id": "7338347637009027618",
+   "effect_id": "47074578",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "变速推镜II",
+   "enum_name": "变速推镜II",
+   "resource_id": "7349154305045172736",
+   "effect_id": "53195413",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "变黑白",
+   "enum_name": "变黑白",
+   "resource_id": "6730911849706951179",
+   "effect_id": "634055",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "可爱圣诞",
+   "enum_name": "可爱圣诞",
+   "resource_id": "7449596462645645851",
+   "effect_id": "97260688",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "可爱涂鸦",
+   "enum_name": "可爱涂鸦",
+   "resource_id": "7267137261697765943",
+   "effect_id": "20662139",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "吓到失魂",
+   "enum_name": "吓到失魂",
+   "resource_id": "7149057547792552456",
+   "effect_id": "4884447",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "告白氛围",
+   "enum_name": "告白氛围",
+   "resource_id": "6798021156331852295",
+   "effect_id": "635005",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "咔嚓",
+   "enum_name": "咔嚓",
+   "resource_id": "6752780026900386317",
+   "effect_id": "634073",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "哈哈弹幕",
+   "enum_name": "哈哈弹幕",
+   "resource_id": "6952852858656002590",
+   "effect_id": "1106302",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "哈哈镜",
+   "enum_name": "哈哈镜",
+   "resource_id": "7461830381428281893",
+   "effect_id": "101947466",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "哈苏胶片",
+   "enum_name": "哈苏胶片",
+   "resource_id": "7078598928056193566",
+   "effect_id": "1646830",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "唱片",
+   "enum_name": "唱片",
+   "resource_id": "6978764021637845541",
+   "effect_id": "1174596",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "唱片封面",
+   "enum_name": "唱片封面",
+   "resource_id": "6987741974455390734",
+   "effect_id": "1196734",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "啊啊啊啊",
+   "enum_name": "啊啊啊啊",
+   "resource_id": "6951661272827957790",
+   "effect_id": "1104164",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "噪点",
+   "enum_name": "噪点",
+   "resource_id": "6706773498510971404",
+   "effect_id": "634061",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "噪点屏闪",
+   "enum_name": "噪点屏闪",
+   "resource_id": "7425529107548475955",
+   "effect_id": "86397729",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "噪片映射",
+   "enum_name": "噪片映射",
+   "resource_id": "7130233403898597902",
+   "effect_id": "4002845",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "四屏",
+   "enum_name": "四屏",
+   "resource_id": "6706773500490682888",
+   "effect_id": "635027",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "回弹摇摆",
+   "enum_name": "回弹摇摆",
+   "resource_id": "7146090225855369742",
+   "effect_id": "4720539",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "回忆文件夹",
+   "enum_name": "回忆文件夹",
+   "resource_id": "6998352498062791205",
+   "effect_id": "1227934",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "回忆胶片",
+   "enum_name": "回忆胶片",
+   "resource_id": "6987725478912070174",
+   "effect_id": "1196624",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "圆形分屏",
+   "enum_name": "圆形分屏",
+   "resource_id": "7298664552793641522",
+   "effect_id": "28683046",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "圆形烟花",
+   "enum_name": "圆形烟花",
+   "resource_id": "7444470107008406066",
+   "effect_id": "95041383",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "圆形监控",
+   "enum_name": "圆形监控",
+   "resource_id": "7405798478032409125",
+   "effect_id": "79985522",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "圆形虚线放大镜",
+   "enum_name": "圆形虚线放大镜",
+   "resource_id": "7065242222068765198",
+   "effect_id": "1569306",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞CD",
+   "enum_name": "圣诞CD",
+   "resource_id": "7447044441430299173",
+   "effect_id": "96135792",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞光斑",
+   "enum_name": "圣诞光斑",
+   "resource_id": "6769436675958379021",
+   "effect_id": "634209",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞日记",
+   "enum_name": "圣诞日记",
+   "resource_id": "7308639868085604901",
+   "effect_id": "32448752",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞明信片",
+   "enum_name": "圣诞明信片",
+   "resource_id": "7444470107041960485",
+   "effect_id": "95041382",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞星光",
+   "enum_name": "圣诞星光",
+   "resource_id": "6767219683901837832",
+   "effect_id": "634207",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞边框",
+   "enum_name": "圣诞边框",
+   "resource_id": "7446622476928307762",
+   "effect_id": "95912239",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "圣诞限定",
+   "enum_name": "圣诞限定",
+   "resource_id": "7448898555621675529",
+   "effect_id": "97032429",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "地狱使者",
+   "enum_name": "地狱使者",
+   "resource_id": "7007684840506003999",
+   "effect_id": "1406882",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "基础黑框",
+   "enum_name": "基础黑框",
+   "resource_id": "6712316216905568772",
+   "effect_id": "635127",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "塑料封面",
+   "enum_name": "塑料封面",
+   "resource_id": "6814664313496670728",
+   "effect_id": "703221",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "塑料封面 II",
+   "enum_name": "塑料封面_II",
+   "resource_id": "6814664561082241550",
+   "effect_id": "703219",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "塑料封面III",
+   "enum_name": "塑料封面III",
+   "resource_id": "6815457699505902087",
+   "effect_id": "703217",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古DV",
+   "enum_name": "复古DV",
+   "resource_id": "6865959646092333576",
+   "effect_id": "898868",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古DV II",
+   "enum_name": "复古DV_II",
+   "resource_id": "6869650937841979911",
+   "effect_id": "909740",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古DV III",
+   "enum_name": "复古DV_III",
+   "resource_id": "6986958810619318792",
+   "effect_id": "1194896",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古DV IV",
+   "enum_name": "复古DV_IV",
+   "resource_id": "6994703188611830303",
+   "effect_id": "1217306",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古半调",
+   "enum_name": "复古半调",
+   "resource_id": "7406210463857381925",
+   "effect_id": "80123254",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古发光",
+   "enum_name": "复古发光",
+   "resource_id": "6993267867214942733",
+   "effect_id": "1212776",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古多格",
+   "enum_name": "复古多格",
+   "resource_id": "6875631945510818318",
+   "effect_id": "926324",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古弹窗 I",
+   "enum_name": "复古弹窗_I",
+   "resource_id": "6709708058852856327",
+   "effect_id": "635103",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古弹窗 II",
+   "enum_name": "复古弹窗_II",
+   "resource_id": "6764667280681865731",
+   "effect_id": "635143",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古彩虹",
+   "enum_name": "复古彩虹",
+   "resource_id": "7269735872445026877",
+   "effect_id": "21148898",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古拼贴",
+   "enum_name": "复古拼贴",
+   "resource_id": "7264510800415429177",
+   "effect_id": "20159886",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古撕纸",
+   "enum_name": "复古撕纸",
+   "resource_id": "7406211198057714203",
+   "effect_id": "80123827",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古漫画",
+   "enum_name": "复古漫画",
+   "resource_id": "6847440397027774984",
+   "effect_id": "784724",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古甜心",
+   "enum_name": "复古甜心",
+   "resource_id": "6926817888632312333",
+   "effect_id": "1039434",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古电视",
+   "enum_name": "复古电视",
+   "resource_id": "7406209423548355081",
+   "effect_id": "80122613",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古碎钻",
+   "enum_name": "复古碎钻",
+   "resource_id": "6948700335481295374",
+   "effect_id": "1094804",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古紫调",
+   "enum_name": "复古紫调",
+   "resource_id": "7273707462107075130",
+   "effect_id": "21870120",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古红调",
+   "enum_name": "复古红调",
+   "resource_id": "7170897764744696356",
+   "effect_id": "7308411",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古蓝调",
+   "enum_name": "复古蓝调",
+   "resource_id": "7078935944459457061",
+   "effect_id": "1648234",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古辉光",
+   "enum_name": "复古辉光",
+   "resource_id": "7439255870900277811",
+   "effect_id": "92005922",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古连拍",
+   "enum_name": "复古连拍",
+   "resource_id": "7078198448045953572",
+   "effect_id": "1644374",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古闪闪",
+   "enum_name": "复古闪闪",
+   "resource_id": "7039549945338139150",
+   "effect_id": "1475376",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "复古频闪",
+   "enum_name": "复古频闪",
+   "resource_id": "7343141676828856844",
+   "effect_id": "49278125",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "夏日冰块",
+   "enum_name": "夏日冰块",
+   "resource_id": "7237437172733710909",
+   "effect_id": "14244311",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "夏日泡泡 I",
+   "enum_name": "夏日泡泡_I",
+   "resource_id": "7104624152044114462",
+   "effect_id": "2488948",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "夕阳",
+   "enum_name": "夕阳",
+   "resource_id": "6820595030743323149",
+   "effect_id": "719376",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "夕阳 II",
+   "enum_name": "夕阳_II",
+   "resource_id": "6823659895221391886",
+   "effect_id": "720788",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "夕阳 III",
+   "enum_name": "夕阳_III",
+   "resource_id": "6836996542310650381",
+   "effect_id": "762382",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "夜蝶",
+   "enum_name": "夜蝶",
+   "resource_id": "6748376019524129292",
+   "effect_id": "634175",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "夜视框",
+   "enum_name": "夜视框",
+   "resource_id": "6733023209978860035",
+   "effect_id": "635131",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "大字祝福",
+   "enum_name": "大字祝福",
+   "resource_id": "7460730608377926195",
+   "effect_id": "101569841",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "大爆竹",
+   "enum_name": "大爆竹",
+   "resource_id": "7460441486266470938",
+   "effect_id": "101483768",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "大雪",
+   "enum_name": "大雪",
+   "resource_id": "6767148963503018503",
+   "effect_id": "635063",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "大雪纷飞",
+   "enum_name": "大雪纷飞",
+   "resource_id": "6894517304487318024",
+   "effect_id": "961896",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "天使光",
+   "enum_name": "天使光",
+   "resource_id": "6721949326022545928",
+   "effect_id": "634143",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "天使降临",
+   "enum_name": "天使降临",
+   "resource_id": "7020715912596558366",
+   "effect_id": "1402689",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "失焦",
+   "enum_name": "失焦",
+   "resource_id": "6984625607376114190",
+   "effect_id": "1188938",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "失焦CCD",
+   "enum_name": "失焦CCD",
+   "resource_id": "7189438884340568633",
+   "effect_id": "8556597",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "失焦光斑",
+   "enum_name": "失焦光斑",
+   "resource_id": "7280121081208246845",
+   "effect_id": "23238701",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "夸夸弹幕",
+   "enum_name": "夸夸弹幕",
+   "resource_id": "6956147849356644894",
+   "effect_id": "1115952",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "夺冠",
+   "enum_name": "夺冠",
+   "resource_id": "6986857922076611080",
+   "effect_id": "1194360",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "孔明灯",
+   "enum_name": "孔明灯",
+   "resource_id": "6734215575196668428",
+   "effect_id": "635037",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "孔明灯 II",
+   "enum_name": "孔明灯_II",
+   "resource_id": "7008056576514724365",
+   "effect_id": "1363340",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "字幕投影",
+   "enum_name": "字幕投影",
+   "resource_id": "6828021842695950856",
+   "effect_id": "747802",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "字幕投影 II",
+   "enum_name": "字幕投影_II",
+   "resource_id": "6829181074954785294",
+   "effect_id": "747910",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "字幕投影 III",
+   "enum_name": "字幕投影_III",
+   "resource_id": "6847378675894063623",
+   "effect_id": "784366",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "字幕投影 IV",
+   "enum_name": "字幕投影_IV",
+   "resource_id": "6858139153020752397",
+   "effect_id": "875967",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "定格祝福",
+   "enum_name": "定格祝福",
+   "resource_id": "7321603111791890982",
+   "effect_id": "39287043",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "定格闪烁",
+   "enum_name": "定格闪烁",
+   "resource_id": "6998099471565328926",
+   "effect_id": "1227402",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "实况开幕",
+   "enum_name": "实况开幕",
+   "resource_id": "7367289783153857024",
+   "effect_id": "63011918",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "密码解锁",
+   "enum_name": "密码解锁",
+   "resource_id": "7398180847427260963",
+   "effect_id": "77292235",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "对焦DV",
+   "enum_name": "对焦DV",
+   "resource_id": "7195792007309038117",
+   "effect_id": "9034919",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "小剧场",
+   "enum_name": "小剧场",
+   "resource_id": "6955083477708444174",
+   "effect_id": "1113428",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "小动物",
+   "enum_name": "小动物",
+   "resource_id": "6965381784674505246",
+   "effect_id": "1138384",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "小花花",
+   "enum_name": "小花花",
+   "resource_id": "6926823177670627848",
+   "effect_id": "1039448",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "少女心",
+   "enum_name": "少女心",
+   "resource_id": "6992842225541452325",
+   "effect_id": "1209684",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "少女心事",
+   "enum_name": "少女心事",
+   "resource_id": "6924872492381114894",
+   "effect_id": "1031294",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "少女星闪",
+   "enum_name": "少女星闪",
+   "resource_id": "6805098811694780942",
+   "effect_id": "703255",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "局部推镜",
+   "enum_name": "局部推镜",
+   "resource_id": "7301528497577529906",
+   "effect_id": "29684830",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "局部色彩",
+   "enum_name": "局部色彩",
+   "resource_id": "7041515097927193125",
+   "effect_id": "1482682",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "居中闪切",
+   "enum_name": "居中闪切",
+   "resource_id": "7273800436128158264",
+   "effect_id": "21899077",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "屏幕律动",
+   "enum_name": "屏幕律动",
+   "resource_id": "7119437097697546782",
+   "effect_id": "3529421",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "左右摇晃",
+   "enum_name": "左右摇晃",
+   "resource_id": "7166435460321907207",
+   "effect_id": "6209717",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "布拉格",
+   "enum_name": "布拉格",
+   "resource_id": "6869626257709994510",
+   "effect_id": "909545",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "幻动光斑",
+   "enum_name": "幻动光斑",
+   "resource_id": "7337641482376974883",
+   "effect_id": "46674042",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "幻彩故障",
+   "enum_name": "幻彩故障",
+   "resource_id": "6912383907191067149",
+   "effect_id": "1005744",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "幻彩文字",
+   "enum_name": "幻彩文字",
+   "resource_id": "6760975890806477319",
+   "effect_id": "634737",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "幻影",
+   "enum_name": "幻影",
+   "resource_id": "6723059630676644364",
+   "effect_id": "634751",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "幻影 I",
+   "enum_name": "幻影_I",
+   "resource_id": "7212904257043829307",
+   "effect_id": "10969387",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "幻影 II",
+   "enum_name": "幻影_II",
+   "resource_id": "6898958754792870413",
+   "effect_id": "971332",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "幻术摇摆",
+   "enum_name": "幻术摇摆",
+   "resource_id": "6926400232615842318",
+   "effect_id": "1038152",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "幻觉",
+   "enum_name": "幻觉",
+   "resource_id": "6709706311455478285",
+   "effect_id": "634723",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "幻觉 II",
+   "enum_name": "幻觉_II",
+   "resource_id": "7429260401365226021",
+   "effect_id": "87569749",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "广角",
+   "enum_name": "广角",
+   "resource_id": "7086792017837036046",
+   "effect_id": "1700284",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "庆祝彩带",
+   "enum_name": "庆祝彩带",
+   "resource_id": "6984685757508096520",
+   "effect_id": "1189232",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "开幕",
+   "enum_name": "开幕",
+   "resource_id": "6706773534074491403",
+   "effect_id": "631211",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "开幕  II",
+   "enum_name": "开幕_II",
+   "resource_id": "6708899027976458760",
+   "effect_id": "631213",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "弯曲故障",
+   "enum_name": "弯曲故障",
+   "resource_id": "7403295225700946441",
+   "effect_id": "79148302",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "弹动摇镜",
+   "enum_name": "弹动摇镜",
+   "resource_id": "7332839146907505215",
+   "effect_id": "44400476",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "弹动旋入",
+   "enum_name": "弹动旋入",
+   "resource_id": "7377307494097359371",
+   "effect_id": "69256604",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "弹性闪动",
+   "enum_name": "弹性闪动",
+   "resource_id": "7161280260435087885",
+   "effect_id": "5718993",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "弹震运镜",
+   "enum_name": "弹震运镜",
+   "resource_id": "7392137368624435752",
+   "effect_id": "75492745",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "强锐化",
+   "enum_name": "强锐化",
+   "resource_id": "6711567084741988876",
+   "effect_id": "634783",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "录像带",
+   "enum_name": "录像带",
+   "resource_id": "6706773534074475012",
+   "effect_id": "634887",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "录像带 II",
+   "enum_name": "录像带_II",
+   "resource_id": "6771299859803673101",
+   "effect_id": "634811",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "录像带 III",
+   "enum_name": "录像带_III",
+   "resource_id": "6804357689859117581",
+   "effect_id": "703251",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "录制框",
+   "enum_name": "录制框",
+   "resource_id": "6709725898762883595",
+   "effect_id": "634801",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "录制边框",
+   "enum_name": "录制边框",
+   "resource_id": "6720541178044879367",
+   "effect_id": "635121",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "录制边框 II",
+   "enum_name": "录制边框_II",
+   "resource_id": "6720541079080276484",
+   "effect_id": "635119",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "录制边框 III",
+   "enum_name": "录制边框_III",
+   "resource_id": "6894451240382501389",
+   "effect_id": "961624",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "录制边框 IIII",
+   "enum_name": "录制边框_IIII",
+   "resource_id": "6723065859260027403",
+   "effect_id": "634063",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩信",
+   "enum_name": "彩信",
+   "resource_id": "7023692066152518152",
+   "effect_id": "1418386",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩光幻影",
+   "enum_name": "彩光幻影",
+   "resource_id": "7429623957759726107",
+   "effect_id": "87673618",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩光摇晃",
+   "enum_name": "彩光摇晃",
+   "resource_id": "7359557508014281268",
+   "effect_id": "58342723",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩光频闪",
+   "enum_name": "彩光频闪",
+   "resource_id": "7221126479793361465",
+   "effect_id": "12061167",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩噪画质",
+   "enum_name": "彩噪画质",
+   "resource_id": "7135711291473138184",
+   "effect_id": "4253680",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩带",
+   "enum_name": "彩带",
+   "resource_id": "7012933493663470088",
+   "effect_id": "1381644",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩带飘落",
+   "enum_name": "彩带飘落",
+   "resource_id": "7460732448666554889",
+   "effect_id": "101569557",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩色像素",
+   "enum_name": "彩色像素",
+   "resource_id": "7254126716489044538",
+   "effect_id": "17710540",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩色描边",
+   "enum_name": "彩色描边",
+   "resource_id": "6966904744564494878",
+   "effect_id": "1143666",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩色流光 I",
+   "enum_name": "彩色流光_I",
+   "resource_id": "7246400747665887802",
+   "effect_id": "15698169",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩色流光 II",
+   "enum_name": "彩色流光_II",
+   "resource_id": "7251502652549239354",
+   "effect_id": "16940779",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩色流光 III",
+   "enum_name": "彩色流光_III",
+   "resource_id": "7246410407399658043",
+   "effect_id": "15699849",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩色漫画",
+   "enum_name": "彩色漫画",
+   "resource_id": "6795430958737658382",
+   "effect_id": "634947",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩色火焰",
+   "enum_name": "彩色火焰",
+   "resource_id": "6966855040380178981",
+   "effect_id": "1142428",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩色珠滴",
+   "enum_name": "彩色珠滴",
+   "resource_id": "7223201236621726264",
+   "effect_id": "12323189",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩色电光",
+   "enum_name": "彩色电光",
+   "resource_id": "7275262942348579389",
+   "effect_id": "22296923",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩色碎彩",
+   "enum_name": "彩色碎彩",
+   "resource_id": "7181402247824151099",
+   "effect_id": "7743725",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩色碎片",
+   "enum_name": "彩色碎片",
+   "resource_id": "7101592529811804679",
+   "effect_id": "2148348",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩色碎片 II",
+   "enum_name": "彩色碎片_II",
+   "resource_id": "7104546559747953166",
+   "effect_id": "2483800",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩色负片",
+   "enum_name": "彩色负片",
+   "resource_id": "6914995893653475847",
+   "effect_id": "1005840",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩色闪烁",
+   "enum_name": "彩色闪烁",
+   "resource_id": "7222939637260489274",
+   "effect_id": "12297327",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩色雪花",
+   "enum_name": "彩色雪花",
+   "resource_id": "7001001281166774792",
+   "effect_id": "1235380",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩虹光",
+   "enum_name": "彩虹光",
+   "resource_id": "6719758141573042692",
+   "effect_id": "634161",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩虹光 II",
+   "enum_name": "彩虹光_II",
+   "resource_id": "6738279134692119047",
+   "effect_id": "634159",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩虹光影",
+   "enum_name": "彩虹光影",
+   "resource_id": "7377004728208593447",
+   "effect_id": "69089511",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩虹光晕",
+   "enum_name": "彩虹光晕",
+   "resource_id": "6768721870360416782",
+   "effect_id": "634213",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩虹射线",
+   "enum_name": "彩虹射线",
+   "resource_id": "6808837459728667144",
+   "effect_id": "703249",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩虹幻影",
+   "enum_name": "彩虹幻影",
+   "resource_id": "6756845151630397960",
+   "effect_id": "634281",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩虹棱镜",
+   "enum_name": "彩虹棱镜",
+   "resource_id": "7195867446429880889",
+   "effect_id": "9053951",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩虹气泡",
+   "enum_name": "彩虹气泡",
+   "resource_id": "6717434470128947725",
+   "effect_id": "634127",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩虹泛光",
+   "enum_name": "彩虹泛光",
+   "resource_id": "7195112049876144698",
+   "effect_id": "10021925",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩虹爱心",
+   "enum_name": "彩虹爱心",
+   "resource_id": "6924873147053249031",
+   "effect_id": "1031292",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩虹闪屏",
+   "enum_name": "彩虹闪屏",
+   "resource_id": "7343557569589285413",
+   "effect_id": "49499805",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩边频闪",
+   "enum_name": "彩边频闪",
+   "resource_id": "7352815372510171688",
+   "effect_id": "54679766",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "彩钻",
+   "enum_name": "彩钻",
+   "resource_id": "6986188114490298888",
+   "effect_id": "1192480",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "微信祝福",
+   "enum_name": "微信祝福",
+   "resource_id": "7462226660188754458",
+   "effect_id": "102188349",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "微震闪黑",
+   "enum_name": "微震闪黑",
+   "resource_id": "7377721589900513818",
+   "effect_id": "69480931",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "心河",
+   "enum_name": "心河",
+   "resource_id": "6740821434307711496",
+   "effect_id": "634273",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "心花怒放",
+   "enum_name": "心花怒放",
+   "resource_id": "7125743711144645127",
+   "effect_id": "3803337",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "心跳",
+   "enum_name": "心跳",
+   "resource_id": "6723068356821258764",
+   "effect_id": "634753",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "心跳 II",
+   "enum_name": "心跳_II",
+   "resource_id": "7140620970934407693",
+   "effect_id": "4478025",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "心跳黑框",
+   "enum_name": "心跳黑框",
+   "resource_id": "6732383404991451656",
+   "effect_id": "634049",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "必杀技",
+   "enum_name": "必杀技",
+   "resource_id": "6797658471840879111",
+   "effect_id": "634979",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "必杀技 II",
+   "enum_name": "必杀技_II",
+   "resource_id": "6797346848391565831",
+   "effect_id": "634977",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "快速变焦",
+   "enum_name": "快速变焦",
+   "resource_id": "7281494629483024952",
+   "effect_id": "23539651",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "快闪运镜",
+   "enum_name": "快闪运镜",
+   "resource_id": "7366140711969755674",
+   "effect_id": "62251172",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "怀旧画质",
+   "enum_name": "怀旧画质",
+   "resource_id": "7404740894194143763",
+   "effect_id": "79669475",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "怀旧边框",
+   "enum_name": "怀旧边框",
+   "resource_id": "7113820806446060040",
+   "effect_id": "3222474",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "怀旧边框 II",
+   "enum_name": "怀旧边框_II",
+   "resource_id": "7039331384183230989",
+   "effect_id": "1475190",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "怦然心动",
+   "enum_name": "怦然心动",
+   "resource_id": "6924872657083044359",
+   "effect_id": "1031293",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "恐怖故事",
+   "enum_name": "恐怖故事",
+   "resource_id": "6888563496133333511",
+   "effect_id": "952539",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "恐怖故事 II",
+   "enum_name": "恐怖故事_II",
+   "resource_id": "6888562369627165191",
+   "effect_id": "952540",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "恐怖故事 III",
+   "enum_name": "恐怖故事_III",
+   "resource_id": "6888594040959275527",
+   "effect_id": "952742",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "恐怖涂鸦",
+   "enum_name": "恐怖涂鸦",
+   "resource_id": "7117142803863310855",
+   "effect_id": "5418578",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "恐怖综艺",
+   "enum_name": "恐怖综艺",
+   "resource_id": "7023349285592764941",
+   "effect_id": "1416842",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "恭喜发财",
+   "enum_name": "恭喜发财",
+   "resource_id": "6920164595214586381",
+   "effect_id": "1020210",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "恭喜发财 II",
+   "enum_name": "恭喜发财_II",
+   "resource_id": "7462352353199395366",
+   "effect_id": "102289828",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "恶灵冲屏",
+   "enum_name": "恶灵冲屏",
+   "resource_id": "7022838857221542414",
+   "effect_id": "1413882",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "愛",
+   "enum_name": "愛",
+   "resource_id": "6831487239164269064",
+   "effect_id": "756184",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "慢门拖影",
+   "enum_name": "慢门拖影",
+   "resource_id": "7317916065353175579",
+   "effect_id": "37514660",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "我酸了",
+   "enum_name": "我酸了",
+   "resource_id": "6955083374054609444",
+   "effect_id": "1113430",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "手写边框",
+   "enum_name": "手写边框",
+   "resource_id": "7111253709614486029",
+   "effect_id": "3099452",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "手帐边框",
+   "enum_name": "手帐边框",
+   "resource_id": "6761336384117543438",
+   "effect_id": "635113",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "手电筒",
+   "enum_name": "手电筒",
+   "resource_id": "6860757586220683790",
+   "effect_id": "886132",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "手绘拍摄器",
+   "enum_name": "手绘拍摄器",
+   "resource_id": "6997608849750364708",
+   "effect_id": "1225274",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "手绘边框 II",
+   "enum_name": "手绘边框_II",
+   "resource_id": "6723044276625740296",
+   "effect_id": "635101",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "扫描光条",
+   "enum_name": "扫描光条",
+   "resource_id": "6798379345783034382",
+   "effect_id": "703271",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "扭动变焦",
+   "enum_name": "扭动变焦",
+   "resource_id": "7338354272280515106",
+   "effect_id": "47079994",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "扭曲变焦",
+   "enum_name": "扭曲变焦",
+   "resource_id": "7299392770534281765",
+   "effect_id": "28941014",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "扭曲模糊",
+   "enum_name": "扭曲模糊",
+   "resource_id": "7210652297754317367",
+   "effect_id": "10694297",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "抖动",
+   "enum_name": "抖动",
+   "resource_id": "6706773500796867084",
+   "effect_id": "634759",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "抖动模糊",
+   "enum_name": "抖动模糊",
+   "resource_id": "7202812661405323813",
+   "effect_id": "9780487",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "折叠拜年",
+   "enum_name": "折叠拜年",
+   "resource_id": "7460466187265118747",
+   "effect_id": "101494014",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "折痕",
+   "enum_name": "折痕",
+   "resource_id": "6810944968396378638",
+   "effect_id": "703227",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "折痕 II",
+   "enum_name": "折痕_II",
+   "resource_id": "6925250879259939336",
+   "effect_id": "1032270",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "折痕 III",
+   "enum_name": "折痕_III",
+   "resource_id": "6925288456943833608",
+   "effect_id": "1032322",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "折痕 IV",
+   "enum_name": "折痕_IV",
+   "resource_id": "6925288650011841031",
+   "effect_id": "1032321",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "折痕 V",
+   "enum_name": "折痕_V",
+   "resource_id": "6925292438391099912",
+   "effect_id": "1032418",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "报纸:今日热门",
+   "enum_name": "报纸_今日热门",
+   "resource_id": "6711575336955417095",
+   "effect_id": "635091",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "抽帧拖影",
+   "enum_name": "抽帧拖影",
+   "resource_id": "7353197719587918362",
+   "effect_id": "54890386",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "拉伸旋镜",
+   "enum_name": "拉伸旋镜",
+   "resource_id": "7359100199437865506",
+   "effect_id": "58077796",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "拉扯震动",
+   "enum_name": "拉扯震动",
+   "resource_id": "7240010949938123320",
+   "effect_id": "14603013",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "拉镜开幕",
+   "enum_name": "拉镜开幕",
+   "resource_id": "7340923698955686451",
+   "effect_id": "48340294",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "拍照定格",
+   "enum_name": "拍照定格",
+   "resource_id": "7358795504966177292",
+   "effect_id": "57913226",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "拖影灯光",
+   "enum_name": "拖影灯光",
+   "resource_id": "7328017754584257075",
+   "effect_id": "42028150",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "拟截图放大镜",
+   "enum_name": "拟截图放大镜",
+   "resource_id": "7028458557058060831",
+   "effect_id": "1478160",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "推拉跟随",
+   "enum_name": "推拉跟随",
+   "resource_id": "7380236931893826089",
+   "effect_id": "70944695",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "推拉运镜",
+   "enum_name": "推拉运镜",
+   "resource_id": "7382100760630137381",
+   "effect_id": "71865342",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "摇摆",
+   "enum_name": "摇摆",
+   "resource_id": "6709706542674874888",
+   "effect_id": "634743",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "摇摆 II",
+   "enum_name": "摇摆_II",
+   "resource_id": "6821460674577699342",
+   "effect_id": "717392",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "摇摇乐",
+   "enum_name": "摇摇乐",
+   "resource_id": "7460778162570400265",
+   "effect_id": "101601833",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "摇晃叠影",
+   "enum_name": "摇晃叠影",
+   "resource_id": "7307264899422360073",
+   "effect_id": "31866711",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "摇晃推镜",
+   "enum_name": "摇晃推镜",
+   "resource_id": "7311585733976789554",
+   "effect_id": "33958767",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "摇晃运镜",
+   "enum_name": "摇晃运镜",
+   "resource_id": "7241063267357954619",
+   "effect_id": "14730265",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "撒星星",
+   "enum_name": "撒星星",
+   "resource_id": "6839514681044898311",
+   "effect_id": "768182",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "撒星星 II",
+   "enum_name": "撒星星_II",
+   "resource_id": "6849588023714124295",
+   "effect_id": "788728",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "撕纸定格",
+   "enum_name": "撕纸定格",
+   "resource_id": "7409923919739621898",
+   "effect_id": "81222744",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "撕纸涂鸦边框",
+   "enum_name": "撕纸涂鸦边框",
+   "resource_id": "6969851947306193416",
+   "effect_id": "1153996",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "撕纸特写",
+   "enum_name": "撕纸特写",
+   "resource_id": "7235886675845452349",
+   "effect_id": "14014573",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "播放器",
+   "enum_name": "播放器",
+   "resource_id": "6758630566578360845",
+   "effect_id": "635141",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "播放器 II",
+   "enum_name": "播放器_II",
+   "resource_id": "6792819149945967111",
+   "effect_id": "635139",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "播放界面",
+   "enum_name": "播放界面",
+   "resource_id": "7078880636584333838",
+   "effect_id": "1647944",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "擦拭开幕",
+   "enum_name": "擦拭开幕",
+   "resource_id": "6841459176510591496",
+   "effect_id": "773560",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "放大镜",
+   "enum_name": "放大镜",
+   "resource_id": "7051836120224502308",
+   "effect_id": "1520514",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "放映机",
+   "enum_name": "放映机",
+   "resource_id": "7067049946049942030",
+   "effect_id": "1576250",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "放映机卡顿",
+   "enum_name": "放映机卡顿",
+   "resource_id": "6706773499031081483",
+   "effect_id": "634775",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "放映机抖动",
+   "enum_name": "放映机抖动",
+   "resource_id": "6771320983065203213",
+   "effect_id": "634787",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "放映滚动",
+   "enum_name": "放映滚动",
+   "resource_id": "6970890075907297806",
+   "effect_id": "1155966",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "故障",
+   "enum_name": "故障",
+   "resource_id": "6707050322696606222",
+   "effect_id": "634797",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "故障 II",
+   "enum_name": "故障_II",
+   "resource_id": "6738265357825348103",
+   "effect_id": "634795",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "故障定格",
+   "enum_name": "故障定格",
+   "resource_id": "7223652101287580216",
+   "effect_id": "12383111",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "故障开幕",
+   "enum_name": "故障开幕",
+   "resource_id": "7338335435959046656",
+   "effect_id": "47063402",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "故障读条",
+   "enum_name": "故障读条",
+   "resource_id": "6912013942097187336",
+   "effect_id": "999316",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "故障震闪",
+   "enum_name": "故障震闪",
+   "resource_id": "7315262223213924873",
+   "effect_id": "35954280",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "散光弹动",
+   "enum_name": "散光弹动",
+   "resource_id": "7347985147662176807",
+   "effect_id": "52013378",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "散光闪烁",
+   "enum_name": "散光闪烁",
+   "resource_id": "7338348256226710016",
+   "effect_id": "47894032",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "数字矩阵",
+   "enum_name": "数字矩阵",
+   "resource_id": "7254547645903934010",
+   "effect_id": "17852330",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "数学公式",
+   "enum_name": "数学公式",
+   "resource_id": "7410350357768835594",
+   "effect_id": "81347687",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "文字闪动",
+   "enum_name": "文字闪动",
+   "resource_id": "6886710931150082573",
+   "effect_id": "949372",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "斑斓",
+   "enum_name": "斑斓",
+   "resource_id": "7072258619646939679",
+   "effect_id": "1607458",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "斜向模糊",
+   "enum_name": "斜向模糊",
+   "resource_id": "6871185301071467015",
+   "effect_id": "920936",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "斜线震动",
+   "enum_name": "斜线震动",
+   "resource_id": "7244511673409606201",
+   "effect_id": "15332069",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新年仙女棒",
+   "enum_name": "新年仙女棒",
+   "resource_id": "7321990419351343653",
+   "effect_id": "39297699",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新年倒数",
+   "enum_name": "新年倒数",
+   "resource_id": "6921952071247729165",
+   "effect_id": "1024106",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "新年兔气球",
+   "enum_name": "新年兔气球",
+   "resource_id": "7189956032095851063",
+   "effect_id": "8629763",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新年开幕",
+   "enum_name": "新年开幕",
+   "resource_id": "6911144014624330248",
+   "effect_id": "995666",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "新年快乐",
+   "enum_name": "新年快乐",
+   "resource_id": "6899747094840480269",
+   "effect_id": "972751",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "新年的一封信",
+   "enum_name": "新年的一封信",
+   "resource_id": "7460777723925893683",
+   "effect_id": "101601588",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新年礼花",
+   "enum_name": "新年礼花",
+   "resource_id": "7459729290070856229",
+   "effect_id": "101222490",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新年边框",
+   "enum_name": "新年边框",
+   "resource_id": "7460778303587095077",
+   "effect_id": "101601911",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新春唱片",
+   "enum_name": "新春唱片",
+   "resource_id": "7458223206294360626",
+   "effect_id": "100675597",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新春杂志",
+   "enum_name": "新春杂志",
+   "resource_id": "7189543383222719034",
+   "effect_id": "8573753",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "新春海报",
+   "enum_name": "新春海报",
+   "resource_id": "7462629172121178633",
+   "effect_id": "102355526",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "新春祝福",
+   "enum_name": "新春祝福",
+   "resource_id": "7189586707035984441",
+   "effect_id": "8578565",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "新春边框",
+   "enum_name": "新春边框",
+   "resource_id": "7462628644221882906",
+   "effect_id": "102355090",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "方形取景器",
+   "enum_name": "方形取景器",
+   "resource_id": "6706773499031097868",
+   "effect_id": "635099",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "方形开幕",
+   "enum_name": "方形开幕",
+   "resource_id": "6729055410835165708",
+   "effect_id": "634043",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "方形模糊",
+   "enum_name": "方形模糊",
+   "resource_id": "7384032238951731739",
+   "effect_id": "72505526",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "旋焦",
+   "enum_name": "旋焦",
+   "resource_id": "7224445669698703909",
+   "effect_id": "12505491",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "旋焦推镜",
+   "enum_name": "旋焦推镜",
+   "resource_id": "7351324357425107519",
+   "effect_id": "53786746",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "旋转变焦",
+   "enum_name": "旋转变焦",
+   "resource_id": "7311544501057622555",
+   "effect_id": "33928843",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "旋转回弹",
+   "enum_name": "旋转回弹",
+   "resource_id": "7343557174058029568",
+   "effect_id": "49499445",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "旋转圆球",
+   "enum_name": "旋转圆球",
+   "resource_id": "7382147305350107700",
+   "effect_id": "71888863",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "旋转抖动",
+   "enum_name": "旋转抖动",
+   "resource_id": "7324315025558999602",
+   "effect_id": "40324156",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "旋转抖动 II",
+   "enum_name": "旋转抖动_II",
+   "resource_id": "7347956961318539826",
+   "effect_id": "51995951",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "旋转方块",
+   "enum_name": "旋转方块",
+   "resource_id": "7041504567648850445",
+   "effect_id": "1482636",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "日式DV",
+   "enum_name": "日式DV",
+   "resource_id": "6965747262165094942",
+   "effect_id": "1146392",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "日文字幕",
+   "enum_name": "日文字幕",
+   "resource_id": "6858954575701873160",
+   "effect_id": "881783",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "日落灯",
+   "enum_name": "日落灯",
+   "resource_id": "6920147678248571406",
+   "effect_id": "1020046",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "日进斗金",
+   "enum_name": "日进斗金",
+   "resource_id": "7447044440868262426",
+   "effect_id": "96135794",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "时光碎片",
+   "enum_name": "时光碎片",
+   "resource_id": "6971332934288544286",
+   "effect_id": "1157058",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "时尚涂鸦",
+   "enum_name": "时尚涂鸦",
+   "resource_id": "7395106209155518987",
+   "effect_id": "76494544",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "时间停止",
+   "enum_name": "时间停止",
+   "resource_id": "6948722700286169631",
+   "effect_id": "1095262",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星光",
+   "enum_name": "星光",
+   "resource_id": "6717433583289504268",
+   "effect_id": "634117",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星光 II",
+   "enum_name": "星光_II",
+   "resource_id": "6715209934738297358",
+   "effect_id": "634113",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星光变焦",
+   "enum_name": "星光变焦",
+   "resource_id": "7400757039498007079",
+   "effect_id": "78259894",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "星光绽放",
+   "enum_name": "星光绽放",
+   "resource_id": "6760243564598268420",
+   "effect_id": "634195",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星光闪耀",
+   "enum_name": "星光闪耀",
+   "resource_id": "6967255188730024455",
+   "effect_id": "1146750",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星光闪闪",
+   "enum_name": "星光闪闪",
+   "resource_id": "6871055398107877902",
+   "effect_id": "920549",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星夜",
+   "enum_name": "星夜",
+   "resource_id": "7008149210159649294",
+   "effect_id": "1364164",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星星冲屏",
+   "enum_name": "星星冲屏",
+   "resource_id": "6769007480652435982",
+   "effect_id": "634193",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星星变焦",
+   "enum_name": "星星变焦",
+   "resource_id": "7169474672671592991",
+   "effect_id": "6661731",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "星星坠落",
+   "enum_name": "星星坠落",
+   "resource_id": "6977257384120947213",
+   "effect_id": "1171606",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星星彩绘",
+   "enum_name": "星星彩绘",
+   "resource_id": "7395533077130252863",
+   "effect_id": "76607736",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星星投影",
+   "enum_name": "星星投影",
+   "resource_id": "6826530141586330120",
+   "effect_id": "741906",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星星灯",
+   "enum_name": "星星灯",
+   "resource_id": "6903072502369489422",
+   "effect_id": "977478",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星星闪烁",
+   "enum_name": "星星闪烁",
+   "resource_id": "6778285088485413384",
+   "effect_id": "634215",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星星闪烁 II",
+   "enum_name": "星星闪烁_II",
+   "resource_id": "6834010357728547335",
+   "effect_id": "755806",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星星闪烁 III",
+   "enum_name": "星星闪烁_III",
+   "resource_id": "6871167583991632391",
+   "effect_id": "920916",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星月童话",
+   "enum_name": "星月童话",
+   "resource_id": "6967255330958873124",
+   "effect_id": "1146749",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星河",
+   "enum_name": "星河",
+   "resource_id": "6734498838410695175",
+   "effect_id": "634265",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星河 II",
+   "enum_name": "星河_II",
+   "resource_id": "7010648091049071135",
+   "effect_id": "1372810",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星火",
+   "enum_name": "星火",
+   "resource_id": "6715209198109463054",
+   "effect_id": "634103",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星火 II",
+   "enum_name": "星火_II",
+   "resource_id": "6907053209173365256",
+   "effect_id": "986477",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星火炸开",
+   "enum_name": "星火炸开",
+   "resource_id": "6808838081420988942",
+   "effect_id": "703243",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星移",
+   "enum_name": "星移",
+   "resource_id": "6778284619499311623",
+   "effect_id": "634267",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星空",
+   "enum_name": "星空",
+   "resource_id": "6734587005872640519",
+   "effect_id": "635035",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星辰",
+   "enum_name": "星辰",
+   "resource_id": "6761722814157296141",
+   "effect_id": "634271",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星辰 I",
+   "enum_name": "星辰_I",
+   "resource_id": "6946113717100614158",
+   "effect_id": "1087622",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星辰 II",
+   "enum_name": "星辰_II",
+   "resource_id": "6946453051368542727",
+   "effect_id": "1089758",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星辰 III",
+   "enum_name": "星辰_III",
+   "resource_id": "6948700154874565156",
+   "effect_id": "1094800",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "星雨",
+   "enum_name": "星雨",
+   "resource_id": "6766488666261950989",
+   "effect_id": "634187",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "春日樱花",
+   "enum_name": "春日樱花",
+   "resource_id": "6927185086685123086",
+   "effect_id": "1041304",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "春日边框",
+   "enum_name": "春日边框",
+   "resource_id": "6942800783737885198",
+   "effect_id": "1076064",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "晴天光线",
+   "enum_name": "晴天光线",
+   "resource_id": "6740540037563159047",
+   "effect_id": "635071",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗夜",
+   "enum_name": "暗夜",
+   "resource_id": "6886698114258833934",
+   "effect_id": "949350",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗夜归来",
+   "enum_name": "暗夜归来",
+   "resource_id": "7020715691355410951",
+   "effect_id": "1402690",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗夜彩虹",
+   "enum_name": "暗夜彩虹",
+   "resource_id": "6823658782090859022",
+   "effect_id": "720808",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗夜彩虹 II",
+   "enum_name": "暗夜彩虹_II",
+   "resource_id": "6824046488419570184",
+   "effect_id": "741832",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗夜彩虹III",
+   "enum_name": "暗夜彩虹III",
+   "resource_id": "6824047157369115150",
+   "effect_id": "741860",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗夜精灵",
+   "enum_name": "暗夜精灵",
+   "resource_id": "6888573576870367751",
+   "effect_id": "952536",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗夜蝙蝠",
+   "enum_name": "暗夜蝙蝠",
+   "resource_id": "7021786820153184775",
+   "effect_id": "1407954",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗角",
+   "enum_name": "暗角",
+   "resource_id": "6723086142658318860",
+   "effect_id": "634057",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗黑剪影",
+   "enum_name": "暗黑剪影",
+   "resource_id": "6886718600233619982",
+   "effect_id": "949388",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗黑噪点",
+   "enum_name": "暗黑噪点",
+   "resource_id": "7022896066559218183",
+   "effect_id": "1414024",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "暗黑蝙蝠",
+   "enum_name": "暗黑蝙蝠",
+   "resource_id": "6749064512390828548",
+   "effect_id": "634179",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "曝光",
+   "enum_name": "曝光",
+   "resource_id": "6992043513365926408",
+   "effect_id": "1207064",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "曝光变焦",
+   "enum_name": "曝光变焦",
+   "resource_id": "7259639809491079737",
+   "effect_id": "19104048",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "曝光扩散",
+   "enum_name": "曝光扩散",
+   "resource_id": "7340136879615906344",
+   "effect_id": "47990686",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "曝光降低",
+   "enum_name": "曝光降低",
+   "resource_id": "6765766949382132232",
+   "effect_id": "634659",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "曲线模糊",
+   "enum_name": "曲线模糊",
+   "resource_id": "7340622176065688098",
+   "effect_id": "48215352",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "月亮投影",
+   "enum_name": "月亮投影",
+   "resource_id": "6826529572536717837",
+   "effect_id": "741892",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "月亮闪闪",
+   "enum_name": "月亮闪闪",
+   "resource_id": "6876339287038628359",
+   "effect_id": "931823",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "月光闪闪",
+   "enum_name": "月光闪闪",
+   "resource_id": "6906802979861434887",
+   "effect_id": "986344",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "望远镜",
+   "enum_name": "望远镜",
+   "resource_id": "6834012604759806472",
+   "effect_id": "761578",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "未来主义",
+   "enum_name": "未来主义",
+   "resource_id": "6982870068069667365",
+   "effect_id": "1185624",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "杂志",
+   "enum_name": "杂志",
+   "resource_id": "6810945952451400200",
+   "effect_id": "703235",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "极速旋转",
+   "enum_name": "极速旋转",
+   "resource_id": "7343542497651462708",
+   "effect_id": "49487569",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "柔和辉光",
+   "enum_name": "柔和辉光",
+   "resource_id": "7249209626829263421",
+   "effect_id": "16279737",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "树影",
+   "enum_name": "树影",
+   "resource_id": "6815830852035940872",
+   "effect_id": "703215",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "树影 II",
+   "enum_name": "树影_II",
+   "resource_id": "6820591707617235464",
+   "effect_id": "719372",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "格纹纸质",
+   "enum_name": "格纹纸质",
+   "resource_id": "6815834305084789262",
+   "effect_id": "703223",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "格纹纸质 II",
+   "enum_name": "格纹纸质_II",
+   "resource_id": "6815834434726531597",
+   "effect_id": "703225",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "梦境",
+   "enum_name": "梦境",
+   "resource_id": "6841460732639318542",
+   "effect_id": "773088",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "梦境 II",
+   "enum_name": "梦境_II",
+   "resource_id": "6849235870130639368",
+   "effect_id": "788039",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "梦境 III",
+   "enum_name": "梦境_III",
+   "resource_id": "6843319622385537544",
+   "effect_id": "774964",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "梦境 IV",
+   "enum_name": "梦境_IV",
+   "resource_id": "6841460608248844813",
+   "effect_id": "773086",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "梦幻辉光",
+   "enum_name": "梦幻辉光",
+   "resource_id": "7355386179308491300",
+   "effect_id": "56065875",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "梦幻雪花",
+   "enum_name": "梦幻雪花",
+   "resource_id": "6894208129534267912",
+   "effect_id": "961480",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "梦蝶",
+   "enum_name": "梦蝶",
+   "resource_id": "6998050316528652831",
+   "effect_id": "1406766",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "梦魇",
+   "enum_name": "梦魇",
+   "resource_id": "7024080087163081229",
+   "effect_id": "1419974",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "梵高背景",
+   "enum_name": "梵高背景",
+   "resource_id": "6967354298275467807",
+   "effect_id": "1147066",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "模拟拍照",
+   "enum_name": "模拟拍照",
+   "resource_id": "7349154734537708084",
+   "effect_id": "53350183",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "模糊",
+   "enum_name": "模糊",
+   "resource_id": "6739752823140913675",
+   "effect_id": "634025",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "模糊开幕",
+   "enum_name": "模糊开幕",
+   "resource_id": "6758752103092457991",
+   "effect_id": "634071",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "模糊星光",
+   "enum_name": "模糊星光",
+   "resource_id": "6771299961171612174",
+   "effect_id": "634255",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "模糊星光 II",
+   "enum_name": "模糊星光_II",
+   "resource_id": "6806254134619017741",
+   "effect_id": "703247",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "模糊闭幕",
+   "enum_name": "模糊闭幕",
+   "resource_id": "6821460725517521416",
+   "effect_id": "717394",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "横向闪光",
+   "enum_name": "横向闪光",
+   "resource_id": "7242555690965799483",
+   "effect_id": "14965785",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "横向闭幕",
+   "enum_name": "横向闭幕",
+   "resource_id": "6876339694825640455",
+   "effect_id": "931822",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "横条开幕",
+   "enum_name": "横条开幕",
+   "resource_id": "7381442168759521792",
+   "effect_id": "71626094",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "横纹故障",
+   "enum_name": "横纹故障",
+   "resource_id": "6806254428358709767",
+   "effect_id": "703269",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "横纹故障 II",
+   "enum_name": "横纹故障_II",
+   "resource_id": "6815093228216259079",
+   "effect_id": "703267",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "樱花朵朵",
+   "enum_name": "樱花朵朵",
+   "resource_id": "6940448547137393159",
+   "effect_id": "1069014",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "樱花飘落",
+   "enum_name": "樱花飘落",
+   "resource_id": "7207718227382637113",
+   "effect_id": "10348463",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "橘色负片",
+   "enum_name": "橘色负片",
+   "resource_id": "6914995976608420365",
+   "effect_id": "1005839",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "欧根纱",
+   "enum_name": "欧根纱",
+   "resource_id": "7273334324106105403",
+   "effect_id": "21803568",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "欧根纱II",
+   "enum_name": "欧根纱II",
+   "resource_id": "7366882927801537024",
+   "effect_id": "62749085",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "毛刺",
+   "enum_name": "毛刺",
+   "resource_id": "6709706457543086605",
+   "effect_id": "634711",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "毛玻璃",
+   "enum_name": "毛玻璃",
+   "resource_id": "7031846864198570532",
+   "effect_id": "1445528",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "气球满屏",
+   "enum_name": "气球满屏",
+   "resource_id": "7449596462649840155",
+   "effect_id": "97260689",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "气球花花",
+   "enum_name": "气球花花",
+   "resource_id": "7231385092193522235",
+   "effect_id": "13400477",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "氛围边框",
+   "enum_name": "氛围边框",
+   "resource_id": "7308944810646180379",
+   "effect_id": "32599175",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "水光影",
+   "enum_name": "水光影",
+   "resource_id": "7122736441053942285",
+   "effect_id": "3687389",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "水墨晕染",
+   "enum_name": "水墨晕染",
+   "resource_id": "6746486938137530884",
+   "effect_id": "634101",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "水彩晕染",
+   "enum_name": "水彩晕染",
+   "resource_id": "6733378866686988803",
+   "effect_id": "634099",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "水波倒影",
+   "enum_name": "水波倒影",
+   "resource_id": "7313842878847914547",
+   "effect_id": "35129784",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "水波模糊",
+   "enum_name": "水波模糊",
+   "resource_id": "7047088638932292127",
+   "effect_id": "1499278",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "水波泛起",
+   "enum_name": "水波泛起",
+   "resource_id": "7250433374882370103",
+   "effect_id": "16641371",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "水波流动",
+   "enum_name": "水波流动",
+   "resource_id": "7140273505630687780",
+   "effect_id": "4458607",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "水波纹",
+   "enum_name": "水波纹",
+   "resource_id": "6940173521905521159",
+   "effect_id": "1068390",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "水波纹投影",
+   "enum_name": "水波纹投影",
+   "resource_id": "6847018706887774727",
+   "effect_id": "783644",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "水滴扩散",
+   "enum_name": "水滴扩散",
+   "resource_id": "7221508316852130362",
+   "effect_id": "12112703",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "水滴模糊",
+   "enum_name": "水滴模糊",
+   "resource_id": "6911935918433636871",
+   "effect_id": "998722",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "水滴滚动",
+   "enum_name": "水滴滚动",
+   "resource_id": "6863328348920091144",
+   "effect_id": "892170",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "油画模糊",
+   "enum_name": "油画模糊",
+   "resource_id": "7232232188278739493",
+   "effect_id": "13537551",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "油画泼墨",
+   "enum_name": "油画泼墨",
+   "resource_id": "7398059491545059876",
+   "effect_id": "77243667",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "油画纹理",
+   "enum_name": "油画纹理",
+   "resource_id": "6808442362314887693",
+   "effect_id": "645833",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "油纸伞",
+   "enum_name": "油纸伞",
+   "resource_id": "7460777943397044745",
+   "effect_id": "101601695",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "法式暖调",
+   "enum_name": "法式暖调",
+   "resource_id": "7090546987170271780",
+   "effect_id": "1747384",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "法式涂鸦",
+   "enum_name": "法式涂鸦",
+   "resource_id": "7253039682877919803",
+   "effect_id": "17395354",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "泛光扫描",
+   "enum_name": "泛光扫描",
+   "resource_id": "7134989289498087967",
+   "effect_id": "4217252",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "泛光爆闪",
+   "enum_name": "泛光爆闪",
+   "resource_id": "7254484266996732476",
+   "effect_id": "17821188",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "泛光闪动",
+   "enum_name": "泛光闪动",
+   "resource_id": "7236298986993226301",
+   "effect_id": "14080033",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "泡泡",
+   "enum_name": "泡泡",
+   "resource_id": "6806254230614053383",
+   "effect_id": "703241",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "泡泡光斑",
+   "enum_name": "泡泡光斑",
+   "resource_id": "7320155012036825610",
+   "effect_id": "38547267",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "泡泡冲屏",
+   "enum_name": "泡泡冲屏",
+   "resource_id": "7373963046693114387",
+   "effect_id": "67466796",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "泡泡变焦",
+   "enum_name": "泡泡变焦",
+   "resource_id": "7133105682881974821",
+   "effect_id": "4118383",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "波动清晰",
+   "enum_name": "波动清晰",
+   "resource_id": "7340620060362281512",
+   "effect_id": "48213992",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "波浪",
+   "enum_name": "波浪",
+   "resource_id": "7159183282632921631",
+   "effect_id": "5574521",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "波浪丝印",
+   "enum_name": "波浪丝印",
+   "resource_id": "7146406661249307150",
+   "effect_id": "4880117",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "波点彩绘",
+   "enum_name": "波点彩绘",
+   "resource_id": "7398099732884623908",
+   "effect_id": "77269362",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "波纹扭曲",
+   "enum_name": "波纹扭曲",
+   "resource_id": "7368745372081984035",
+   "effect_id": "63865672",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "波纹色差",
+   "enum_name": "波纹色差",
+   "resource_id": "6709347834690277892",
+   "effect_id": "634285",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "波纹闪动",
+   "enum_name": "波纹闪动",
+   "resource_id": "7332415663106953769",
+   "effect_id": "44222768",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "流体冲屏",
+   "enum_name": "流体冲屏",
+   "resource_id": "7221730308251456037",
+   "effect_id": "12130415",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "流体荡开",
+   "enum_name": "流体荡开",
+   "resource_id": "7322018576125137417",
+   "effect_id": "39315461",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "流光碎闪",
+   "enum_name": "流光碎闪",
+   "resource_id": "7444520354703217178",
+   "effect_id": "95069546",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "流动烟雾",
+   "enum_name": "流动烟雾",
+   "resource_id": "7257495407712801317",
+   "effect_id": "18648774",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "流星雨",
+   "enum_name": "流星雨",
+   "resource_id": "6974750495415996936",
+   "effect_id": "1164794",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "浓雾",
+   "enum_name": "浓雾",
+   "resource_id": "6751566830206194190",
+   "effect_id": "635047",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "浪漫氛围",
+   "enum_name": "浪漫氛围",
+   "resource_id": "6790533020215415304",
+   "effect_id": "634253",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "浪漫氛围 II",
+   "enum_name": "浪漫氛围_II",
+   "resource_id": "6814667933684339207",
+   "effect_id": "705081",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "海报描边",
+   "enum_name": "海报描边",
+   "resource_id": "7133104392231719431",
+   "effect_id": "4118241",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "海鸥DC",
+   "enum_name": "海鸥DC",
+   "resource_id": "7051853636548170271",
+   "effect_id": "1520896",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "涂鸦切割边框",
+   "enum_name": "涂鸦切割边框",
+   "resource_id": "6969850948969566756",
+   "effect_id": "1153998",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "涂鸦抽帧",
+   "enum_name": "涂鸦抽帧",
+   "resource_id": "7433322731896050212",
+   "effect_id": "88922989",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "涂鸦拍立得",
+   "enum_name": "涂鸦拍立得",
+   "resource_id": "7407715616225759807",
+   "effect_id": "80566411",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "液态分离",
+   "enum_name": "液态分离",
+   "resource_id": "7241096748184113701",
+   "effect_id": "14742833",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "淡彩边框",
+   "enum_name": "淡彩边框",
+   "resource_id": "6753512270598246925",
+   "effect_id": "635117",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "清新绿格子",
+   "enum_name": "清新绿格子",
+   "resource_id": "6966132680211567135",
+   "effect_id": "1141780",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "渐显开幕",
+   "enum_name": "渐显开幕",
+   "resource_id": "6722343568188379661",
+   "effect_id": "634041",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "渐渐放大",
+   "enum_name": "渐渐放大",
+   "resource_id": "6730912024596845063",
+   "effect_id": "634067",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "渐隐闭幕",
+   "enum_name": "渐隐闭幕",
+   "resource_id": "6723050814006366734",
+   "effect_id": "634039",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "温柔细闪",
+   "enum_name": "温柔细闪",
+   "resource_id": "6995497812221760030",
+   "effect_id": "1220300",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "游戏界面",
+   "enum_name": "游戏界面",
+   "resource_id": "6983877697524994567",
+   "effect_id": "1187140",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "滑动打开",
+   "enum_name": "滑动打开",
+   "resource_id": "7462679471246545459",
+   "effect_id": "102385218",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "滑动载入",
+   "enum_name": "滑动载入",
+   "resource_id": "7442210447844971017",
+   "effect_id": "93990334",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "满屏问号",
+   "enum_name": "满屏问号",
+   "resource_id": "6950902993294201358",
+   "effect_id": "1101078",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "漂浮爱心",
+   "enum_name": "漂浮爱心",
+   "resource_id": "7306769922535723558",
+   "effect_id": "31585739",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "漏光噪点",
+   "enum_name": "漏光噪点",
+   "resource_id": "6810944598874001934",
+   "effect_id": "703229",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "漏光闪烁",
+   "enum_name": "漏光闪烁",
+   "resource_id": "7413730211969110537",
+   "effect_id": "82396172",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "漫画负片",
+   "enum_name": "漫画负片",
+   "resource_id": "7435897594070438451",
+   "effect_id": "89895358",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "潮流涂鸦",
+   "enum_name": "潮流涂鸦",
+   "resource_id": "7350240257914180135",
+   "effect_id": "53198933",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "瀑布开幕",
+   "enum_name": "瀑布开幕",
+   "resource_id": "7351689682138174006",
+   "effect_id": "54008092",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "瀑布烟花",
+   "enum_name": "瀑布烟花",
+   "resource_id": "7462213415688213001",
+   "effect_id": "102169716",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "火光",
+   "enum_name": "火光",
+   "resource_id": "6748623656181568011",
+   "effect_id": "634167",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "火光刷过",
+   "enum_name": "火光刷过",
+   "resource_id": "6803160938603090440",
+   "effect_id": "705085",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "火光包围",
+   "enum_name": "火光包围",
+   "resource_id": "6803162714148442632",
+   "effect_id": "705033",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "火光翻滚",
+   "enum_name": "火光翻滚",
+   "resource_id": "6809889314860700173",
+   "effect_id": "703263",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "火光蔓延",
+   "enum_name": "火光蔓延",
+   "resource_id": "6803162375148016135",
+   "effect_id": "703265",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "灵异幻觉",
+   "enum_name": "灵异幻觉",
+   "resource_id": "7441568585081688585",
+   "effect_id": "93705701",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "灵魂出窍",
+   "enum_name": "灵魂出窍",
+   "resource_id": "6706773500784284172",
+   "effect_id": "634709",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "灵魂出窍 II",
+   "enum_name": "灵魂出窍_II",
+   "resource_id": "7299377358283215398",
+   "effect_id": "28934274",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "灿灿金币",
+   "enum_name": "灿灿金币",
+   "resource_id": "7304546673215148595",
+   "effect_id": "30737307",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "灿金彩带",
+   "enum_name": "灿金彩带",
+   "resource_id": "7308706488686481947",
+   "effect_id": "33271125",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "炫光变焦",
+   "enum_name": "炫光变焦",
+   "resource_id": "7002109122350944781",
+   "effect_id": "1237470",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "炫光扫描",
+   "enum_name": "炫光扫描",
+   "resource_id": "7367314177741820435",
+   "effect_id": "63023070",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "炫彩",
+   "enum_name": "炫彩",
+   "resource_id": "6732693992225378828",
+   "effect_id": "634091",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "炫彩 II",
+   "enum_name": "炫彩_II",
+   "resource_id": "6933131104274616840",
+   "effect_id": "1145374",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "炸蛇烟花",
+   "enum_name": "炸蛇烟花",
+   "resource_id": "7458204947906040370",
+   "effect_id": "100663283",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟花",
+   "enum_name": "烟花",
+   "resource_id": "6782461740274684424",
+   "effect_id": "635073",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟花 II",
+   "enum_name": "烟花_II",
+   "resource_id": "7010666068997837342",
+   "effect_id": "1373018",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟花 III",
+   "enum_name": "烟花_III",
+   "resource_id": "7052201781241057805",
+   "effect_id": "1522424",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟花2024",
+   "enum_name": "烟花2024",
+   "resource_id": "7308706250731033097",
+   "effect_id": "36744068",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟花2025",
+   "enum_name": "烟花2025",
+   "resource_id": "7446764449010029066",
+   "effect_id": "96021458",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟花孔明灯",
+   "enum_name": "烟花孔明灯",
+   "resource_id": "7460733084413989426",
+   "effect_id": "101569174",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟花字",
+   "enum_name": "烟花字",
+   "resource_id": "7461841371700138505",
+   "effect_id": "101960315",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟雾",
+   "enum_name": "烟雾",
+   "resource_id": "6733145063997575694",
+   "effect_id": "634145",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "烟雾炸开",
+   "enum_name": "烟雾炸开",
+   "resource_id": "6804317747351130638",
+   "effect_id": "703261",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "热恋",
+   "enum_name": "热恋",
+   "resource_id": "7195020880018149944",
+   "effect_id": "9062069",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "爆元宝",
+   "enum_name": "爆元宝",
+   "resource_id": "7460732612668035634",
+   "effect_id": "101569519",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "爆炸",
+   "enum_name": "爆炸",
+   "resource_id": "6740540228194275844",
+   "effect_id": "635067",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爆闪锐化",
+   "enum_name": "爆闪锐化",
+   "resource_id": "7222907722486780472",
+   "effect_id": "12284805",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心Kira",
+   "enum_name": "爱心Kira",
+   "resource_id": "6896058666357625351",
+   "effect_id": "965696",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心bling",
+   "enum_name": "爱心bling",
+   "resource_id": "6709706255105004045",
+   "effect_id": "634133",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心下雪",
+   "enum_name": "爱心下雪",
+   "resource_id": "7434055685559554569",
+   "effect_id": "89190638",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心光斑",
+   "enum_name": "爱心光斑",
+   "resource_id": "6709706178340852236",
+   "effect_id": "634135",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心光斑 II",
+   "enum_name": "爱心光斑_II",
+   "resource_id": "6791647108974776839",
+   "effect_id": "634261",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心光波",
+   "enum_name": "爱心光波",
+   "resource_id": "6746014633942848007",
+   "effect_id": "634191",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心啵啵",
+   "enum_name": "爱心啵啵",
+   "resource_id": "6924869659476890125",
+   "effect_id": "1031295",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心射线",
+   "enum_name": "爱心射线",
+   "resource_id": "6805099653730669070",
+   "effect_id": "703257",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心扫光",
+   "enum_name": "爱心扫光",
+   "resource_id": "7322345920962499123",
+   "effect_id": "39420273",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心投影",
+   "enum_name": "爱心投影",
+   "resource_id": "6828020234876621325",
+   "effect_id": "741958",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心方块",
+   "enum_name": "爱心方块",
+   "resource_id": "7041103714647544334",
+   "effect_id": "1480898",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心暗角",
+   "enum_name": "爱心暗角",
+   "resource_id": "6925342127807271431",
+   "effect_id": "1033842",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心气泡",
+   "enum_name": "爱心气泡",
+   "resource_id": "6792405144655893005",
+   "effect_id": "634235",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心气球",
+   "enum_name": "爱心气球",
+   "resource_id": "7268210584707928634",
+   "effect_id": "20875808",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心泡泡",
+   "enum_name": "爱心泡泡",
+   "resource_id": "6886709503136371207",
+   "effect_id": "949386",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心烟花Ⅱ",
+   "enum_name": "爱心烟花II",
+   "resource_id": "7451813291430515210",
+   "effect_id": "98156320",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心爆炸",
+   "enum_name": "爱心爆炸",
+   "resource_id": "6855563744123032071",
+   "effect_id": "824444",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心缤纷",
+   "enum_name": "爱心缤纷",
+   "resource_id": "6790534436153725448",
+   "effect_id": "634259",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心缤纷 II",
+   "enum_name": "爱心缤纷_II",
+   "resource_id": "6792092999468716558",
+   "effect_id": "634257",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心跳动",
+   "enum_name": "爱心跳动",
+   "resource_id": "6790547496394297863",
+   "effect_id": "634275",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心跳动 II",
+   "enum_name": "爱心跳动_II",
+   "resource_id": "6858138763290219021",
+   "effect_id": "875970",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心软糖",
+   "enum_name": "爱心软糖",
+   "resource_id": "7331625316885991970",
+   "effect_id": "43774786",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心边框",
+   "enum_name": "爱心边框",
+   "resource_id": "7065927898833621511",
+   "effect_id": "1572505",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "爱心闪烁",
+   "enum_name": "爱心闪烁",
+   "resource_id": "6792109800135070222",
+   "effect_id": "634231",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "牛皮纸关闭",
+   "enum_name": "牛皮纸关闭",
+   "resource_id": "6966139059194303013",
+   "effect_id": "1140082",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "牛皮纸打开",
+   "enum_name": "牛皮纸打开",
+   "resource_id": "6966136913010889223",
+   "effect_id": "1140078",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "牛皮纸边框 I",
+   "enum_name": "牛皮纸边框_I",
+   "resource_id": "6966139444382405134",
+   "effect_id": "1140086",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "牛皮纸边框 II",
+   "enum_name": "牛皮纸边框_II",
+   "resource_id": "6966139579912950286",
+   "effect_id": "1140085",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "猫眼迎财",
+   "enum_name": "猫眼迎财",
+   "resource_id": "7462694218327134758",
+   "effect_id": "102389141",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "玫瑰冲屏",
+   "enum_name": "玫瑰冲屏",
+   "resource_id": "7463437625777459721",
+   "effect_id": "102609449",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "玫瑰花瓣",
+   "enum_name": "玫瑰花瓣",
+   "resource_id": "6734619627051028996",
+   "effect_id": "635051",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "玻璃破碎",
+   "enum_name": "玻璃破碎",
+   "resource_id": "6912015453892121102",
+   "effect_id": "999326",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "珠光Kira",
+   "enum_name": "珠光Kira",
+   "resource_id": "7267917946733728314",
+   "effect_id": "20820466",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "珠光碎闪",
+   "enum_name": "珠光碎闪",
+   "resource_id": "7265695554640810533",
+   "effect_id": "20405527",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "琉璃拖影",
+   "enum_name": "琉璃拖影",
+   "resource_id": "7306400287323853349",
+   "effect_id": "31428923",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "甜心投影",
+   "enum_name": "甜心投影",
+   "resource_id": "7058961500060258847",
+   "effect_id": "1552216",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "生日快乐",
+   "enum_name": "生日快乐",
+   "resource_id": "6899747371593241096",
+   "effect_id": "972748",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "电光包围",
+   "enum_name": "电光包围",
+   "resource_id": "6809889225144537613",
+   "effect_id": "703259",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "电光描边",
+   "enum_name": "电光描边",
+   "resource_id": "7106762731960668703",
+   "effect_id": "2721906",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电光波动",
+   "enum_name": "电光波动",
+   "resource_id": "7301674026173207066",
+   "effect_id": "29755128",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电光漩涡",
+   "enum_name": "电光漩涡",
+   "resource_id": "6797341815377760782",
+   "effect_id": "634975",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "电光爆闪",
+   "enum_name": "电光爆闪",
+   "resource_id": "7306471467397419547",
+   "effect_id": "31478585",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电光爆闪 II",
+   "enum_name": "电光爆闪_II",
+   "resource_id": "7349150013441708559",
+   "effect_id": "52650215",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电光爱心",
+   "enum_name": "电光爱心",
+   "resource_id": "7106779118867321357",
+   "effect_id": "2724410",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "电子屏",
+   "enum_name": "电子屏",
+   "resource_id": "6847692508449739278",
+   "effect_id": "785074",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影刮花",
+   "enum_name": "电影刮花",
+   "resource_id": "6722366799003783692",
+   "effect_id": "634789",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影感",
+   "enum_name": "电影感",
+   "resource_id": "6719333680713568771",
+   "effect_id": "634029",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "电影感画幅",
+   "enum_name": "电影感画幅",
+   "resource_id": "6746135410218373646",
+   "effect_id": "634083",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "电脑桌面",
+   "enum_name": "电脑桌面",
+   "resource_id": "7026619341839798820",
+   "effect_id": "1482288",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "电视关机",
+   "enum_name": "电视关机",
+   "resource_id": "6719656840646365707",
+   "effect_id": "634805",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "电视开机",
+   "enum_name": "电视开机",
+   "resource_id": "6719661856434164237",
+   "effect_id": "634807",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "电视彩虹屏",
+   "enum_name": "电视彩虹屏",
+   "resource_id": "6852503085672043021",
+   "effect_id": "815546",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "电视纹理",
+   "enum_name": "电视纹理",
+   "resource_id": "6763933311933878791",
+   "effect_id": "634803",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "电音故障",
+   "enum_name": "电音故障",
+   "resource_id": "7246745900473651773",
+   "effect_id": "15772327",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "画展边框",
+   "enum_name": "画展边框",
+   "resource_id": "6839527903424680456",
+   "effect_id": "768176",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "画质清晰",
+   "enum_name": "画质清晰",
+   "resource_id": "7348707427165934107",
+   "effect_id": "52400085",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "白噪点边框",
+   "enum_name": "白噪点边框",
+   "resource_id": "6970599572976439839",
+   "effect_id": "1155426",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "白胶边框",
+   "enum_name": "白胶边框",
+   "resource_id": "6865979592264389127",
+   "effect_id": "898956",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "白色描边",
+   "enum_name": "白色描边",
+   "resource_id": "6953169122649707045",
+   "effect_id": "1107244",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "白色渐显",
+   "enum_name": "白色渐显",
+   "resource_id": "6723790385069429262",
+   "effect_id": "634037",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "白色爱心",
+   "enum_name": "白色爱心",
+   "resource_id": "6868556923503907342",
+   "effect_id": "904792",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "白色线框",
+   "enum_name": "白色线框",
+   "resource_id": "6753512551536923149",
+   "effect_id": "635109",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "白色边框",
+   "enum_name": "白色边框",
+   "resource_id": "6974602583411266079",
+   "effect_id": "1164159",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "白鸽",
+   "enum_name": "白鸽",
+   "resource_id": "7382490757770252827",
+   "effect_id": "71992424",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "百叶窗",
+   "enum_name": "百叶窗",
+   "resource_id": "6823654892872143367",
+   "effect_id": "719380",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "百叶窗 II",
+   "enum_name": "百叶窗_II",
+   "resource_id": "6823656768334205454",
+   "effect_id": "719404",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "监控",
+   "enum_name": "监控",
+   "resource_id": "6773542922030682632",
+   "effect_id": "634941",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "盗梦空间",
+   "enum_name": "盗梦空间",
+   "resource_id": "7024053604596060680",
+   "effect_id": "1419276",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "盛世美颜",
+   "enum_name": "盛世美颜",
+   "resource_id": "6860757421283873293",
+   "effect_id": "886130",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "相机抓拍",
+   "enum_name": "相机抓拍",
+   "resource_id": "7439935845156524583",
+   "effect_id": "92805703",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "相机网格",
+   "enum_name": "相机网格",
+   "resource_id": "6725730715138265612",
+   "effect_id": "634051",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "相片定格",
+   "enum_name": "相片定格",
+   "resource_id": "7265526511220822586",
+   "effect_id": "20350863",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "相纸",
+   "enum_name": "相纸",
+   "resource_id": "6713856991086776835",
+   "effect_id": "635093",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "真爱至上",
+   "enum_name": "真爱至上",
+   "resource_id": "7442582812139459110",
+   "effect_id": "94166372",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "瞬间模糊",
+   "enum_name": "瞬间模糊",
+   "resource_id": "6903409009210954253",
+   "effect_id": "979300",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "矩形闪白",
+   "enum_name": "矩形闪白",
+   "resource_id": "7434412782289703450",
+   "effect_id": "89308030",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "矩阵频闪",
+   "enum_name": "矩阵频闪",
+   "resource_id": "7306346511367934491",
+   "effect_id": "31403673",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "破冰",
+   "enum_name": "破冰",
+   "resource_id": "7047049192832766477",
+   "effect_id": "1499079",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "碎闪描边",
+   "enum_name": "碎闪描边",
+   "resource_id": "7130585329609740814",
+   "effect_id": "4007289",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "磁带DV",
+   "enum_name": "磁带DV",
+   "resource_id": "7101987162526061070",
+   "effect_id": "2211756",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "磨砂水晶",
+   "enum_name": "磨砂水晶",
+   "resource_id": "7090380952605561381",
+   "effect_id": "1729610",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "磨砂纹理",
+   "enum_name": "磨砂纹理",
+   "resource_id": "6732693826135134734",
+   "effect_id": "634027",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "祝福环绕",
+   "enum_name": "祝福环绕",
+   "resource_id": "7324617866056045106",
+   "effect_id": "40453164",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "神龙纳福",
+   "enum_name": "神龙纳福",
+   "resource_id": "7326853354615738889",
+   "effect_id": "41485429",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "福气满满",
+   "enum_name": "福气满满",
+   "resource_id": "6922029632040473095",
+   "effect_id": "1024408",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "秋日暖阳",
+   "enum_name": "秋日暖阳",
+   "resource_id": "7156868464894808583",
+   "effect_id": "5408805",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "秋日暖黄",
+   "enum_name": "秋日暖黄",
+   "resource_id": "7005090271696261640",
+   "effect_id": "1352364",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "移轴模糊",
+   "enum_name": "移轴模糊",
+   "resource_id": "7246784641384845861",
+   "effect_id": "15780929",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "空灵",
+   "enum_name": "空灵",
+   "resource_id": "7021096050899292680",
+   "effect_id": "1404120",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "窗格",
+   "enum_name": "窗格",
+   "resource_id": "6719656757175521800",
+   "effect_id": "634781",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "窗格光",
+   "enum_name": "窗格光",
+   "resource_id": "6823659309428118030",
+   "effect_id": "719378",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "竖向开幕",
+   "enum_name": "竖向开幕",
+   "resource_id": "7384009190836015654",
+   "effect_id": "72501890",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "竖向闪光",
+   "enum_name": "竖向闪光",
+   "resource_id": "7212938795702817338",
+   "effect_id": "10976911",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "竖线屏闪",
+   "enum_name": "竖线屏闪",
+   "resource_id": "7304258446658900489",
+   "effect_id": "30666842",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "竖闪模糊",
+   "enum_name": "竖闪模糊",
+   "resource_id": "7291135061494075960",
+   "effect_id": "26216108",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "童趣闪电",
+   "enum_name": "童趣闪电",
+   "resource_id": "7432192373163037222",
+   "effect_id": "88507650",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "简约边框",
+   "enum_name": "简约边框",
+   "resource_id": "7039329234170417701",
+   "effect_id": "1475188",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "箭头放大镜",
+   "enum_name": "箭头放大镜",
+   "resource_id": "7067461440960991752",
+   "effect_id": "1579942",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "粉红老电视",
+   "enum_name": "粉红老电视",
+   "resource_id": "6839596824936845838",
+   "effect_id": "770876",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "粉红芭比边框",
+   "enum_name": "粉红芭比边框",
+   "resource_id": "6986591867999621668",
+   "effect_id": "1193772",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "粉色闪粉",
+   "enum_name": "粉色闪粉",
+   "resource_id": "6858953149974057486",
+   "effect_id": "881784",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "粉雪",
+   "enum_name": "粉雪",
+   "resource_id": "7298283919944716827",
+   "effect_id": "28549704",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "粉黄渐变",
+   "enum_name": "粉黄渐变",
+   "resource_id": "7008413208721494559",
+   "effect_id": "1365502",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "粒子放射",
+   "enum_name": "粒子放射",
+   "resource_id": "7217716815407878693",
+   "effect_id": "11587497",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "精灵闪粉",
+   "enum_name": "精灵闪粉",
+   "resource_id": "6967274435963261476",
+   "effect_id": "1146790",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "精细锐化",
+   "enum_name": "精细锐化",
+   "resource_id": "7250368600911909413",
+   "effect_id": "16609879",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "精致辉光",
+   "enum_name": "精致辉光",
+   "resource_id": "7368344527494451712",
+   "effect_id": "63611181",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "糖果纸",
+   "enum_name": "糖果纸",
+   "resource_id": "6782100631638249998",
+   "effect_id": "634217",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "紫光夜",
+   "enum_name": "紫光夜",
+   "resource_id": "7311995150962528778",
+   "effect_id": "34184103",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "紫色波纹",
+   "enum_name": "紫色波纹",
+   "resource_id": "6987321998036701704",
+   "effect_id": "1195758",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "紫色负片",
+   "enum_name": "紫色负片",
+   "resource_id": "6915313694884762125",
+   "effect_id": "1007834",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "紫雾",
+   "enum_name": "紫雾",
+   "resource_id": "6886335679681270279",
+   "effect_id": "948716",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "繁星点点",
+   "enum_name": "繁星点点",
+   "resource_id": "6839577027939406344",
+   "effect_id": "768166",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "繁花棱镜II",
+   "enum_name": "繁花棱镜II",
+   "resource_id": "7269749564658160184",
+   "effect_id": "21150170",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "红包来了",
+   "enum_name": "红包来了",
+   "resource_id": "7320154851793441307",
+   "effect_id": "39289351",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "红包转转",
+   "enum_name": "红包转转",
+   "resource_id": "7462628759770763826",
+   "effect_id": "102355143",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "红晕",
+   "enum_name": "红晕",
+   "resource_id": "7011032152380805640",
+   "effect_id": "1373928",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "红蓝魔",
+   "enum_name": "红蓝魔",
+   "resource_id": "7122384870294163975",
+   "effect_id": "3675609",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "红边模糊",
+   "enum_name": "红边模糊",
+   "resource_id": "7130591331700707876",
+   "effect_id": "4007601",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "纵向开幕",
+   "enum_name": "纵向开幕",
+   "resource_id": "6876338988437737997",
+   "effect_id": "931824",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "纵向模糊",
+   "enum_name": "纵向模糊",
+   "resource_id": "6716684911840858628",
+   "effect_id": "634137",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "纵向跳动",
+   "enum_name": "纵向跳动",
+   "resource_id": "7190200556692967995",
+   "effect_id": "8626971",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "纸膜边框 I",
+   "enum_name": "纸膜边框_I",
+   "resource_id": "6981464043542286879",
+   "effect_id": "1181888",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "纸膜边框 II",
+   "enum_name": "纸膜边框_II",
+   "resource_id": "6981464169736311327",
+   "effect_id": "1181886",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "纸质抽帧",
+   "enum_name": "纸质抽帧",
+   "resource_id": "7416333380603613737",
+   "effect_id": "83272772",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "纸质撕边",
+   "enum_name": "纸质撕边",
+   "resource_id": "6843686214025875981",
+   "effect_id": "784032",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "纸质边框",
+   "enum_name": "纸质边框",
+   "resource_id": "6844765419853582856",
+   "effect_id": "780656",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "纸质边框 II",
+   "enum_name": "纸质边框_II",
+   "resource_id": "6844832937272152589",
+   "effect_id": "780658",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "纸醉金迷",
+   "enum_name": "纸醉金迷",
+   "resource_id": "7050402737174876702",
+   "effect_id": "1511534",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "线光变速",
+   "enum_name": "线光变速",
+   "resource_id": "7367628113062138377",
+   "effect_id": "63209940",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "细闪",
+   "enum_name": "细闪",
+   "resource_id": "6847773569435308558",
+   "effect_id": "785536",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "细闪 II",
+   "enum_name": "细闪_II",
+   "resource_id": "6893002658420888078",
+   "effect_id": "959412",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "细闪 III",
+   "enum_name": "细闪_III",
+   "resource_id": "6963598424113418783",
+   "effect_id": "1134290",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "绚丽光斑",
+   "enum_name": "绚丽光斑",
+   "resource_id": "7445196904868090419",
+   "effect_id": "95331639",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "缤纷",
+   "enum_name": "缤纷",
+   "resource_id": "7072268839303516709",
+   "effect_id": "1607634",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "缤纷烟花",
+   "enum_name": "缤纷烟花",
+   "resource_id": "7314928469819789850",
+   "effect_id": "35751784",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "网点丝印",
+   "enum_name": "网点丝印",
+   "resource_id": "7146404902971904548",
+   "effect_id": "4879935",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "美式",
+   "enum_name": "美式",
+   "resource_id": "6849214832856535560",
+   "effect_id": "787752",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "美式 II",
+   "enum_name": "美式_II",
+   "resource_id": "6843320153900323335",
+   "effect_id": "774972",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "美式 III",
+   "enum_name": "美式_III",
+   "resource_id": "6843319785522991623",
+   "effect_id": "774968",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "美式 IV",
+   "enum_name": "美式_IV",
+   "resource_id": "6850006476472193543",
+   "effect_id": "812078",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "美式 V",
+   "enum_name": "美式_V",
+   "resource_id": "6849225862588404237",
+   "effect_id": "787968",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "美漫",
+   "enum_name": "美漫",
+   "resource_id": "6981339244547543560",
+   "effect_id": "1181360",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "群蝶飞舞",
+   "enum_name": "群蝶飞舞",
+   "resource_id": "7347658324956942883",
+   "effect_id": "51832286",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "羽毛",
+   "enum_name": "羽毛",
+   "resource_id": "6709706658815152643",
+   "effect_id": "634295",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "羽毛飘落",
+   "enum_name": "羽毛飘落",
+   "resource_id": "7379513630837969445",
+   "effect_id": "70529088",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "翻转变焦",
+   "enum_name": "翻转变焦",
+   "resource_id": "7299377095107416585",
+   "effect_id": "28934164",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "翻转开幕",
+   "enum_name": "翻转开幕",
+   "resource_id": "7235902836188385852",
+   "effect_id": "14020695",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "老式DV",
+   "enum_name": "老式DV",
+   "resource_id": "7026261220961292807",
+   "effect_id": "1426168",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "老照片",
+   "enum_name": "老照片",
+   "resource_id": "6815764475375784462",
+   "effect_id": "703231",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "老照片 II",
+   "enum_name": "老照片_II",
+   "resource_id": "6815767788490068494",
+   "effect_id": "703233",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "老照片 III",
+   "enum_name": "老照片_III",
+   "resource_id": "6813924503148564999",
+   "effect_id": "719374",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "老电影",
+   "enum_name": "老电影",
+   "resource_id": "6706773498506777095",
+   "effect_id": "635095",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "老电影 II",
+   "enum_name": "老电影_II",
+   "resource_id": "6865921078858879496",
+   "effect_id": "898674",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "老电视卡顿",
+   "enum_name": "老电视卡顿",
+   "resource_id": "6706773499052036615",
+   "effect_id": "634771",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "聚光灯",
+   "enum_name": "聚光灯",
+   "resource_id": "6750075966053159427",
+   "effect_id": "634081",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "聚光灯金粉",
+   "enum_name": "聚光灯金粉",
+   "resource_id": "7460732843547693577",
+   "effect_id": "101569261",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "聚焦",
+   "enum_name": "聚焦",
+   "resource_id": "6710056993287049742",
+   "effect_id": "635083",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "聚焦色散",
+   "enum_name": "聚焦色散",
+   "resource_id": "7430786234508644875",
+   "effect_id": "88045350",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "胡言乱语",
+   "enum_name": "胡言乱语",
+   "resource_id": "6951364520048595492",
+   "effect_id": "1102990",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶卷",
+   "enum_name": "胶卷",
+   "resource_id": "7460730844018119205",
+   "effect_id": "101569809",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片",
+   "enum_name": "胶片",
+   "resource_id": "6708624565657932292",
+   "effect_id": "635097",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片 II",
+   "enum_name": "胶片_II",
+   "resource_id": "6710090540643258891",
+   "effect_id": "635087",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片 III",
+   "enum_name": "胶片_III",
+   "resource_id": "6841053178406900231",
+   "effect_id": "773562",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片 IV",
+   "enum_name": "胶片_IV",
+   "resource_id": "6896439221179912718",
+   "effect_id": "966552",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片V",
+   "enum_name": "胶片V",
+   "resource_id": "7151967279817691662",
+   "effect_id": "5050659",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片冷绿",
+   "enum_name": "胶片冷绿",
+   "resource_id": "7146524414312452645",
+   "effect_id": "4837281",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片抖动",
+   "enum_name": "胶片抖动",
+   "resource_id": "7075213848558440990",
+   "effect_id": "1625760",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片显影",
+   "enum_name": "胶片显影",
+   "resource_id": "6830336944111620616",
+   "effect_id": "744244",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片暖棕",
+   "enum_name": "胶片暖棕",
+   "resource_id": "7145385234320593439",
+   "effect_id": "4837280",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片框",
+   "enum_name": "胶片框",
+   "resource_id": "6974600629268255262",
+   "effect_id": "1164161",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片框 II",
+   "enum_name": "胶片框_II",
+   "resource_id": "6974600475999998477",
+   "effect_id": "1164162",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片框 III",
+   "enum_name": "胶片框_III",
+   "resource_id": "6987714956401578510",
+   "effect_id": "1196596",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片滚动",
+   "enum_name": "胶片滚动",
+   "resource_id": "7080354236956938782",
+   "effect_id": "1655466",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片漏光",
+   "enum_name": "胶片漏光",
+   "resource_id": "6815093106841489934",
+   "effect_id": "705083",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片漏光 II",
+   "enum_name": "胶片漏光_II",
+   "resource_id": "6814743838964322829",
+   "effect_id": "718872",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片漏光III",
+   "enum_name": "胶片漏光III",
+   "resource_id": "7437386424036364827",
+   "effect_id": "90546418",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片连拍",
+   "enum_name": "胶片连拍",
+   "resource_id": "6994787976613990925",
+   "effect_id": "1218011",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "胶片闪切",
+   "enum_name": "胶片闪切",
+   "resource_id": "7384745950608101924",
+   "effect_id": "72761923",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "脉搏跳动",
+   "enum_name": "脉搏跳动",
+   "resource_id": "7052226294972420621",
+   "effect_id": "1522814",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "腾云驾雾",
+   "enum_name": "腾云驾雾",
+   "resource_id": "7405560326650860042",
+   "effect_id": "79942991",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "自然",
+   "enum_name": "自然",
+   "resource_id": "6843319885339038216",
+   "effect_id": "774970",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "自然 II",
+   "enum_name": "自然_II",
+   "resource_id": "6841460795394494990",
+   "effect_id": "773090",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "自然 III",
+   "enum_name": "自然_III",
+   "resource_id": "6843680748856152584",
+   "effect_id": "775998",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "自然 IV",
+   "enum_name": "自然_IV",
+   "resource_id": "6843680812584407559",
+   "effect_id": "776000",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "自然 V",
+   "enum_name": "自然_V",
+   "resource_id": "6843319715499086343",
+   "effect_id": "774966",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "色差",
+   "enum_name": "色差",
+   "resource_id": "6706773498561303044",
+   "effect_id": "634059",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "色差开幕",
+   "enum_name": "色差开幕",
+   "resource_id": "6868546720783929870",
+   "effect_id": "904723",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "色差放大",
+   "enum_name": "色差放大",
+   "resource_id": "6883360769992299016",
+   "effect_id": "945036",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "色差放射",
+   "enum_name": "色差放射",
+   "resource_id": "6716422405511713287",
+   "effect_id": "634777",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "色差故障",
+   "enum_name": "色差故障",
+   "resource_id": "6706773498922013191",
+   "effect_id": "634773",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "色差故障 II",
+   "enum_name": "色差故障_II",
+   "resource_id": "6706773498561319428",
+   "effect_id": "634769",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "色差星闪",
+   "enum_name": "色差星闪",
+   "resource_id": "6904921853635072520",
+   "effect_id": "982304",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "色差震闪",
+   "enum_name": "色差震闪",
+   "resource_id": "7355109046694711871",
+   "effect_id": "55932216",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "色差默片",
+   "enum_name": "色差默片",
+   "resource_id": "6719362972239532548",
+   "effect_id": "634793",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "色散冲击",
+   "enum_name": "色散冲击",
+   "resource_id": "7374053937369846307",
+   "effect_id": "67503542",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "色散故障",
+   "enum_name": "色散故障",
+   "resource_id": "7242574690638631479",
+   "effect_id": "14972687",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "节奏热成像",
+   "enum_name": "节奏热成像",
+   "resource_id": "7416626838232896012",
+   "effect_id": "83369566",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "节日彩带",
+   "enum_name": "节日彩带",
+   "resource_id": "6907438556793278983",
+   "effect_id": "987446",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "花屏故障",
+   "enum_name": "花屏故障",
+   "resource_id": "7425528614847779379",
+   "effect_id": "86397374",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "花屏故障 II",
+   "enum_name": "花屏故障_II",
+   "resource_id": "7392894917720150565",
+   "effect_id": "75855950",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "花火",
+   "enum_name": "花火",
+   "resource_id": "6767147410671014407",
+   "effect_id": "634223",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "花火 II",
+   "enum_name": "花火_II",
+   "resource_id": "6907051960180937229",
+   "effect_id": "986478",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "花瓣环绕",
+   "enum_name": "花瓣环绕",
+   "resource_id": "7345688874577826342",
+   "effect_id": "50608291",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "花瓣飘落",
+   "enum_name": "花瓣飘落",
+   "resource_id": "6796905369932141064",
+   "effect_id": "635059",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "花瓣飞扬",
+   "enum_name": "花瓣飞扬",
+   "resource_id": "6796903619762328072",
+   "effect_id": "635057",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "荡漾 II",
+   "enum_name": "荡漾_II",
+   "resource_id": "7140929198763282980",
+   "effect_id": "4493526",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "荡秋千",
+   "enum_name": "荡秋千",
+   "resource_id": "7388040405465436722",
+   "effect_id": "73935190",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "荧光扫描",
+   "enum_name": "荧光扫描",
+   "resource_id": "7041474808986472967",
+   "effect_id": "1482382",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "荧光爱心",
+   "enum_name": "荧光爱心",
+   "resource_id": "6792095053360665096",
+   "effect_id": "634227",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "荧光线描",
+   "enum_name": "荧光线描",
+   "resource_id": "6795826477590909454",
+   "effect_id": "634945",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "荧光绿",
+   "enum_name": "荧光绿",
+   "resource_id": "6858138988834722312",
+   "effect_id": "875968",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "荧光蝙蝠",
+   "enum_name": "荧光蝙蝠",
+   "resource_id": "6886339116561076749",
+   "effect_id": "948715",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "荧幕噪点",
+   "enum_name": "荧幕噪点",
+   "resource_id": "6706773534066086413",
+   "effect_id": "634779",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "荧幕噪点 II",
+   "enum_name": "荧幕噪点_II",
+   "resource_id": "6803161742789579277",
+   "effect_id": "703253",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "菱形光斑",
+   "enum_name": "菱形光斑",
+   "resource_id": "7316813562783994395",
+   "effect_id": "40449614",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "菱形变焦",
+   "enum_name": "菱形变焦",
+   "resource_id": "7147943538120987166",
+   "effect_id": "4841353",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "萤光",
+   "enum_name": "萤光",
+   "resource_id": "6715209844216828420",
+   "effect_id": "634107",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "萤光飞舞",
+   "enum_name": "萤光飞舞",
+   "resource_id": "6877098783209951751",
+   "effect_id": "932242",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "萤火",
+   "enum_name": "萤火",
+   "resource_id": "7006265184050221576",
+   "effect_id": "1357502",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "落叶",
+   "enum_name": "落叶",
+   "resource_id": "6740863535674298888",
+   "effect_id": "635043",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "落叶 II",
+   "enum_name": "落叶_II",
+   "resource_id": "7153556255263429151",
+   "effect_id": "5418631",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "落樱",
+   "enum_name": "落樱",
+   "resource_id": "6924859706661933576",
+   "effect_id": "1031296",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蒸汽波",
+   "enum_name": "蒸汽波",
+   "resource_id": "6719658860539286020",
+   "effect_id": "634147",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蒸汽波投影",
+   "enum_name": "蒸汽波投影",
+   "resource_id": "6830351103272423949",
+   "effect_id": "747926",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蒸汽波路灯",
+   "enum_name": "蒸汽波路灯",
+   "resource_id": "6829184472349413895",
+   "effect_id": "755808",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蒸汽腾腾",
+   "enum_name": "蒸汽腾腾",
+   "resource_id": "6894200076227318286",
+   "effect_id": "961482",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蓝光扫描",
+   "enum_name": "蓝光扫描",
+   "resource_id": "7254126209540297274",
+   "effect_id": "17710554",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蓝光爆闪",
+   "enum_name": "蓝光爆闪",
+   "resource_id": "7288655540341707324",
+   "effect_id": "25450329",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "蓝线模糊",
+   "enum_name": "蓝线模糊",
+   "resource_id": "6920136330563293704",
+   "effect_id": "1019968",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蓝色丝印",
+   "enum_name": "蓝色丝印",
+   "resource_id": "7131985730791805448",
+   "effect_id": "4097661",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "蓝色负片",
+   "enum_name": "蓝色负片",
+   "resource_id": "6914996050382033421",
+   "effect_id": "1005838",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蓝色闪电边框",
+   "enum_name": "蓝色闪电边框",
+   "resource_id": "6989911842575356446",
+   "effect_id": "1201878",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蔡国强烟花",
+   "enum_name": "蔡国强烟花",
+   "resource_id": "7187218013710455354",
+   "effect_id": "8311325",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "虚化",
+   "enum_name": "虚化",
+   "resource_id": "6756397840785740295",
+   "effect_id": "634065",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "虹光旋入",
+   "enum_name": "虹光旋入",
+   "resource_id": "7377352335028130367",
+   "effect_id": "69273433",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "蛇形走位",
+   "enum_name": "蛇形走位",
+   "resource_id": "7460729982474523163",
+   "effect_id": "101569875",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "蛇蛇涂鸦",
+   "enum_name": "蛇蛇涂鸦",
+   "resource_id": "7460729365366575667",
+   "effect_id": "101570158",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "蝙蝠Kira",
+   "enum_name": "蝙蝠Kira",
+   "resource_id": "6888977985697747463",
+   "effect_id": "953420",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蝴蝶",
+   "enum_name": "蝴蝶",
+   "resource_id": "6706773499836404228",
+   "effect_id": "634157",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蝴蝶 II",
+   "enum_name": "蝴蝶_II",
+   "resource_id": "6747586717672280584",
+   "effect_id": "634155",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蝴蝶光斑",
+   "enum_name": "蝴蝶光斑",
+   "resource_id": "6748307256959308299",
+   "effect_id": "634183",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蝶舞",
+   "enum_name": "蝶舞",
+   "resource_id": "6747946665312784910",
+   "effect_id": "634177",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "表面模糊",
+   "enum_name": "表面模糊",
+   "resource_id": "7244073793562350140",
+   "effect_id": "15249743",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "裂开了",
+   "enum_name": "裂开了",
+   "resource_id": "6944914067702157861",
+   "effect_id": "1082654",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "西海岸涂鸦",
+   "enum_name": "西海岸涂鸦",
+   "resource_id": "7449588013115380251",
+   "effect_id": "97254884",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "视频分割",
+   "enum_name": "视频分割",
+   "resource_id": "6729023693739004419",
+   "effect_id": "634747",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "视频播放",
+   "enum_name": "视频播放",
+   "resource_id": "7144915597308989988",
+   "effect_id": "4668537",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "视频界面",
+   "enum_name": "视频界面",
+   "resource_id": "6752799091941446147",
+   "effect_id": "635135",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "记忆存档",
+   "enum_name": "记忆存档",
+   "resource_id": "7460732200074351142",
+   "effect_id": "101569592",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "诡异分割",
+   "enum_name": "诡异分割",
+   "resource_id": "7021800634621891109",
+   "effect_id": "1408118",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "诡异故障",
+   "enum_name": "诡异故障",
+   "resource_id": "7425528781156127258",
+   "effect_id": "86397483",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "负片分屏",
+   "enum_name": "负片分屏",
+   "resource_id": "7278974994623763003",
+   "effect_id": "22907949",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "负片描边",
+   "enum_name": "负片描边",
+   "resource_id": "7434412782285492746",
+   "effect_id": "89308031",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "负片涂鸦",
+   "enum_name": "负片涂鸦",
+   "resource_id": "7157966185571553822",
+   "effect_id": "5477607",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "负片涂鸦 II",
+   "enum_name": "负片涂鸦_II",
+   "resource_id": "7231111030028374584",
+   "effect_id": "13379581",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "负片涂鸦 III",
+   "enum_name": "负片涂鸦_III",
+   "resource_id": "7267517097775731261",
+   "effect_id": "20745376",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "负片游移",
+   "enum_name": "负片游移",
+   "resource_id": "7091488033555354120",
+   "effect_id": "1787254",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "负片闪烁",
+   "enum_name": "负片闪烁",
+   "resource_id": "6863353894152442375",
+   "effect_id": "892686",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "负片频闪",
+   "enum_name": "负片频闪",
+   "resource_id": "7153575555554611720",
+   "effect_id": "5155369",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "负片频闪 II",
+   "enum_name": "负片频闪_II",
+   "resource_id": "7417726471868781110",
+   "effect_id": "83794424",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "财富满满",
+   "enum_name": "财富满满",
+   "resource_id": "6920520407179072007",
+   "effect_id": "1020906",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "财富满满 II",
+   "enum_name": "财富满满_II",
+   "resource_id": "6925663127845474830",
+   "effect_id": "1036164",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "赞赞赞",
+   "enum_name": "赞赞赞",
+   "resource_id": "7057055647472292359",
+   "effect_id": "1543072",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "超大光斑",
+   "enum_name": "超大光斑",
+   "resource_id": "7171321435200164383",
+   "effect_id": "6691829",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "超强锐化",
+   "enum_name": "超强锐化",
+   "resource_id": "7129336892121682468",
+   "effect_id": "3950243",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "跟随运镜",
+   "enum_name": "跟随运镜",
+   "resource_id": "7299426452896748042",
+   "effect_id": "28956878",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "跟随运镜 II",
+   "enum_name": "跟随运镜_II",
+   "resource_id": "7340954638184616467",
+   "effect_id": "48362872",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "蹦迪光",
+   "enum_name": "蹦迪光",
+   "resource_id": "6716419849544798723",
+   "effect_id": "634733",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "蹦迪彩光",
+   "enum_name": "蹦迪彩光",
+   "resource_id": "6716450942285255182",
+   "effect_id": "634731",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "车窗",
+   "enum_name": "车窗",
+   "resource_id": "7012926200767058463",
+   "effect_id": "1381596",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "车窗 II",
+   "enum_name": "车窗_II",
+   "resource_id": "7109280482025542157",
+   "effect_id": "4795296",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "车窗影",
+   "enum_name": "车窗影",
+   "resource_id": "6834006887415943694",
+   "effect_id": "761222",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "转运祝福",
+   "enum_name": "转运祝福",
+   "resource_id": "7461840876596105766",
+   "effect_id": "101959980",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "轻微抖动",
+   "enum_name": "轻微抖动",
+   "resource_id": "7258208250896585274",
+   "effect_id": "18798726",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "轻微放大",
+   "enum_name": "轻微放大",
+   "resource_id": "6791743223522923021",
+   "effect_id": "634077",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "轻微故障",
+   "enum_name": "轻微故障",
+   "resource_id": "7425528929454133786",
+   "effect_id": "86397588",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "辉光开幕",
+   "enum_name": "辉光开幕",
+   "resource_id": "7338322046822126114",
+   "effect_id": "47051728",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "边缘glitch",
+   "enum_name": "边缘glitch",
+   "resource_id": "6777238992816443912",
+   "effect_id": "634749",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "边缘加色",
+   "enum_name": "边缘加色",
+   "resource_id": "6781315516909752844",
+   "effect_id": "634757",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "边缘加色 II",
+   "enum_name": "边缘加色_II",
+   "resource_id": "6790180635555140109",
+   "effect_id": "634755",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "边缘加色 III",
+   "enum_name": "边缘加色_III",
+   "resource_id": "6901190770473046535",
+   "effect_id": "974844",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "边缘发光",
+   "enum_name": "边缘发光",
+   "resource_id": "6769065553207235086",
+   "effect_id": "634069",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "边缘扫光",
+   "enum_name": "边缘扫光",
+   "resource_id": "7322363012092793353",
+   "effect_id": "39434745",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "边缘荧光",
+   "enum_name": "边缘荧光",
+   "resource_id": "6903064458008990215",
+   "effect_id": "977454",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "迎接2025",
+   "enum_name": "迎接2025",
+   "resource_id": "7448898555621675571",
+   "effect_id": "97032430",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "运动一夏",
+   "enum_name": "运动一夏",
+   "resource_id": "6984393713208267301",
+   "effect_id": "1188619",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "迪斯科",
+   "enum_name": "迪斯科",
+   "resource_id": "6756113382840996360",
+   "effect_id": "634739",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "迷幻故障",
+   "enum_name": "迷幻故障",
+   "resource_id": "7265960462330630714",
+   "effect_id": "20440246",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "迷幻烟雾",
+   "enum_name": "迷幻烟雾",
+   "resource_id": "6719661667447214605",
+   "effect_id": "634089",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "迷幻荡漾",
+   "enum_name": "迷幻荡漾",
+   "resource_id": "7223208176206746173",
+   "effect_id": "12324741",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "迷幻震动",
+   "enum_name": "迷幻震动",
+   "resource_id": "7238863029775897148",
+   "effect_id": "14438877",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "迷离",
+   "enum_name": "迷离",
+   "resource_id": "6706773549362713095",
+   "effect_id": "634721",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "迷雾",
+   "enum_name": "迷雾",
+   "resource_id": "6887505634791526926",
+   "effect_id": "950488",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "逆光对焦",
+   "enum_name": "逆光对焦",
+   "resource_id": "6992032047959118344",
+   "effect_id": "1218244",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "选中框",
+   "enum_name": "选中框",
+   "resource_id": "6712358020417851917",
+   "effect_id": "635081",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "邮票边框",
+   "enum_name": "邮票边框",
+   "resource_id": "7012988323387937293",
+   "effect_id": "1382084",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "重复变焦",
+   "enum_name": "重复变焦",
+   "resource_id": "7161285099667853831",
+   "effect_id": "5719311",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "重复震闪",
+   "enum_name": "重复震闪",
+   "resource_id": "7250369682207674938",
+   "effect_id": "16610415",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "金元宝",
+   "enum_name": "金元宝",
+   "resource_id": "7463321874349429258",
+   "effect_id": "102547299",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "金属背景",
+   "enum_name": "金属背景",
+   "resource_id": "7044853948456374814",
+   "effect_id": "1493772",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "金币掉落",
+   "enum_name": "金币掉落",
+   "resource_id": "7447018501778182666",
+   "effect_id": "96107626",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "金片",
+   "enum_name": "金片",
+   "resource_id": "6771299796058640908",
+   "effect_id": "634229",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "金片 II",
+   "enum_name": "金片_II",
+   "resource_id": "6924589854269379079",
+   "effect_id": "1030626",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "金片炸开",
+   "enum_name": "金片炸开",
+   "resource_id": "6899747182816006669",
+   "effect_id": "972750",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "金粉",
+   "enum_name": "金粉",
+   "resource_id": "6709706378702754312",
+   "effect_id": "631215",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "金粉 II",
+   "enum_name": "金粉_II",
+   "resource_id": "6774672940651778573",
+   "effect_id": "634289",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "金粉 III",
+   "enum_name": "金粉_III",
+   "resource_id": "6984393847467938335",
+   "effect_id": "1188618",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "金粉撒落",
+   "enum_name": "金粉撒落",
+   "resource_id": "6907439016547717646",
+   "effect_id": "987445",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "金粉旋转",
+   "enum_name": "金粉旋转",
+   "resource_id": "7033654301050278431",
+   "effect_id": "1452336",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "金粉聚拢",
+   "enum_name": "金粉聚拢",
+   "resource_id": "6806254339821146637",
+   "effect_id": "703245",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "金粉闪闪",
+   "enum_name": "金粉闪闪",
+   "resource_id": "7034048554318434830",
+   "effect_id": "1453820",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "金色碎片",
+   "enum_name": "金色碎片",
+   "resource_id": "7106040163402256927",
+   "effect_id": "2622164",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "金蛇贺岁",
+   "enum_name": "金蛇贺岁",
+   "resource_id": "7460731076856517129",
+   "effect_id": "101569782",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "金边闪烁",
+   "enum_name": "金边闪烁",
+   "resource_id": "7304832158466576947",
+   "effect_id": "30855689",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "金银珠宝",
+   "enum_name": "金银珠宝",
+   "resource_id": "7450336559141753395",
+   "effect_id": "97573972",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "金鱼漂浮",
+   "enum_name": "金鱼漂浮",
+   "resource_id": "7451879925545439795",
+   "effect_id": "98209671",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "钻光",
+   "enum_name": "钻光",
+   "resource_id": "6723824479216079368",
+   "effect_id": "634097",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "钻石碎片",
+   "enum_name": "钻石碎片",
+   "resource_id": "7077487066476450340",
+   "effect_id": "1639618",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "铅笔涂鸦",
+   "enum_name": "铅笔涂鸦",
+   "resource_id": "7409883232667177499",
+   "effect_id": "81202828",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "银杏飘落",
+   "enum_name": "银杏飘落",
+   "resource_id": "7296789290724364850",
+   "effect_id": "28024643",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "银蛇缠绕",
+   "enum_name": "银蛇缠绕",
+   "resource_id": "7461865163826663945",
+   "effect_id": "101977565",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "镜像",
+   "enum_name": "镜像",
+   "resource_id": "6956148985400660517",
+   "effect_id": "1115964",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "镜头变焦",
+   "enum_name": "镜头变焦",
+   "resource_id": "6868546663607177736",
+   "effect_id": "904724",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "镭射边框",
+   "enum_name": "镭射边框",
+   "resource_id": "7041103833056940574",
+   "effect_id": "1480896",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "长虹玻璃",
+   "enum_name": "长虹玻璃",
+   "resource_id": "6992081595976913416",
+   "effect_id": "1235644",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪亮登场",
+   "enum_name": "闪亮登场",
+   "resource_id": "6760547949349966350",
+   "effect_id": "634185",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪亮登场 II",
+   "enum_name": "闪亮登场_II",
+   "resource_id": "6891946116212855303",
+   "effect_id": "958186",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪光弹跳",
+   "enum_name": "闪光弹跳",
+   "resource_id": "7210315941396091447",
+   "effect_id": "10660327",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪光灯 II",
+   "enum_name": "闪光灯_II",
+   "resource_id": "7143919857539486238",
+   "effect_id": "4795220",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪光灯 Ⅰ",
+   "enum_name": "闪光灯_I",
+   "resource_id": "6844432942563856904",
+   "effect_id": "777760",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪光灯IV",
+   "enum_name": "闪光灯IV",
+   "resource_id": "7276317197658493498",
+   "effect_id": "22328905",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪光震动",
+   "enum_name": "闪光震动",
+   "resource_id": "7260437169389441597",
+   "effect_id": "19279654",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪动",
+   "enum_name": "闪动",
+   "resource_id": "6717639344577843725",
+   "effect_id": "634725",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪动光斑",
+   "enum_name": "闪动光斑",
+   "resource_id": "6753169731617821191",
+   "effect_id": "634181",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪屏",
+   "enum_name": "闪屏",
+   "resource_id": "6758298031608566280",
+   "effect_id": "634729",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪电",
+   "enum_name": "闪电",
+   "resource_id": "6734215409513271820",
+   "effect_id": "635069",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪电扭曲",
+   "enum_name": "闪电扭曲",
+   "resource_id": "7329871968298078759",
+   "effect_id": "42913127",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪白",
+   "enum_name": "闪白",
+   "resource_id": "6706773500792672781",
+   "effect_id": "634761",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪白 II",
+   "enum_name": "闪白_II",
+   "resource_id": "7281219213828559397",
+   "effect_id": "23489443",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪耀星光",
+   "enum_name": "闪耀星光",
+   "resource_id": "6784346950385799694",
+   "effect_id": "634219",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪闪",
+   "enum_name": "闪闪",
+   "resource_id": "6869625970437919246",
+   "effect_id": "909546",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪闪发光 II",
+   "enum_name": "闪闪发光_II",
+   "resource_id": "7013264306959553060",
+   "effect_id": "1382870",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪黑",
+   "enum_name": "闪黑",
+   "resource_id": "6863327462470717960",
+   "effect_id": "892171",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闪黑II",
+   "enum_name": "闪黑II",
+   "resource_id": "7221377929467400765",
+   "effect_id": "12078089",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闭幕",
+   "enum_name": "闭幕",
+   "resource_id": "6725685146323784205",
+   "effect_id": "634035",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "闭幕 II",
+   "enum_name": "闭幕_II",
+   "resource_id": "6729065630013592067",
+   "effect_id": "634033",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "随机色块",
+   "enum_name": "随机色块",
+   "resource_id": "7026674824537707038",
+   "effect_id": "1427664",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "随机色块 II",
+   "enum_name": "随机色块_II",
+   "resource_id": "7030742849134006792",
+   "effect_id": "1441868",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "随机裁剪",
+   "enum_name": "随机裁剪",
+   "resource_id": "6991794787464516127",
+   "effect_id": "1206444",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "随机闪切",
+   "enum_name": "随机闪切",
+   "resource_id": "7267909305519575608",
+   "effect_id": "20816436",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "随机马赛克",
+   "enum_name": "随机马赛克",
+   "resource_id": "7299769859900969510",
+   "effect_id": "29099986",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "隐形人",
+   "enum_name": "隐形人",
+   "resource_id": "7020318315310486046",
+   "effect_id": "1400804",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "隔行DV",
+   "enum_name": "隔行DV",
+   "resource_id": "7215598241558041125",
+   "effect_id": "11331317",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "隔行扫描",
+   "enum_name": "隔行扫描",
+   "resource_id": "6976152376457564708",
+   "effect_id": "1168118",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "雨季 I",
+   "enum_name": "雨季_I",
+   "resource_id": "7149065282768605732",
+   "effect_id": "6731496",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雨滴",
+   "enum_name": "雨滴",
+   "resource_id": "7402879770079269403",
+   "effect_id": "79016931",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雨滴2",
+   "enum_name": "雨滴2",
+   "resource_id": "7411360993369920015",
+   "effect_id": "81600389",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雨滴晕开",
+   "enum_name": "雨滴晕开",
+   "resource_id": "6792488562869670414",
+   "effect_id": "635041",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "雪窗",
+   "enum_name": "雪窗",
+   "resource_id": "7168743948528128548",
+   "effect_id": "6431703",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "雪花",
+   "enum_name": "雪花",
+   "resource_id": "7030728702258319909",
+   "effect_id": "1441796",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "雪花光斑",
+   "enum_name": "雪花光斑",
+   "resource_id": "7296707597707514406",
+   "effect_id": "27986887",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "雪花冲屏",
+   "enum_name": "雪花冲屏",
+   "resource_id": "6769435378806952455",
+   "effect_id": "634203",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "雪花开幕",
+   "enum_name": "雪花开幕",
+   "resource_id": "6730429759425090059",
+   "effect_id": "634045",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "雪花故障",
+   "enum_name": "雪花故障",
+   "resource_id": "6847689727261282824",
+   "effect_id": "785064",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "雪花细闪",
+   "enum_name": "雪花细闪",
+   "resource_id": "6770604155561054734",
+   "effect_id": "634201",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "雪雾",
+   "enum_name": "雪雾",
+   "resource_id": "7303380658934518323",
+   "effect_id": "30305488",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "零点解锁",
+   "enum_name": "零点解锁",
+   "resource_id": "6907054642123772430",
+   "effect_id": "6470260",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "雾气",
+   "enum_name": "雾气",
+   "resource_id": "6734619830449607171",
+   "effect_id": "635049",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "雾气 II",
+   "enum_name": "雾气_II",
+   "resource_id": "6740539818666627588",
+   "effect_id": "635045",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "雾气光线",
+   "enum_name": "雾气光线",
+   "resource_id": "6715209712129806851",
+   "effect_id": "635065",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "雾镜 II",
+   "enum_name": "雾镜_II",
+   "resource_id": "7147920433604465159",
+   "effect_id": "6731657",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "震动",
+   "enum_name": "震动",
+   "resource_id": "6761645818723176968",
+   "effect_id": "634075",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "震动光束",
+   "enum_name": "震动光束",
+   "resource_id": "7246758527992074811",
+   "effect_id": "15775885",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "震动发光",
+   "enum_name": "震动发光",
+   "resource_id": "7249264623226982968",
+   "effect_id": "16303237",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "震动屏闪",
+   "enum_name": "震动屏闪",
+   "resource_id": "7171697545154925069",
+   "effect_id": "6733311",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "震动扫光",
+   "enum_name": "震动扫光",
+   "resource_id": "7374053409546048052",
+   "effect_id": "67503342",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "震动推镜",
+   "enum_name": "震动推镜",
+   "resource_id": "7345004981029704233",
+   "effect_id": "50238678",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "震闪渐黑",
+   "enum_name": "震闪渐黑",
+   "resource_id": "7304249285577544201",
+   "effect_id": "30662744",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "霓虹光线",
+   "enum_name": "霓虹光线",
+   "resource_id": "7254125922222084663",
+   "effect_id": "17710570",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "霓虹投影",
+   "enum_name": "霓虹投影",
+   "resource_id": "7058961173743407630",
+   "effect_id": "1552220",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "霓虹摇摆",
+   "enum_name": "霓虹摇摆",
+   "resource_id": "6925387220073320974",
+   "effect_id": "1034626",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "霓虹灯",
+   "enum_name": "霓虹灯",
+   "resource_id": "6829182808485794311",
+   "effect_id": "742028",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "霓虹闪切",
+   "enum_name": "霓虹闪切",
+   "resource_id": "7345353688774349348",
+   "effect_id": "50455778",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "预警",
+   "enum_name": "预警",
+   "resource_id": "6955083255825568264",
+   "effect_id": "1113432",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "颤抖",
+   "enum_name": "颤抖",
+   "resource_id": "6863326875649839623",
+   "effect_id": "892172",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "飘落花瓣",
+   "enum_name": "飘落花瓣",
+   "resource_id": "6719658795661791747",
+   "effect_id": "634153",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "飘落闪粉",
+   "enum_name": "飘落闪粉",
+   "resource_id": "6720029963602366979",
+   "effect_id": "634165",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "飘落闪粉 II",
+   "enum_name": "飘落闪粉_II",
+   "resource_id": "6720029866504229390",
+   "effect_id": "634163",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "飘雪",
+   "enum_name": "飘雪",
+   "resource_id": "6732360625214722572",
+   "effect_id": "635061",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "飘雪 II",
+   "enum_name": "飘雪_II",
+   "resource_id": "6763531573594690061",
+   "effect_id": "635055",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "飞机窗",
+   "enum_name": "飞机窗",
+   "resource_id": "7417827699902648868",
+   "effect_id": "83837896",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "飞速计算",
+   "enum_name": "飞速计算",
+   "resource_id": "6951364383477862948",
+   "effect_id": "1102992",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "马赛克",
+   "enum_name": "马赛克",
+   "resource_id": "6770564289074827784",
+   "effect_id": "639477",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "马赛克闪切",
+   "enum_name": "马赛克闪切",
+   "resource_id": "7308712918902641203",
+   "effect_id": "32503798",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "高光瞬间",
+   "enum_name": "高光瞬间",
+   "resource_id": "6955021144156017188",
+   "effect_id": "1113136",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "高速彩光",
+   "enum_name": "高速彩光",
+   "resource_id": "7343527966145516042",
+   "effect_id": "49475327",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "魅力光束",
+   "enum_name": "魅力光束",
+   "resource_id": "6814668066882851335",
+   "effect_id": "705071",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "魔法",
+   "enum_name": "魔法",
+   "resource_id": "7000199435372204580",
+   "effect_id": "1232490",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "魔法变身",
+   "enum_name": "魔法变身",
+   "resource_id": "6964608751231832613",
+   "effect_id": "1136674",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "魔法边框",
+   "enum_name": "魔法边框",
+   "resource_id": "7020407234798555655",
+   "effect_id": "1401520",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "魔法边框 II",
+   "enum_name": "魔法边框_II",
+   "resource_id": "7021795690149843463",
+   "effect_id": "1408090",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "鱼眼",
+   "enum_name": "鱼眼",
+   "resource_id": "6867722963865571854",
+   "effect_id": "901430",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "鱼眼 II",
+   "enum_name": "鱼眼_II",
+   "resource_id": "7023664868083372580",
+   "effect_id": "1418072",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "鱼眼 III",
+   "enum_name": "鱼眼_III",
+   "resource_id": "7051881765975101983",
+   "effect_id": "1521356",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "鱼眼 IV",
+   "enum_name": "鱼眼_IV",
+   "resource_id": "7091597643553444359",
+   "effect_id": "1790048",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "鱼眼星星",
+   "enum_name": "鱼眼星星",
+   "resource_id": "7432187089862529546",
+   "effect_id": "88503775",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "鱼眼闪电",
+   "enum_name": "鱼眼闪电",
+   "resource_id": "7432187089858351667",
+   "effect_id": "88503776",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "黄蓝星芒",
+   "enum_name": "黄蓝星芒",
+   "resource_id": "7000312634574639653",
+   "effect_id": "1232996",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑白VHS",
+   "enum_name": "黑白VHS",
+   "resource_id": "7021795095900852772",
+   "effect_id": "1408072",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑白三格",
+   "enum_name": "黑白三格",
+   "resource_id": "6719657002571665934",
+   "effect_id": "635017",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑白漫画",
+   "enum_name": "黑白漫画",
+   "resource_id": "6795826673993388551",
+   "effect_id": "634953",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑白漫画 II",
+   "enum_name": "黑白漫画_II",
+   "resource_id": "6904876576735760904",
+   "effect_id": "981864",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑白线描",
+   "enum_name": "黑白线描",
+   "resource_id": "6795430643154031111",
+   "effect_id": "634951",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑白胶片",
+   "enum_name": "黑白胶片",
+   "resource_id": "7085992144627831326",
+   "effect_id": "1691558",
+   "is_vip": true,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑线故障",
+   "enum_name": "黑线故障",
+   "resource_id": "6970572741116170788",
+   "effect_id": "1155300",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑羽毛",
+   "enum_name": "黑羽毛",
+   "resource_id": "6716441529084285454",
+   "effect_id": "634151",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑羽毛 II",
+   "enum_name": "黑羽毛_II",
+   "resource_id": "6751257389422350860",
+   "effect_id": "634149",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑胶边框",
+   "enum_name": "黑胶边框",
+   "resource_id": "6865958778265670151",
+   "effect_id": "898866",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑色噪点",
+   "enum_name": "黑色噪点",
+   "resource_id": "6888561214125773326",
+   "effect_id": "952514",
+   "is_vip": false,
+   "in_panel_library": false
+  },
+  {
+   "name": "黑色老电视",
+   "enum_name": "黑色老电视",
+   "resource_id": "6738276072246219277",
+   "effect_id": "635123",
+   "is_vip": false,
+   "in_panel_library": false
+  }
+ ]
+}
